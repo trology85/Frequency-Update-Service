@@ -1,26 +1,463 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-11-28T11:26:23.430898+00:00",
+  "olusturma_zamani_utc": "2026-11-28T22:02:48.016391+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 883,
-    "yeni_kanal": 883,
+    "yeni_kanal": 869,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 14,
+    "degisen_kanal": 15,
     "tur_degisen_kanal": 0,
     "onceki_tp": 69,
-    "yeni_tp": 69,
+    "yeni_tp": 67,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
+    "silinen_tp": 2,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Film+ SK",
+      "frekans": 12527,
+      "polarizasyon": "H",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1102",
+      "ses_pid": "49 / eng / 50 / eng",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8011",
+      "paket": "Slovak Telekom / freeSAT",
+      "tp_id": "thor_1w:12527:H:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Spektrum SK HD",
+      "frekans": 12527,
+      "polarizasyon": "H",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1302",
+      "ses_pid": "51 / eng / 52 / eng / 304 / eng",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8013",
+      "paket": "Slovak Telekom / freeSAT",
+      "tp_id": "thor_1w:12527:H:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "AMC SK HD",
+      "frekans": 12527,
+      "polarizasyon": "H",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1402",
+      "ses_pid": "221 / eng / 302 / eng / 308 / eng",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8014",
+      "paket": "Slovak Telekom / freeSAT",
+      "tp_id": "thor_1w:12527:H:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Auto Motor und Sport",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1102",
+      "ses_pid": "1103 / cze / 1104 / hun",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "11011",
+      "paket": "Magenta TV Sat / Slovak Telekom / Telly",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Travel XP",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1202",
+      "ses_pid": "1203 / cze / 1204 / eng",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11012",
+      "paket": "Slovak Telekom",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "CNN International Europe",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1302",
+      "ses_pid": "1303 / eng",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11013",
+      "paket": "Magenta TV Sat / Slovak Telekom",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Canal+ Sport HD",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1402",
+      "ses_pid": "1403 / slo,slk / 1404 / eng",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "11014",
+      "paket": "Slovak Telekom",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "TV Barrandov",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1502",
+      "ses_pid": "1503 / cze",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11015",
+      "paket": "Magenta TV Sat / Slovak Telekom / Telly / freeSAT",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "FilmBox+ Emotion HD",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1602",
+      "ses_pid": "1603 / cze",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "11016",
+      "paket": "Magenta TV Sat / Slovak Telekom / freeSAT",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "FilmBox+ comedy",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1702",
+      "ses_pid": "1703 / cze",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11017",
+      "paket": "Magenta TV Sat / Slovak Telekom / freeSAT",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Canal+ Action HD",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "1902",
+      "ses_pid": "1903 / cze",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "11019",
+      "paket": "Magenta TV Sat / Slovak Telekom",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Lala TV",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "2002",
+      "ses_pid": "2003 / slo,slk / 2004 / cze",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11020",
+      "paket": "Magenta TV Sat / Slovak Telekom / Telly",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "CS Film",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "2102",
+      "ses_pid": "2103 / cze / 2104 / mul",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11021",
+      "paket": "Magenta TV Sat / Slovak Telekom",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    },
+    {
+      "kanal_adi": "Ócko TV",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "video_pid": "2202",
+      "ses_pid": "2203 / cze",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11022",
+      "paket": "Magenta TV Sat / Slovak Telekom / Telly",
+      "tp_id": "thor_1w:12607:V:28800",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot3"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "thor_1w|thor_1w:11747:H:30000|sid:7015",
+      "kanal_adi": "Canál+Šport HD SK",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1503 / cze / 1504 / eng",
+          "yeni": "222 / slo,slk / 1503 / cze"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7011",
+      "kanal_adi": "Nova Šport 5 CZ HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7012",
+      "kanal_adi": "Disney Junior",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7013",
+      "kanal_adi": "Cinemax HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7014",
+      "kanal_adi": "Cinemax 2 HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7015",
+      "kanal_adi": "CANAL+ Sport HD SK",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1503 / slo,slk / 1504 / eng",
+          "yeni": "222 / slo,slk / 1503 / slo,slk"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7018",
+      "kanal_adi": "Crime and Investigation",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7019",
+      "kanal_adi": "TA 3 HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7020",
+      "kanal_adi": "Viasat History HD",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2003 / cze / 2004 / 2005 / hun",
+          "yeni": "2003 / cze / 2004 / eng / 2005 / hun"
+        },
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7021",
+      "kanal_adi": "Spektrum HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7022",
+      "kanal_adi": "Nova Action HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7023",
+      "kanal_adi": "Nova Krimi HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7024",
+      "kanal_adi": "Nova Fun HD",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Slovak Telekom / Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12304:V:30000|sid:7029",
+      "kanal_adi": "Ocko",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Slovak Telekom",
+          "yeni": "Telly"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7430",
+      "kanal_adi": "YLE TV 1",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3550 / fin",
+          "yeni": "3550 / fin / 3000 / dut"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
+  "silinen_transponderler": [
+    {
+      "tp_id": "thor_1w:12527:H:28800",
+      "frekans": 12527,
+      "polarizasyon": "H",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kapsama": "Spot3",
+      "kanal_sayisi": 3,
+      "tv_sayisi": 3,
+      "radyo_sayisi": 0,
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
+    },
+    {
+      "tp_id": "thor_1w:12607:V:28800",
+      "frekans": 12607,
+      "polarizasyon": "V",
+      "sembol_orani": 28800,
+      "fec": "3/5",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kapsama": "Spot3",
+      "kanal_sayisi": 11,
+      "tv_sayisi": 11,
+      "radyo_sayisi": 0,
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
+    }
+  ],
   "degisen_transponderler": []
 }
