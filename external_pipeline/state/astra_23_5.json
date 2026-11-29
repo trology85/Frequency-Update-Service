@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-28T11:26:10.496838+00:00",
+  "generated_utc": "2026-11-29T22:02:59.920992+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=23E",
@@ -7736,7 +7736,7 @@
       "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 6332,
-      "audio": "6372",
+      "audio": "6372 / ukr",
       "nid": 3,
       "tid": 3223,
       "source_channel_id": 177529,

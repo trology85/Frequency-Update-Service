@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-29T11:35:43.116512+00:00",
+  "run_utc": "2026-11-29T22:02:55.308379+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-29T11:35:44.538450+00:00",
+  "run_utc": "2026-11-29T22:02:56.891413+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-23.5E",
       "title": "Astra 3B / Astra 3C (23.5°E) -  - Frekanslar - KingOfSat",
-      "bytes": 855378,
+      "bytes": 853564,
       "frequency_rows": 85,
-      "channel_rows": 659,
-      "advertised_records": 719,
+      "channel_rows": 658,
+      "advertised_records": 718,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_23_5.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-29T11:35:46.840617+00:00",
+  "generated_utc": "2026-11-29T22:02:59.110899+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-11-27"
+      "source_updated": "2026-11-29"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-29T11:35:48.203337+00:00",
+  "run_utc": "2026-11-29T22:03:00.004734+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "582afe8826541381bd404dd71aabeb7050e03aced26abe2c2da4f0b879eefcaa",
+      "candidate_hash": "0ca64d0a0d8c190fd8a83ac2f4e7765f746fd1527c40dc94c8343ff39f9efac7",
       "current_hash": "582afe8826541381bd404dd71aabeb7050e03aced26abe2c2da4f0b879eefcaa",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 1
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

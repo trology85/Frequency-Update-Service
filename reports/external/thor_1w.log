@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-29T11:35:53.593866+00:00",
+  "run_utc": "2026-11-29T22:03:05.069065+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 99,
-      "channels": 910,
-      "raw_channel_rows": 910,
+      "channels": 911,
+      "raw_channel_rows": 911,
       "raw_file": "raw/satbeams/thor_1w.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-29T11:35:55.038124+00:00",
+  "run_utc": "2026-11-29T22:03:06.739586+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1363522,
+      "bytes": 1358277,
       "frequency_rows": 154,
       "channel_rows": 1025,
       "advertised_records": 1118,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-29T11:35:58.420364+00:00",
+  "generated_utc": "2026-11-29T22:03:09.577116+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-29T11:36:00.755106+00:00",
+  "run_utc": "2026-11-29T22:03:11.046813+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "da9288468be31d95db9770babdbfe9c481294e8f54ab7510058bbf951d297d6a",
+      "candidate_hash": "6a7f0bd62f8803ee5640d809e6c2bdb2e904764b10a5a36fb2e957d7410d816e",
       "current_hash": "da9288468be31d95db9770babdbfe9c481294e8f54ab7510058bbf951d297d6a",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 4
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

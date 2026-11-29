@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-29T11:35:18.344382+00:00",
+  "run_utc": "2026-11-29T22:02:34.498539+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 97,
-      "channels": 1371,
-      "raw_channel_rows": 1371,
+      "transponders": 98,
+      "channels": 1372,
+      "raw_channel_rows": 1372,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-29T11:35:19.834728+00:00",
+  "run_utc": "2026-11-29T22:02:36.267179+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1813836,
-      "frequency_rows": 174,
+      "bytes": 1816787,
+      "frequency_rows": 175,
       "channel_rows": 1473,
-      "advertised_records": 1569,
+      "advertised_records": 1570,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hotbird_13.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-29T11:35:24.603155+00:00",
+  "generated_utc": "2026-11-29T22:02:39.842322+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-29T11:35:28.388126+00:00",
+  "run_utc": "2026-11-29T22:02:42.037479+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "036bbac7589f1d0e7dec5469ec41994f5bfa98d857419697933b01ae39484b4d",
+      "candidate_hash": "1e6db89df7ac6cb8df5ff98cb727661ca43184dd8bf6dc2179e9e475240119d5",
       "current_hash": "036bbac7589f1d0e7dec5469ec41994f5bfa98d857419697933b01ae39484b4d",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 5
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
