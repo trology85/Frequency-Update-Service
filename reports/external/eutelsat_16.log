@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-28T22:02:27.321103+00:00",
+  "run_utc": "2026-11-29T11:35:37.125189+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-28T22:02:28.783241+00:00",
+  "run_utc": "2026-11-29T11:35:38.594603+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-16E",
       "title": "Eutelsat 16D (16°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1141500,
+      "bytes": 1141172,
       "frequency_rows": 205,
       "channel_rows": 841,
       "advertised_records": 996,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-28T22:02:30.995236+00:00",
+  "generated_utc": "2026-11-29T11:35:41.238027+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-28T22:02:32.353549+00:00",
+  "run_utc": "2026-11-29T11:35:42.959700+00:00",
   "ok": true,
   "should_publish": false,
   "source": "Satbeams API",

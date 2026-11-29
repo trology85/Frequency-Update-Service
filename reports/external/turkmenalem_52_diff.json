@@ -1,26 +1,490 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-11-28T22:02:51.663918+00:00",
+  "olusturma_zamani_utc": "2026-11-29T11:36:04.509488+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 502,
-    "yeni_kanal": 502,
+    "yeni_kanal": 492,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 10,
+    "degisen_kanal": 24,
     "tur_degisen_kanal": 0,
     "onceki_tp": 27,
-    "yeni_tp": 27,
+    "yeni_tp": 26,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
-    "degisen_tp": 0
+    "silinen_tp": 1,
+    "degisen_tp": 2
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "NTV Mir",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "201",
+      "ses_pid": "301",
+      "uydu": "TurkmenAlem",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH50",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "320 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "12",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH51",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "330 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "13",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH52",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "340 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "14",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH54",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "350 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "15",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH55",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "360 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "16",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH56",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "370 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "17",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH57",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "380 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "18",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH58",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "390 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "19",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "Radio CH59",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "400 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "20",
+      "paket": "",
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:801",
+      "kanal_adi": "Sport-1",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:802",
+      "kanal_adi": "Sport-2",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:803",
+      "kanal_adi": "Sport-3",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:804",
+      "kanal_adi": "Sport-4",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:805",
+      "kanal_adi": "Fox CIS",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:806",
+      "kanal_adi": "National Geographic CIS",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:810",
+      "kanal_adi": "Perviy Kosmicheskij",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:812",
+      "kanal_adi": "Setanta Sports Kazakhstan 1",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:813",
+      "kanal_adi": "Setanta Sports Kazakhstan 2",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:815",
+      "kanal_adi": "Kinoman",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:816",
+      "kanal_adi": "Mir Seriala",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:817",
+      "kanal_adi": "Lyubimoe Kino",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:818",
+      "kanal_adi": "TV XXI",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:819",
+      "kanal_adi": "Tainy Galaktiki",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:821",
+      "kanal_adi": "Match! Boets",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:822",
+      "kanal_adi": "Russkiy Roman",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:823",
+      "kanal_adi": "Russkiy Detektiv",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:824",
+      "kanal_adi": "Russkiy Bestseller",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Big Bang TV",
+          "yeni": "Alem TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:825",
+      "kanal_adi": "Red Music",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2461",
+          "yeni": "2461 / rus"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:826",
+      "kanal_adi": "Red Music Retro",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2481",
+          "yeni": "2481 / rus"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:827",
+      "kanal_adi": "Red Premium",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2501",
+          "yeni": "2501 / rus"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:831",
+      "kanal_adi": "RED MUSIC MIX HD",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2581",
+          "yeni": "2581 / rus"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:832",
+      "kanal_adi": "RED COMEDY HD",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2601",
+          "yeni": "2601 / rus"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10845:H:30000|sid:833",
+      "kanal_adi": "RED INDIA HD",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2301",
+          "yeni": "2301 / rus"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "silinen_transponderler": [
+    {
+      "tp_id": "turkmenalem_52:11644:H:3462",
+      "frekans": 11644,
+      "polarizasyon": "H",
+      "sembol_orani": 3462,
+      "fec": "3/4",
+      "uydu": "TurkmenAlem",
+      "kapsama": "West",
+      "kanal_sayisi": 10,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 9,
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E"
+    }
+  ],
+  "degisen_transponderler": [
+    {
+      "anahtar": "turkmenalem_52:10845:H:30000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 32,
+          "yeni": 31
+        },
+        "tv_sayisi": {
+          "onceki": 32,
+          "yeni": 31
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52:10887:H:30000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 32,
+          "yeni": 31
+        },
+        "tv_sayisi": {
+          "onceki": 32,
+          "yeni": 31
+        }
+      }
+    }
+  ]
 }

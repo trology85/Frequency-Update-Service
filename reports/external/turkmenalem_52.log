@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-28T22:02:48.133832+00:00",
+  "run_utc": "2026-11-29T11:36:00.915803+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 27,
-      "channels": 508,
-      "raw_channel_rows": 508,
+      "transponders": 26,
+      "channels": 496,
+      "raw_channel_rows": 496,
       "raw_file": "raw/satbeams/turkmenalem_52.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-28T22:02:49.500123+00:00",
+  "run_utc": "2026-11-29T11:36:02.259063+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 479514,
+      "bytes": 481252,
       "frequency_rows": 62,
-      "channel_rows": 369,
-      "advertised_records": 413,
+      "channel_rows": 371,
+      "advertised_records": 415,
       "block_markers": [],
       "raw_file": "raw/kingofsat/turkmenalem_52.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-28T22:02:51.032171+00:00",
+  "generated_utc": "2026-11-29T11:36:03.735409+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-11-26"
+      "source_updated": "2026-11-29"
     }
   ]
 }
@@ -67,12 +67,12 @@
     {
       "id": "turkmenalem_52",
       "ok": true,
-      "transponders": 27,
-      "channels": 508,
-      "tv": 490,
-      "radio": 18,
-      "sd": 250,
-      "hd": 237,
+      "transponders": 26,
+      "channels": 496,
+      "tv": 487,
+      "radio": 9,
+      "sd": 248,
+      "hd": 236,
       "uhd_4k": 3,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/turkmenalem_52.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-28T22:02:51.636067+00:00",
+  "run_utc": "2026-11-29T11:36:04.475776+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 27,
-      "channels": 508,
-      "tv": 490,
-      "radio": 18,
-      "sd": 250,
-      "hd": 237,
+      "transponders": 26,
+      "channels": 496,
+      "tv": 487,
+      "radio": 9,
+      "sd": 248,
+      "hd": 236,
       "uhd_4k": 3,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "cb7a8a359b5ddf6b4b803a28bf94c3dab2e67603107853bd3a31489140666832",
+      "candidate_hash": "6c1efcc538467e428efb30eede1a06a04f49feebd29d03cd9414129110d9fba6",
       "current_hash": "cb7a8a359b5ddf6b4b803a28bf94c3dab2e67603107853bd3a31489140666832",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 0
+      "removed": 12,
+      "updated": 27
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
