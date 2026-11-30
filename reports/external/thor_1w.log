@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-29T22:03:05.069065+00:00",
+  "run_utc": "2026-11-30T13:00:49.173534+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-29T22:03:06.739586+00:00",
+  "run_utc": "2026-11-30T13:00:50.901130+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1358277,
+      "bytes": 1358351,
       "frequency_rows": 154,
       "channel_rows": 1025,
       "advertised_records": 1118,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-29T22:03:09.577116+00:00",
+  "generated_utc": "2026-11-30T13:00:53.835091+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-29T22:03:11.046813+00:00",
+  "run_utc": "2026-11-30T13:00:55.538334+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,8 +124,8 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "6a7f0bd62f8803ee5640d809e6c2bdb2e904764b10a5a36fb2e957d7410d816e",
-      "current_hash": "da9288468be31d95db9770babdbfe9c481294e8f54ab7510058bbf951d297d6a",
+      "candidate_hash": "419ce1b496ae16e636fd6b61c774889a826015783528319aef0bc2678f94b163",
+      "current_hash": "6a7f0bd62f8803ee5640d809e6c2bdb2e904764b10a5a36fb2e957d7410d816e",
       "changed": true,
       "added": 0,
       "removed": 0,

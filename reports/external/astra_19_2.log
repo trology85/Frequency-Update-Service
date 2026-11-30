@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-29T22:02:28.138743+00:00",
+  "run_utc": "2026-11-30T13:00:08.119435+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 94,
-      "channels": 988,
-      "raw_channel_rows": 988,
+      "channels": 989,
+      "raw_channel_rows": 989,
       "raw_file": "raw/satbeams/astra_19_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-29T22:02:29.763632+00:00",
+  "run_utc": "2026-11-30T13:00:10.047287+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1360057,
+      "bytes": 1359255,
       "frequency_rows": 136,
       "channel_rows": 1059,
       "advertised_records": 1101,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-29T22:02:32.906815+00:00",
+  "generated_utc": "2026-11-30T13:00:13.398559+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,10 +68,10 @@
       "id": "astra_19_2",
       "ok": true,
       "transponders": 93,
-      "channels": 963,
-      "tv": 827,
+      "channels": 964,
+      "tv": 828,
       "radio": 136,
-      "sd": 360,
+      "sd": 361,
       "hd": 418,
       "uhd_4k": 49,
       "unknown_quality": 0,
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-29T22:02:34.360142+00:00",
+  "run_utc": "2026-11-30T13:00:15.255394+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,22 +114,22 @@
       "errors": [],
       "warnings": [],
       "transponders": 93,
-      "channels": 963,
-      "tv": 827,
+      "channels": 964,
+      "tv": 828,
       "radio": 136,
-      "sd": 360,
+      "sd": 361,
       "hd": 418,
       "uhd_4k": 49,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "f8f91604a0530eb43cf510b9c86d344d2c03940888ce3afaa8e4816b8830bcc6",
-      "current_hash": "0865eb719c0e230ab9e5ce5436c1effb69a19423c856d0d955649c32c91fd45b",
+      "candidate_hash": "907ada927a7502b8e6f60e0b496dddb35f68787d3be928710f2c4c7d1d4c1d40",
+      "current_hash": "f8f91604a0530eb43cf510b9c86d344d2c03940888ce3afaa8e4816b8830bcc6",
       "changed": true,
-      "added": 0,
+      "added": 1,
       "removed": 0,
-      "updated": 14
+      "updated": 12
     }
   ]
 }

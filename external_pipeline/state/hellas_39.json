@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-28T22:02:23.866441+00:00",
+  "generated_utc": "2026-11-30T13:00:29.022173+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-11-30"
   },
   "satellite": {
     "id": "hellas_39",
@@ -12,11 +12,11 @@
     "position": "39.0E"
   },
   "counts": {
-    "transponders": 34,
-    "channels": 603,
-    "tv": 566,
+    "transponders": 35,
+    "channels": 604,
+    "tv": 567,
     "radio": 37,
-    "sd": 310,
+    "sd": 311,
     "hd": 108,
     "uhd_4k": 148,
     "unknown_quality": 0
@@ -588,6 +588,27 @@
       "tv_count": 20,
       "radio_count": 0,
       "source_transponder_id": 12181
+    },
+    {
+      "tp_id": "hellas_39:12524:H:7200",
+      "satellite_group": "Hellas Sat 39.0°E",
+      "spacecraft": "HellasSat 3",
+      "position": "39.0E",
+      "frequency": 12524,
+      "polarization": "H",
+      "transponder": "13433",
+      "beam": "EuropeFSS",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "symbol_rate": 7200,
+      "fec": "3/4",
+      "network": "Bulsatcom",
+      "nid": 1,
+      "tid": 1,
+      "channel_count": 1,
+      "tv_count": 1,
+      "radio_count": 0,
+      "source_transponder_id": 13433
     },
     {
       "tp_id": "hellas_39:12524:V:30000",
@@ -17136,6 +17157,37 @@
       "source_transponder_id": 12181,
       "updated": "2026-11-06",
       "tp_id": "hellas_39:12463:H:30000"
+    },
+    {
+      "name": "tur-69",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Hellas Sat 39.0°E",
+      "spacecraft": "HellasSat 3",
+      "position": "39.0E",
+      "frequency": 12524,
+      "polarization": "H",
+      "symbol_rate": 7200,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 1,
+      "country": "",
+      "country_code": "",
+      "beam": "EuropeFSS",
+      "provider": "Bulsatcom",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 308,
+      "audio": "256 / eng / 257 / eng",
+      "nid": 1,
+      "tid": 1,
+      "source_channel_id": 178540,
+      "source_transponder_id": 13433,
+      "updated": "2026-11-30",
+      "tp_id": "hellas_39:12524:H:7200"
     },
     {
       "name": "Happy Channel",

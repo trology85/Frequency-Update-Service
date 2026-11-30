@@ -1,100 +1,105 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-11-29T22:02:34.405686+00:00",
+  "olusturma_zamani_utc": "2026-11-30T13:00:15.308044+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 954,
-    "yeni_kanal": 954,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 955,
+    "eklenen_kanal": 1,
     "silinen_kanal": 0,
-    "degisen_kanal": 13,
+    "degisen_kanal": 11,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
     "yeni_tp": 93,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "EURONEWS GERMAN SD",
+      "frekans": 11068,
+      "polarizasyon": "V",
+      "sembol_orani": 22000,
+      "fec": "5/6",
+      "video_pid": "2321",
+      "ses_pid": "2331 / ger",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "31354",
+      "paket": "TSA",
+      "tp_id": "astra_19_2:11068:V:22000",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE1"
+    }
+  ],
   "silinen_kanallar": [],
   "degisen_kanallar": [
     {
       "anahtar": "astra_19_2|astra_19_2:11582:H:22000|sid:10326",
       "kanal_adi": "Bayerisches Fernsehen Nord",
       "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Bayerisches Fernsehen Nord MPEG-4/HD 5201 5202 Ger",
-          "yeni": "Bayerisches Fernsehen Nord"
-        },
         "video_pid": {
-          "onceki": "5201",
-          "yeni": "5211"
+          "onceki": "5211",
+          "yeni": "5201"
         },
         "ses_pid": {
-          "onceki": "5202 / ger / 5203 / mis / 5207 / 5206 / ger",
-          "yeni": "5212 / deu / 5213 / mis / 5217 / 000,qaa,qad / 5216 / deu"
+          "onceki": "5212 / deu / 5213 / mis / 5217 / 000,qaa,qad / 5216 / deu",
+          "yeni": "5202 / deu / 5203 / mis / 5207 / 5206 / deu"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:277",
-      "kanal_adi": "Sky Sport Bundesliga 2",
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
+      "kanal_adi": "Sky Cinema Feelgood",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "0 / 0",
-          "yeni": "6146 / 6148"
+          "onceki": "771 / deu / 772 / eng",
+          "yeni": "771 / deu"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:118",
-      "kanal_adi": "Sky Nature",
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:141",
+      "kanal_adi": "Sky Sport Mix",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "515 / deu",
-          "yeni": "515 / deu / 516 / eng"
+          "onceki": "258 / 260",
+          "yeni": "258"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:13",
-      "kanal_adi": "Sky Crime",
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
+      "kanal_adi": "Sky Documentaries",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "1539 / deu / 1540 / eng",
-          "yeni": "1539 / deu"
+          "onceki": "515 / deu / 516 / eng",
+          "yeni": "515 / deu"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:268",
-      "kanal_adi": "Sky Sport 1",
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:114",
+      "kanal_adi": "Sky Sport Tennis",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "0",
-          "yeni": "2306"
+          "onceki": "1026",
+          "yeni": "1026 / 1028"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:144",
-      "kanal_adi": "Sky Sport Golf",
+      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:145",
+      "kanal_adi": "Sky Sport Premier League",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "2050 / 2052",
-          "yeni": "2050"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:143",
-      "kanal_adi": "Sky Sport Austria 1",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "3330",
-          "yeni": "3330 / 3332"
+          "onceki": "3842 / 3844",
+          "yeni": "3842"
         }
       }
     },
@@ -103,8 +108,8 @@
       "kanal_adi": "Sky Cinema Classics",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "771 / deu",
-          "yeni": "771 / deu / 772 / eng"
+          "onceki": "771 / deu / 772 / eng",
+          "yeni": "771 / deu"
         }
       }
     },
@@ -113,18 +118,8 @@
       "kanal_adi": "Cartoonito Deutschland",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "1280 / deu / 1281 / eng",
-          "yeni": "1280 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:288",
-      "kanal_adi": "Sky Sport 3 Deutschland",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "0 / 0",
-          "yeni": "2306 / 2308"
+          "onceki": "1280 / deu",
+          "yeni": "1280 / deu / 1281 / eng"
         }
       }
     },
@@ -133,8 +128,8 @@
       "kanal_adi": "HISTORY Channel",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "771 / ger / 772 / eng",
-          "yeni": "771 / ger"
+          "onceki": "771 / ger",
+          "yeni": "771 / ger / 772 / eng"
         }
       }
     },
@@ -143,8 +138,8 @@
       "kanal_adi": "Sky Showcase",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "1283 / deu",
-          "yeni": "1283 / deu / 1284 / eng"
+          "onceki": "1283 / deu / 1284 / eng",
+          "yeni": "1283 / deu"
         }
       }
     },
@@ -153,13 +148,27 @@
       "kanal_adi": "Motorvision+",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "1024 / ger",
-          "yeni": "1024 / ger / 1025 / eng"
+          "onceki": "1024 / ger / 1025 / eng",
+          "yeni": "1024 / ger"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "astra_19_2:11068:V:22000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 9,
+          "yeni": 10
+        },
+        "tv_sayisi": {
+          "onceki": 8,
+          "yeni": 9
+        }
+      }
+    }
+  ]
 }

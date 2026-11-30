@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-29T22:03:04.846465+00:00",
+  "generated_utc": "2026-11-30T13:00:48.924406+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-11-29"
+    "last_updated": "2026-11-30"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -6338,7 +6338,7 @@
       "tp_id": "astra_28_2:11141:H:23000"
     },
     {
-      "name": "NickToons Ireland",
+      "name": "Nicktoons",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -6365,7 +6365,7 @@
       "tid": 2069,
       "source_channel_id": 92000,
       "source_transponder_id": 10976,
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "tp_id": "astra_28_2:11141:H:23000"
     },
     {
@@ -6586,7 +6586,7 @@
       "tp_id": "astra_28_2:11141:H:23000"
     },
     {
-      "name": "Nick Jr Too Ireland",
+      "name": "Nick Jr. Too",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -6613,7 +6613,7 @@
       "tid": 2069,
       "source_channel_id": 127265,
       "source_transponder_id": 10976,
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "tp_id": "astra_28_2:11141:H:23000"
     },
     {
@@ -7857,7 +7857,7 @@
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
-      "name": "Nick Jr Too UK",
+      "name": "Nick Jr. Too",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -7884,7 +7884,7 @@
       "tid": 2109,
       "source_channel_id": 145049,
       "source_transponder_id": 14019,
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
@@ -7919,7 +7919,7 @@
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
-      "name": "Nick SpongeBob",
+      "name": "Nicktoons",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -7946,7 +7946,7 @@
       "tid": 2109,
       "source_channel_id": 175480,
       "source_transponder_id": 14019,
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
@@ -21993,7 +21993,7 @@
       "tp_id": "astra_28_2:12266:H:27500"
     },
     {
-      "name": "Sky Cinema Greats HD",
+      "name": "Favourites HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -22020,7 +22020,7 @@
       "tid": 2030,
       "source_channel_id": 125797,
       "source_transponder_id": 11724,
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
@@ -22272,7 +22272,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Spider-Man HD",
+      "name": "SkyAnimationHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -22299,7 +22299,7 @@
       "tid": 2030,
       "source_channel_id": 175638,
       "source_transponder_id": 11724,
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
