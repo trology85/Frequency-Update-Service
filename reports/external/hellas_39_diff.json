@@ -1,23 +1,133 @@
 {
   "uydu_id": "hellas_39",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "olusturma_zamani_utc": "2026-11-30T13:00:29.142254+00:00",
+  "olusturma_zamani_utc": "2026-12-01T05:34:00.064296+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 589,
-    "yeni_kanal": 590,
-    "eklenen_kanal": 1,
-    "silinen_kanal": 0,
+    "onceki_kanal": 590,
+    "yeni_kanal": 595,
+    "eklenen_kanal": 6,
+    "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
-    "onceki_tp": 34,
+    "onceki_tp": 35,
     "yeni_tp": 35,
     "eklenen_tp": 1,
-    "silinen_tp": 0,
+    "silinen_tp": 1,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [
+    {
+      "kanal_adi": "ALPHA ΚΥΠΡΟΥ HD",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "video_pid": "1000",
+      "ses_pid": "2000 / gre,ell",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "hellas_39:11778:H:16515",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    },
+    {
+      "kanal_adi": "Extra",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "video_pid": "1004",
+      "ses_pid": "2004 / gre,ell",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "11",
+      "paket": "",
+      "tp_id": "hellas_39:11778:H:16515",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    },
+    {
+      "kanal_adi": "ANT1 HD",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "video_pid": "1001",
+      "ses_pid": "2001 / gre,ell",
+      "uydu": "HellasSat 4",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "2",
+      "paket": "",
+      "tp_id": "hellas_39:11778:H:16515",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    },
+    {
+      "kanal_adi": "Omega Channel HD",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "video_pid": "1003",
+      "ses_pid": "2003 / gre,ell",
+      "uydu": "HellasSat 4",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "3",
+      "paket": "",
+      "tp_id": "hellas_39:11778:H:16515",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    },
+    {
+      "kanal_adi": "SIGMA HD",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "video_pid": "1006",
+      "ses_pid": "2006 / gre,ell",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "4",
+      "paket": "",
+      "tp_id": "hellas_39:11778:H:16515",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    },
+    {
+      "kanal_adi": "Capital",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "video_pid": "1002",
+      "ses_pid": "2002 / gre,ell",
+      "uydu": "HellasSat 4",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "5",
+      "paket": "",
+      "tp_id": "hellas_39:11778:H:16515",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    }
+  ],
+  "silinen_kanallar": [
     {
       "kanal_adi": "tur-69",
       "frekans": 12524,
@@ -37,9 +147,24 @@
       "kapsama": "EuropeFSS"
     }
   ],
-  "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [
+    {
+      "tp_id": "hellas_39:11778:H:16515",
+      "frekans": 11778,
+      "polarizasyon": "H",
+      "sembol_orani": 16515,
+      "fec": "5/6",
+      "uydu": "HellasSat 4",
+      "kapsama": "EuropeBSS",
+      "kanal_sayisi": 6,
+      "tv_sayisi": 6,
+      "radyo_sayisi": 0,
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E"
+    }
+  ],
+  "silinen_transponderler": [
     {
       "tp_id": "hellas_39:12524:H:7200",
       "frekans": 12524,
@@ -55,6 +180,5 @@
       "konum_adi": "Hellas Sat 39.0°E"
     }
   ],
-  "silinen_transponderler": [],
   "degisen_transponderler": []
 }

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-30T13:00:29.249406+00:00",
+  "run_utc": "2026-12-01T05:34:00.181412+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-30T13:00:30.912174+00:00",
+  "run_utc": "2026-12-01T05:34:01.387299+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
       "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
-      "bytes": 331652,
+      "bytes": 331301,
       "frequency_rows": 103,
       "channel_rows": 177,
       "advertised_records": 248,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-30T13:00:32.211088+00:00",
+  "generated_utc": "2026-12-01T05:34:02.807231+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-30T13:00:32.656300+00:00",
+  "run_utc": "2026-12-01T05:34:03.354327+00:00",
   "ok": true,
   "should_publish": false,
   "source": "Satbeams API",

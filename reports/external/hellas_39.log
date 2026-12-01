@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-30T13:00:24.138031+00:00",
+  "run_utc": "2026-12-01T05:33:54.807738+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 37,
-      "channels": 606,
-      "raw_channel_rows": 606,
+      "transponders": 38,
+      "channels": 612,
+      "raw_channel_rows": 612,
       "raw_file": "raw/satbeams/hellas_39.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-30T13:00:25.846189+00:00",
+  "run_utc": "2026-12-01T05:33:56.250939+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 916578,
+      "bytes": 919702,
       "frequency_rows": 142,
-      "channel_rows": 606,
-      "advertised_records": 717,
+      "channel_rows": 604,
+      "advertised_records": 715,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hellas_39.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-30T13:00:28.087759+00:00",
+  "generated_utc": "2026-12-01T05:33:58.689928+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-11-27"
+      "source_updated": "2026-12-01"
     }
   ]
 }
@@ -68,11 +68,11 @@
       "id": "hellas_39",
       "ok": true,
       "transponders": 35,
-      "channels": 604,
-      "tv": 567,
+      "channels": 609,
+      "tv": 572,
       "radio": 37,
-      "sd": 311,
-      "hd": 108,
+      "sd": 313,
+      "hd": 111,
       "uhd_4k": 148,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/hellas_39.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-30T13:00:29.108651+00:00",
+  "run_utc": "2026-12-01T05:34:00.027178+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,21 +114,21 @@
       "errors": [],
       "warnings": [],
       "transponders": 35,
-      "channels": 604,
-      "tv": 567,
+      "channels": 609,
+      "tv": 572,
       "radio": 37,
-      "sd": 311,
-      "hd": 108,
+      "sd": 313,
+      "hd": 111,
       "uhd_4k": 148,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "71c9432fc72d5f8ece4aefdf5fa395b74bc062fccd7acafce17fab9498660967",
-      "current_hash": "5a9b8eb3d0fd0da0339bbf2b4e6c2171cc21f90fef0db6146319e829af0d7a24",
+      "candidate_hash": "adda91b30c6d680287d9625a7f6ee0fc22ace535cff499d0b0825432fa7189f9",
+      "current_hash": "71c9432fc72d5f8ece4aefdf5fa395b74bc062fccd7acafce17fab9498660967",
       "changed": true,
-      "added": 1,
-      "removed": 0,
+      "added": 6,
+      "removed": 1,
       "updated": 0
     }
   ]

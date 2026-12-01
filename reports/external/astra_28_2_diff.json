@@ -1,87 +1,78 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-11-30T13:00:49.058707+00:00",
+  "olusturma_zamani_utc": "2026-12-01T05:34:19.978256+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 826,
-    "yeni_kanal": 826,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 828,
+    "eklenen_kanal": 2,
     "silinen_kanal": 0,
-    "degisen_kanal": 6,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 60,
-    "yeni_tp": 60,
-    "eklenen_tp": 0,
+    "yeni_tp": 61,
+    "eklenen_tp": 1,
     "silinen_tp": 0,
     "degisen_tp": 0
   },
-  "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [
+  "eklenen_kanallar": [
     {
-      "anahtar": "astra_28_2|astra_28_2:11141:H:23000|sid:51082",
-      "kanal_adi": "Nicktoons",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "NickToons Ireland",
-          "yeni": "Nicktoons"
-        }
-      }
+      "kanal_adi": "U2MON",
+      "frekans": 12246,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "513",
+      "ses_pid": "643 / nar / 642 / eng / 682 / eng",
+      "uydu": "Astra 2G",
+      "kalite": "4K",
+      "tur": "TV",
+      "sid": "9009",
+      "paket": "",
+      "tp_id": "astra_28_2:12246:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
     },
     {
-      "anahtar": "astra_28_2|astra_28_2:11141:H:23000|sid:51092",
-      "kanal_adi": "Nick Jr. Too",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Nick Jr Too Ireland",
-          "yeni": "Nick Jr. Too"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_28_2|astra_28_2:11306:H:27500|sid:2110",
-      "kanal_adi": "Nick Jr. Too",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Nick Jr Too UK",
-          "yeni": "Nick Jr. Too"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_28_2|astra_28_2:11306:H:27500|sid:2112",
-      "kanal_adi": "Nicktoons",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Nick SpongeBob",
-          "yeni": "Nicktoons"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:3815",
-      "kanal_adi": "Favourites HD",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Sky Cinema Greats HD",
-          "yeni": "Favourites HD"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6033",
-      "kanal_adi": "SkyAnimationHD",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Spider-Man HD",
-          "yeni": "SkyAnimationHD"
-        }
-      }
+      "kanal_adi": "U1MON",
+      "frekans": 12246,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "512",
+      "ses_pid": "640 / nar / 641 / eng / 681 / eng",
+      "uydu": "Astra 2G",
+      "kalite": "4K",
+      "tur": "TV",
+      "sid": "9701",
+      "paket": "",
+      "tp_id": "astra_28_2:12246:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
     }
   ],
-  "eklenen_transponderler": [],
+  "silinen_kanallar": [],
+  "degisen_kanallar": [],
+  "eklenen_transponderler": [
+    {
+      "tp_id": "astra_28_2:12246:V:27500",
+      "frekans": 12246,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "uydu": "Astra 2G",
+      "kapsama": "Europe",
+      "kanal_sayisi": 2,
+      "tv_sayisi": 2,
+      "radyo_sayisi": 0,
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E"
+    }
+  ],
   "silinen_transponderler": [],
   "degisen_transponderler": []
 }

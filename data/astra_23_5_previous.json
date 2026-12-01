@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-11-28T11:26:10.496838+00:00",
+  "guncelleme_tarihi": "2026-11-29T22:02:59.920992+00:00",
   "uydu_adi": "Astra 3B/3C 23.5°E",
   "toplam_kanal": 649,
   "toplam_tp": 34,
@@ -10570,7 +10570,7 @@
       "sembol_orani": 29999,
       "fec": "2/3",
       "video_pid": "6332",
-      "ses_pid": "6372",
+      "ses_pid": "6372 / ukr",
       "uydu": "Astra 3C",
       "kalite": "SD",
       "tur": "TV",

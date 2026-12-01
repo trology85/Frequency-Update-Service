@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-11-30T13:00:08.119435+00:00",
+  "run_utc": "2026-12-01T05:33:36.698904+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 94,
-      "channels": 989,
-      "raw_channel_rows": 989,
+      "transponders": 95,
+      "channels": 990,
+      "raw_channel_rows": 990,
       "raw_file": "raw/satbeams/astra_19_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-11-30T13:00:10.047287+00:00",
+  "run_utc": "2026-12-01T05:33:38.153306+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1359255,
-      "frequency_rows": 136,
-      "channel_rows": 1059,
-      "advertised_records": 1101,
+      "bytes": 1360127,
+      "frequency_rows": 137,
+      "channel_rows": 1060,
+      "advertised_records": 1103,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_19_2.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-11-30T13:00:13.398559+00:00",
+  "generated_utc": "2026-12-01T05:33:41.954345+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-11-26"
+      "source_updated": "2026-12-01"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-11-30T13:00:15.255394+00:00",
+  "run_utc": "2026-12-01T05:33:44.484871+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "907ada927a7502b8e6f60e0b496dddb35f68787d3be928710f2c4c7d1d4c1d40",
-      "current_hash": "f8f91604a0530eb43cf510b9c86d344d2c03940888ce3afaa8e4816b8830bcc6",
-      "changed": true,
-      "added": 1,
+      "current_hash": "907ada927a7502b8e6f60e0b496dddb35f68787d3be928710f2c4c7d1d4c1d40",
+      "changed": false,
+      "added": 0,
       "removed": 0,
-      "updated": 12
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

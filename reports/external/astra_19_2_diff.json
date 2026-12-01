@@ -1,174 +1,26 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-11-30T13:00:15.308044+00:00",
+  "olusturma_zamani_utc": "2026-12-01T05:33:44.542130+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 954,
+    "onceki_kanal": 955,
     "yeni_kanal": 955,
-    "eklenen_kanal": 1,
+    "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 11,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
     "yeni_tp": 93,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "EURONEWS GERMAN SD",
-      "frekans": 11068,
-      "polarizasyon": "V",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "2321",
-      "ses_pid": "2331 / ger",
-      "uydu": "Astra 1P",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31354",
-      "paket": "TSA",
-      "tp_id": "astra_19_2:11068:V:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE1"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "astra_19_2|astra_19_2:11582:H:22000|sid:10326",
-      "kanal_adi": "Bayerisches Fernsehen Nord",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "5211",
-          "yeni": "5201"
-        },
-        "ses_pid": {
-          "onceki": "5212 / deu / 5213 / mis / 5217 / 000,qaa,qad / 5216 / deu",
-          "yeni": "5202 / deu / 5203 / mis / 5207 / 5206 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
-      "kanal_adi": "Sky Cinema Feelgood",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "771 / deu / 772 / eng",
-          "yeni": "771 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:141",
-      "kanal_adi": "Sky Sport Mix",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "258 / 260",
-          "yeni": "258"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
-      "kanal_adi": "Sky Documentaries",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "515 / deu / 516 / eng",
-          "yeni": "515 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:114",
-      "kanal_adi": "Sky Sport Tennis",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "1026",
-          "yeni": "1026 / 1028"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:145",
-      "kanal_adi": "Sky Sport Premier League",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "3842 / 3844",
-          "yeni": "3842"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:107",
-      "kanal_adi": "Sky Cinema Classics",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "771 / deu / 772 / eng",
-          "yeni": "771 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:28",
-      "kanal_adi": "Cartoonito Deutschland",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "1280 / deu",
-          "yeni": "1280 / deu / 1281 / eng"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:113",
-      "kanal_adi": "HISTORY Channel",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "771 / ger",
-          "yeni": "771 / ger / 772 / eng"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:142",
-      "kanal_adi": "Sky Showcase",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "1283 / deu / 1284 / eng",
-          "yeni": "1283 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:168",
-      "kanal_adi": "Motorvision+",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "1024 / ger / 1025 / eng",
-          "yeni": "1024 / ger"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "astra_19_2:11068:V:22000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 9,
-          "yeni": 10
-        },
-        "tv_sayisi": {
-          "onceki": 8,
-          "yeni": 9
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }
