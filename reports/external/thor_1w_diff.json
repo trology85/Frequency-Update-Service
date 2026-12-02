@@ -1,26 +1,152 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-01T05:34:27.096616+00:00",
+  "olusturma_zamani_utc": "2026-12-02T12:55:07.579035+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 869,
     "yeni_kanal": 869,
-    "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "eklenen_kanal": 1,
+    "silinen_kanal": 1,
+    "degisen_kanal": 6,
     "tur_degisen_kanal": 0,
     "onceki_tp": 67,
     "yeni_tp": 67,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 2
   },
-  "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "Kuukauden kanava",
+      "frekans": 10809,
+      "polarizasyon": "H",
+      "sembol_orani": 25000,
+      "fec": "3/4",
+      "video_pid": "1412",
+      "ses_pid": "3343 / fre",
+      "uydu": "Thor 6",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "17084",
+      "paket": "Allente",
+      "tp_id": "thor_1w:10809:H:25000",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "K1"
+    }
+  ],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Kuukauden kanava",
+      "frekans": 10872,
+      "polarizasyon": "H",
+      "sembol_orani": 25000,
+      "fec": "3/4",
+      "video_pid": "1535",
+      "ses_pid": "3365 / eng / 4009 / rus",
+      "uydu": "Thor 6",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "17084",
+      "paket": "Allente",
+      "tp_id": "thor_1w:10872:H:25000",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "K1"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "thor_1w|thor_1w:11042:V:4100|sid:1",
+      "kanal_adi": "RomaniaTV HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12169:H:30000|sid:7022",
+      "kanal_adi": "Kanal 10 Sverige",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12169:H:30000|sid:7023",
+      "kanal_adi": "Sverigekanalen",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:17052",
+      "kanal_adi": "Yle Teema & Fem HD",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "4549 / fin",
+          "yeni": "4549 / fin / 4551 / dut"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7499",
+      "kanal_adi": "YLE TV 2",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3028 / fin / 4264 / dut",
+          "yeni": "3028 / fin / 4265 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7503",
+      "kanal_adi": "Yle Teema & Fem",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3534 / fin",
+          "yeni": "3534 / fin / 4547 / dut"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "thor_1w:10809:H:25000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 9,
+          "yeni": 10
+        },
+        "tv_sayisi": {
+          "onceki": 9,
+          "yeni": 10
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w:10872:H:25000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 9,
+          "yeni": 8
+        },
+        "tv_sayisi": {
+          "onceki": 9,
+          "yeni": 8
+        }
+      }
+    }
+  ]
 }

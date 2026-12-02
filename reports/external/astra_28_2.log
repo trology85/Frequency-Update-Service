@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:14.733805+00:00",
+  "run_utc": "2026-12-02T12:54:55.788856+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-01T05:34:16.156854+00:00",
+  "run_utc": "2026-12-02T12:54:57.672009+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-28.2E",
       "title": "Astra 2E / Astra 2F / Astra 2G (28.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 895487,
+      "bytes": 896272,
       "frequency_rows": 144,
       "channel_rows": 581,
       "advertised_records": 679,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-01T05:34:18.549837+00:00",
+  "generated_utc": "2026-12-02T12:55:00.233411+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,9 +71,9 @@
       "channels": 840,
       "tv": 787,
       "radio": 53,
-      "sd": 566,
-      "hd": 215,
-      "uhd_4k": 6,
+      "sd": 565,
+      "hd": 217,
+      "uhd_4k": 5,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/astra_28_2.json"
     }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:19.932839+00:00",
+  "run_utc": "2026-12-02T12:55:01.072776+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -117,19 +117,19 @@
       "channels": 840,
       "tv": 787,
       "radio": 53,
-      "sd": 566,
-      "hd": 215,
-      "uhd_4k": 6,
+      "sd": 565,
+      "hd": 217,
+      "uhd_4k": 5,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "5c0b48b7117bb243e25e26dff4f9c122b0044e8c39b9575c0aba445cda9b7d70",
-      "current_hash": "1c4d3fbb609ee6198d46eff61453acda0b91a88e3a8c0ba46150d1ff57d8559e",
+      "candidate_hash": "da0c085fda39c78d6ff6d54fa55b4a162e8ef5dbee65e621033e7ac397214bf5",
+      "current_hash": "5c0b48b7117bb243e25e26dff4f9c122b0044e8c39b9575c0aba445cda9b7d70",
       "changed": true,
-      "added": 2,
+      "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 2
     }
   ]
 }

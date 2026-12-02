@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:20.102737+00:00",
+  "run_utc": "2026-12-02T12:55:01.193453+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-01T05:34:21.541352+00:00",
+  "run_utc": "2026-12-02T12:55:03.097749+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1362026,
+      "bytes": 1362276,
       "frequency_rows": 154,
       "channel_rows": 1025,
       "advertised_records": 1118,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-01T05:34:24.756392+00:00",
+  "generated_utc": "2026-12-02T12:55:06.186425+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 869,
       "tv": 765,
       "radio": 104,
-      "sd": 394,
-      "hd": 368,
+      "sd": 393,
+      "hd": 369,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "candidate": "candidate/satbeams/thor_1w.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:27.036708+00:00",
+  "run_utc": "2026-12-02T12:55:07.535868+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -117,20 +117,20 @@
       "channels": 869,
       "tv": 765,
       "radio": 104,
-      "sd": 394,
-      "hd": 368,
+      "sd": 393,
+      "hd": 369,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "419ce1b496ae16e636fd6b61c774889a826015783528319aef0bc2678f94b163",
+      "candidate_hash": "21c0710615eab70fc15a2d58d85c626090056f041b679558893dbd446badd96f",
       "current_hash": "419ce1b496ae16e636fd6b61c774889a826015783528319aef0bc2678f94b163",
-      "changed": false,
-      "added": 0,
-      "removed": 0,
-      "updated": 0
+      "changed": true,
+      "added": 1,
+      "removed": 1,
+      "updated": 6
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

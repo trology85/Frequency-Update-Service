@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-30T13:00:55.440665+00:00",
+  "generated_utc": "2026-12-02T12:55:07.453302+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-12-02"
   },
   "satellite": {
     "id": "thor_1w",
@@ -16,8 +16,8 @@
     "channels": 869,
     "tv": 765,
     "radio": 104,
-    "sd": 394,
-    "hd": 368,
+    "sd": 393,
+    "hd": 369,
     "uhd_4k": 0,
     "unknown_quality": 3
   },
@@ -164,8 +164,8 @@
       "network": "Allente",
       "nid": 70,
       "tid": 65,
-      "channel_count": 9,
-      "tv_count": 9,
+      "channel_count": 10,
+      "tv_count": 10,
       "radio_count": 0,
       "source_transponder_id": 4004
     },
@@ -206,8 +206,8 @@
       "network": "Allente",
       "nid": 70,
       "tid": 72,
-      "channel_count": 9,
-      "tv_count": 9,
+      "channel_count": 8,
+      "tv_count": 8,
       "radio_count": 0,
       "source_transponder_id": 7123
     },
@@ -4315,6 +4315,37 @@
       "tp_id": "thor_1w:10809:H:25000"
     },
     {
+      "name": "Kuukauden kanava",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "spacecraft": "Thor 6",
+      "position": "0.8W",
+      "frequency": 10809,
+      "polarization": "H",
+      "symbol_rate": 25000,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 17084,
+      "country": "",
+      "country_code": "",
+      "beam": "K1",
+      "provider": "Allente",
+      "package": "Allente",
+      "encryption": "Videoguard / Conax / Nagravision",
+      "free_to_air": false,
+      "compression": "MPEG-4",
+      "vpid": 1412,
+      "audio": "3343 / fre",
+      "nid": 70,
+      "tid": 65,
+      "source_channel_id": 163880,
+      "source_transponder_id": 4004,
+      "updated": "2026-12-01",
+      "tp_id": "thor_1w:10809:H:25000"
+    },
+    {
       "name": "TV 2 / Midt-Vest",
       "type": "TV",
       "quality": "HD",
@@ -4930,37 +4961,6 @@
       "nid": 70,
       "tid": 72,
       "source_channel_id": 163462,
-      "source_transponder_id": 7123,
-      "updated": "2026-11-12",
-      "tp_id": "thor_1w:10872:H:25000"
-    },
-    {
-      "name": "Kuukauden kanava",
-      "type": "TV",
-      "quality": "HD",
-      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "spacecraft": "Thor 6",
-      "position": "0.8W",
-      "frequency": 10872,
-      "polarization": "H",
-      "symbol_rate": 25000,
-      "fec": "3/4",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 17084,
-      "country": "",
-      "country_code": "",
-      "beam": "K1",
-      "provider": "Allente",
-      "package": "Allente",
-      "encryption": "Videoguard / Conax / Nagravision",
-      "free_to_air": false,
-      "compression": "MPEG-4",
-      "vpid": 1535,
-      "audio": "3365 / eng / 4009 / rus",
-      "nid": 70,
-      "tid": 72,
-      "source_channel_id": 163463,
       "source_transponder_id": 7123,
       "updated": "2026-11-12",
       "tp_id": "thor_1w:10872:H:25000"
@@ -5867,7 +5867,7 @@
     {
       "name": "RomaniaTV HD",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "spacecraft": "Intelsat 10-02 + MEV2",
       "position": "0.8W",
@@ -5892,7 +5892,7 @@
       "tid": 1,
       "source_channel_id": 178046,
       "source_transponder_id": 15257,
-      "updated": "2026-11-26",
+      "updated": "2026-12-02",
       "tp_id": "thor_1w:11042:V:4100"
     },
     {
@@ -19910,7 +19910,7 @@
     {
       "name": "Kanal 10 Sverige",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "spacecraft": "Thor 6",
       "position": "0.8W",
@@ -19935,13 +19935,13 @@
       "tid": 78,
       "source_channel_id": 153577,
       "source_transponder_id": 6498,
-      "updated": "2026-11-12",
+      "updated": "2026-12-02",
       "tp_id": "thor_1w:12169:H:30000"
     },
     {
       "name": "Sverigekanalen",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "spacecraft": "Thor 6",
       "position": "0.8W",
@@ -19966,7 +19966,7 @@
       "tid": 78,
       "source_channel_id": 153576,
       "source_transponder_id": 6498,
-      "updated": "2026-11-12",
+      "updated": "2026-12-02",
       "tp_id": "thor_1w:12169:H:30000"
     },
     {
@@ -26688,12 +26688,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1108,
-      "audio": "3028 / fin / 4264 / dut",
+      "audio": "3028 / fin / 4265 / eng",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153480,
       "source_transponder_id": 4014,
-      "updated": "2026-11-10",
+      "updated": "2026-12-01",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26719,12 +26719,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin",
+      "audio": "3534 / fin / 4547 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-11-10",
+      "updated": "2026-12-02",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26874,12 +26874,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin",
+      "audio": "4549 / fin / 4551 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-11-10",
+      "updated": "2026-12-02",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:00.181412+00:00",
+  "run_utc": "2026-12-02T12:54:40.888349+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-01T05:34:01.387299+00:00",
+  "run_utc": "2026-12-02T12:54:42.556823+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
       "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
-      "bytes": 331301,
+      "bytes": 331797,
       "frequency_rows": 103,
       "channel_rows": 177,
       "advertised_records": 248,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-01T05:34:02.807231+00:00",
+  "generated_utc": "2026-12-02T12:54:44.193613+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 151,
       "tv": 119,
       "radio": 32,
-      "sd": 78,
-      "hd": 41,
+      "sd": 74,
+      "hd": 45,
       "uhd_4k": 0,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/azerspace_46.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:03.354327+00:00",
+  "run_utc": "2026-12-02T12:54:44.548459+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -117,20 +117,20 @@
       "channels": 151,
       "tv": 119,
       "radio": 32,
-      "sd": 78,
-      "hd": 41,
+      "sd": 74,
+      "hd": 45,
       "uhd_4k": 0,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "fc64d1358457f0f5b7673e23bd82c994bf7d52b04f91465df409330f2c96f9a3",
+      "candidate_hash": "387b02470ecbad6d8ab4538ee4b885a6b6e65df104fc9a2b4025464197603080",
       "current_hash": "fc64d1358457f0f5b7673e23bd82c994bf7d52b04f91465df409330f2c96f9a3",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 4
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

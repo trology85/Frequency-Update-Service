@@ -1,26 +1,1921 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-01T05:33:44.542130+00:00",
+  "olusturma_zamani_utc": "2026-12-02T12:54:27.600700+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 955,
-    "yeni_kanal": 955,
-    "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "yeni_kanal": 989,
+    "eklenen_kanal": 50,
+    "silinen_kanal": 16,
+    "degisen_kanal": 57,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
     "yeni_tp": 93,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 9
   },
-  "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "Fut 24 HORAS",
+      "frekans": 10847,
+      "polarizasyon": "V",
+      "sembol_orani": 22000,
+      "fec": "5/6",
+      "video_pid": "173",
+      "ses_pid": "132 / spa",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "30107",
+      "paket": "Movistar+ Astra",
+      "tp_id": "astra_19_2:10847:V:22000",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "RFM",
+      "frekans": 11856,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3021 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "7230",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11856:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "CHERIE FM",
+      "frekans": 11856,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3121 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "7231",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11856:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "RADIO NOTRE DAME",
+      "frekans": 11856,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3221 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "7232",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11856:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "L'EQUIPE",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "310",
+      "ses_pid": "321 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "7603",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "BFM TV",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "410",
+      "ses_pid": "421 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "7604",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "RMC STORY",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "610",
+      "ses_pid": "621 / fre / 622 / 000,qaa,qad / 623 / 000,qaa,qad",
+      "uydu": "Astra 1P",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "7606",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "CANAL+LIVE 5",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "710",
+      "ses_pid": "721 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "7607",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "CANAL+LIVE 6",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "810",
+      "ses_pid": "821 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "7608",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "CANAL+LIVE 7",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1110",
+      "ses_pid": "1121 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "7611",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "NOVA",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3021 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "7630",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "RADIO FG",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3121 / fre",
+      "uydu": "Astra 1P",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "7631",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "F3 AQUITAINE",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "310",
+      "ses_pid": "321 / fre / 322 / 000,qaa,qad / 323 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8403",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NOVELAS+",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "710",
+      "ses_pid": "721 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8407",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "DORCEL XXX",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "810",
+      "ses_pid": "821 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8408",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "RFM TV",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "910",
+      "ses_pid": "921 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8409",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "TV BREIZH",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1010",
+      "ses_pid": "1021 / fre / 1022 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8410",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "PIWI+",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1210",
+      "ses_pid": "1221 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8412",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "PLANETE+CRIME",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1310",
+      "ses_pid": "1321 / fre / 1322 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8413",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "MELODY",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1510",
+      "ses_pid": "1521 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8415",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NICKELODEON",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1810",
+      "ses_pid": "1821 / fre / 1823 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8418",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "CANAL+LIVE 4",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1910",
+      "ses_pid": "1921 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "8419",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NOSTALGIE",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3021 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "8430",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "JAZZ RADIO",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3121 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "8431",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NRJ",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3221 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "8432",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "RIRE & CHANSONS",
+      "frekans": 12168,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3021 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "8830",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12168:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "TSF JAZZ",
+      "frekans": 12168,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3221 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "8832",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12168:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "CANAL+GRAND ECRAN",
+      "frekans": 12207,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "110",
+      "ses_pid": "121 / fre / 122 / 000,qaa,qad / 123 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9001",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12207:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "ICI",
+      "frekans": 12207,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3021 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9030",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12207:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "RFI INTERNAT",
+      "frekans": 12207,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3121 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9031",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12207:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "EUROPE 1",
+      "frekans": 12207,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3221 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9032",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12207:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "HISTOIRE TV",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "910",
+      "ses_pid": "921 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9409",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "BEIN SPORTS MAX 7",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1110",
+      "ses_pid": "1121 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9411",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "BEIN SPORTS MAX 8",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1210",
+      "ses_pid": "1221 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9412",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "BEIN SPORTS MAX 9",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1310",
+      "ses_pid": "1321 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9413",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "UNIONTV",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1810",
+      "ses_pid": "1821 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9418",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "F3 NORMANDIE H",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2010",
+      "ses_pid": "2021 / fre / 2022 / 000,qaa,qad / 2023 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "9420",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "F3 CHAMP ARDENNE",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2210",
+      "ses_pid": "2221 / fre / 2222 / 000,qaa,qad / 2223 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "9422",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "F3 LORRAINE",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2310",
+      "ses_pid": "2321 / fre / 2322 / 000,qaa,qad / 2323 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "9423",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "AUTOMOTO LA CHAINE",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2410",
+      "ses_pid": "2421 / fre / 2422 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9424",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "TOUTE L'HISTOIRE",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2510",
+      "ses_pid": "2521 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9425",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "BEIN SPORTS MAX 10",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2610",
+      "ses_pid": "2621 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9426",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "CHAINE EVENEMENT",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2710",
+      "ses_pid": "2721 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9427",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "DORCEL TV",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2810",
+      "ses_pid": "2821 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9428",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "ARTE",
+      "frekans": 12324,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1510",
+      "ses_pid": "1521 / fre / 1522 / 000,qaa,qad / 1523 / 000,qaa,qad / 1524 / ger",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9615",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12324:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "FRANCEINFO:",
+      "frekans": 12324,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1810",
+      "ses_pid": "1821 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9618",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12324:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "FRANCE INFO",
+      "frekans": 12324,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "3121 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9631",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12324:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "PINK X",
+      "frekans": 12363,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "110",
+      "ses_pid": "121 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9801",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12363:V:27500",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "BEUR FM",
+      "frekans": 12363,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "3021 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9830",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12363:V:27500",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "MELODY",
+      "frekans": 12363,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "0",
+      "ses_pid": "3221 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9832",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12363:V:27500",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    }
+  ],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "F3 CHAMP ARDENNE",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1110",
+      "ses_pid": "1121 / fra / 1122 / 000,qaa,qad / 1123 / 000,qaa,qad",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8911",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "F3 HNORMANDIE",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "1210",
+      "ses_pid": "1221 / fra / 1222 / 000,qaa,qad / 1223 / 000,qaa,qad",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8912",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "F3 LORRAINE",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2510",
+      "ses_pid": "2521 / fra / 2522 / 000,qaa,qad / 2523 / 000,qaa,qad",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8925",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "NOA",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2710",
+      "ses_pid": "2721 / fra",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8927",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "F3 COTE D,AZUR",
+      "frekans": 11934,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2910",
+      "ses_pid": "2921 / fra / 2922 / 000,qaa,qad / 2923 / 000,qaa,qad",
+      "uydu": "Astra 1P",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "8929",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:11934:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE2"
+    },
+    {
+      "kanal_adi": "Planète+ CRIME",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "910",
+      "ses_pid": "921 / fra / 922 / eng",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9409",
+      "paket": "Orange / Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "MELODY",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2010",
+      "ses_pid": "2021 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9420",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NICKELODEON",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2110",
+      "ses_pid": "2121 / fra / 2123 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9421",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "DORCEL XXX",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2210",
+      "ses_pid": "2221 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9422",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "DORCEL TV",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2310",
+      "ses_pid": "2321 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9423",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "CANAL+ LIVE 5",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2410",
+      "ses_pid": "2421 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9424",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "CANAL+ LIVE 4",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2510",
+      "ses_pid": "2521 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9425",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "PIWI+",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2610",
+      "ses_pid": "2621 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9426",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "RFM TV",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2710",
+      "ses_pid": "2721 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9427",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "TV BREIZH",
+      "frekans": 12090,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "2810",
+      "ses_pid": "2821 / fra / 2822 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "9428",
+      "paket": "Canal+ France",
+      "tp_id": "astra_19_2:12090:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "F3 BNORMANDIE",
+      "frekans": 12207,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "710",
+      "ses_pid": "721 / fra / 722 / 000,qaa,qad / 723 / 000,qaa,qad",
+      "uydu": "Astra 1N",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "9007",
+      "paket": "Orange / Canal+ France",
+      "tp_id": "astra_19_2:12207:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11401",
+      "kanal_adi": "LA 2",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11402",
+      "kanal_adi": "24h",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11403",
+      "kanal_adi": "Clan",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11404",
+      "kanal_adi": "Teledeporte",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11405",
+      "kanal_adi": "TRECE",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11406",
+      "kanal_adi": "DKISS",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11407",
+      "kanal_adi": "A Punt HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11408",
+      "kanal_adi": "ETB-1 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11409",
+      "kanal_adi": "TPA Asturias HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10729:V:23500|sid:11410",
+      "kanal_adi": "Canal Sur",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10803:H:22000|sid:5500",
+      "kanal_adi": "DISNEY TV HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Disney Channel Deutschland HD",
+          "yeni": "DISNEY TV HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10803:H:22000|sid:5510",
+      "kanal_adi": "DISNEY TV HD Austria",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Disney Channel Austria HD",
+          "yeni": "DISNEY TV HD Austria"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10847:V:22000|sid:30105",
+      "kanal_adi": "M Baloncesto 3",
+      "degisiklikler": {
+        "video_pid": {
+          "onceki": "162",
+          "yeni": "166"
+        },
+        "ses_pid": {
+          "onceki": "88 / spa / 89 / 90",
+          "yeni": "104 / spa"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11200",
+      "kanal_adi": "Anténa 3",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11201",
+      "kanal_adi": "Neox",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11202",
+      "kanal_adi": "Nova España",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11203",
+      "kanal_adi": "Atreseries",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11204",
+      "kanal_adi": "La Sexta",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11205",
+      "kanal_adi": "Mega España",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11207",
+      "kanal_adi": "FDF (Factoría de Ficción)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11208",
+      "kanal_adi": "Boing Spain",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11209",
+      "kanal_adi": "Cuatro",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11210",
+      "kanal_adi": "Divinity",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11211",
+      "kanal_adi": "Energy España",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11212",
+      "kanal_adi": "Be Mad",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11009:V:23500|sid:11213",
+      "kanal_adi": "Real Madrid TV Español",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11068:V:22000|sid:31304",
+      "kanal_adi": "Die Neue Zeit TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11229:V:22000|sid:5050",
+      "kanal_adi": "Aragon TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11229:V:22000|sid:5051",
+      "kanal_adi": "IB3",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11229:V:22000|sid:5052",
+      "kanal_adi": "LA 7 Castilaleon",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11229:V:22000|sid:5053",
+      "kanal_adi": "Extremadura TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11229:V:22000|sid:5054",
+      "kanal_adi": "TVG1",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11288:V:22000|sid:4250",
+      "kanal_adi": "LA 7 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11288:V:22000|sid:4251",
+      "kanal_adi": "TV 3 Cat",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11288:V:22000|sid:4252",
+      "kanal_adi": "TeleMadrid",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11288:V:22000|sid:4253",
+      "kanal_adi": "TV Canaria",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11288:V:22000|sid:4254",
+      "kanal_adi": "CMM TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11288:V:22000|sid:4255",
+      "kanal_adi": "LA Septima",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11523:H:22000|sid:28370",
+      "kanal_adi": "WDR Mediathek (Internet)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11523:H:22000|sid:28371",
+      "kanal_adi": "arte Mediathek (Internet)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
+      "kanal_adi": "Sky Cinema Feelgood",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "771 / deu",
+          "yeni": "771 / deu / 772 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:141",
+      "kanal_adi": "Sky Sport Mix",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "258",
+          "yeni": "258 / 260"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
+      "kanal_adi": "Sky Documentaries",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu",
+          "yeni": "515 / deu / 516 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:114",
+      "kanal_adi": "Sky Sport Tennis",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1026 / 1028",
+          "yeni": "1026"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:144",
+      "kanal_adi": "Sky Sport Golf",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2050",
+          "yeni": "2050 / 2052"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12207:V:29700|sid:9010",
+      "kanal_adi": "Infosport+",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1021 / fra / 1023 / 000,qaa,qad",
+          "yeni": "1021 / fra / 1022 / 000,qaa,qad"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12324:V:29700|sid:9606",
+      "kanal_adi": "beIN Sports Max 8 France",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "621 / fre",
+          "yeni": "621 / fre / 622 / 000,qaa,qad / 623 / 000,qaa,qad"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12324:V:29700|sid:9607",
+      "kanal_adi": "beIN Sports Max 9 France",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "721 / fre",
+          "yeni": "721 / fre / 722 / 000,qaa,qad / 723 / 000,qaa,qad"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12324:V:29700|sid:9608",
+      "kanal_adi": "beIN Sports Max 10 France",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "821 / fre",
+          "yeni": "821 / fre / 822 / 000,qaa,qad / 823 / 000,qaa,qad"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12324:V:29700|sid:9610",
+      "kanal_adi": "Ciné + Family",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1021 / fre / 1022 / fre",
+          "yeni": "1021 / fre / 1022 / fre / 1023 / 000,qaa,qad"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12324:V:29700|sid:9614",
+      "kanal_adi": "Union TV",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1421 / fre",
+          "yeni": "1421 / fre / 1422 / 000,qaa,qad / 1423 / 000,qaa,qad"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12324:V:29700|sid:9616",
+      "kanal_adi": "CANAL+LIVE 10",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Novelas+",
+          "yeni": "CANAL+LIVE 10"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12363:V:27500|sid:9102",
+      "kanal_adi": "AUDIO PRIMO",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1971 / fra",
+          "yeni": "2421 / fra"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12402:V:29700|sid:10011",
+      "kanal_adi": "CANAL+LIVE 8",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "PINK X",
+          "yeni": "CANAL+LIVE 8"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12402:V:29700|sid:10012",
+      "kanal_adi": "CANAL+LIVE 9",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Chaine Evenement",
+          "yeni": "CANAL+LIVE 9"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12460:H:27500|sid:1793",
+      "kanal_adi": "DISNEY TV",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Disney Channel",
+          "yeni": "DISNEY TV"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12515:H:22000|sid:4127",
+      "kanal_adi": "Canal+ Action B2B",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "astra_19_2:10847:V:22000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 14,
+          "yeni": 15
+        },
+        "tv_sayisi": {
+          "onceki": 10,
+          "yeni": 11
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:11856:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 9,
+          "yeni": 12
+        },
+        "radyo_sayisi": {
+          "onceki": 0,
+          "yeni": 3
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:11934:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 22,
+          "yeni": 25
+        },
+        "tv_sayisi": {
+          "onceki": 22,
+          "yeni": 23
+        },
+        "radyo_sayisi": {
+          "onceki": 0,
+          "yeni": 2
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:12090:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 16,
+          "yeni": 19
+        },
+        "radyo_sayisi": {
+          "onceki": 0,
+          "yeni": 3
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:12168:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 15,
+          "yeni": 17
+        },
+        "radyo_sayisi": {
+          "onceki": 0,
+          "yeni": 2
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:12207:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 13,
+          "yeni": 16
+        },
+        "radyo_sayisi": {
+          "onceki": 0,
+          "yeni": 3
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:12285:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 42,
+          "yeni": 55
+        },
+        "tv_sayisi": {
+          "onceki": 13,
+          "yeni": 26
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:12324:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 16,
+          "yeni": 19
+        },
+        "tv_sayisi": {
+          "onceki": 16,
+          "yeni": 18
+        },
+        "radyo_sayisi": {
+          "onceki": 0,
+          "yeni": 1
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2:12363:V:27500",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 2,
+          "yeni": 5
+        },
+        "tv_sayisi": {
+          "onceki": 1,
+          "yeni": 2
+        },
+        "radyo_sayisi": {
+          "onceki": 1,
+          "yeni": 3
+        }
+      }
+    }
+  ]
 }

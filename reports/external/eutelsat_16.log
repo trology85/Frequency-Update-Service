@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:03.466356+00:00",
+  "run_utc": "2026-12-02T12:54:44.629223+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 78,
-      "channels": 1042,
-      "raw_channel_rows": 1042,
+      "transponders": 79,
+      "channels": 1040,
+      "raw_channel_rows": 1040,
       "raw_file": "raw/satbeams/eutelsat_16.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-01T05:34:04.947254+00:00",
+  "run_utc": "2026-12-02T12:54:46.530646+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-16E",
       "title": "Eutelsat 16D (16°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1142305,
-      "frequency_rows": 205,
+      "bytes": 1143328,
+      "frequency_rows": 206,
       "channel_rows": 843,
-      "advertised_records": 998,
+      "advertised_records": 999,
       "block_markers": [],
       "raw_file": "raw/kingofsat/eutelsat_16.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-01T05:34:07.738572+00:00",
+  "generated_utc": "2026-12-02T12:54:49.247939+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,13 +67,13 @@
     {
       "id": "eutelsat_16",
       "ok": true,
-      "transponders": 63,
-      "channels": 988,
-      "tv": 823,
+      "transponders": 62,
+      "channels": 984,
+      "tv": 819,
       "radio": 165,
-      "sd": 555,
-      "hd": 210,
-      "uhd_4k": 58,
+      "sd": 562,
+      "hd": 239,
+      "uhd_4k": 18,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/eutelsat_16.json"
     }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-01T05:34:09.441580+00:00",
+  "run_utc": "2026-12-02T12:54:50.284818+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 63,
-      "channels": 988,
-      "tv": 823,
+      "transponders": 62,
+      "channels": 984,
+      "tv": 819,
       "radio": 165,
-      "sd": 555,
-      "hd": 210,
-      "uhd_4k": 58,
+      "sd": 562,
+      "hd": 239,
+      "uhd_4k": 18,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "5cf1286c8613f6235b9294e4e86ef7476f4c951eba7c695a236a2b4fc31baf25",
+      "candidate_hash": "ee199c4ed1c8675978b678af7c0684224837fc5706bcc0340928428019215d07",
       "current_hash": "5cf1286c8613f6235b9294e4e86ef7476f4c951eba7c695a236a2b4fc31baf25",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 0
+      "removed": 4,
+      "updated": 42
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

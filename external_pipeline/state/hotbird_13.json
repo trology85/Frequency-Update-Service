@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-30T13:00:23.825556+00:00",
+  "generated_utc": "2026-12-02T12:54:35.550325+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-02"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -13,13 +13,13 @@
   },
   "counts": {
     "transponders": 85,
-    "channels": 1344,
-    "tv": 1107,
+    "channels": 1339,
+    "tv": 1102,
     "radio": 237,
-    "sd": 566,
-    "hd": 527,
+    "sd": 558,
+    "hd": 529,
     "uhd_4k": 8,
-    "unknown_quality": 6
+    "unknown_quality": 7
   },
   "transponders": [
     {
@@ -311,8 +311,8 @@
       "network": "GlobeCast",
       "nid": 318,
       "tid": 12600,
-      "channel_count": 21,
-      "tv_count": 17,
+      "channel_count": 16,
+      "tv_count": 12,
       "radio_count": 4,
       "source_transponder_id": 3399
     },
@@ -2122,7 +2122,7 @@
     {
       "name": "TRAVELXP 4K",
       "type": "TV",
-      "quality": "4K",
+      "quality": "UNKNOWN",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -2147,7 +2147,7 @@
       "tid": 11100,
       "source_channel_id": 102179,
       "source_transponder_id": 10921,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:10727:H:30000"
     },
     {
@@ -2370,7 +2370,7 @@
     {
       "name": "Greater Love Encoder",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -2395,7 +2395,7 @@
       "tid": 11100,
       "source_channel_id": 169157,
       "source_transponder_id": 10921,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:10727:H:30000"
     },
     {
@@ -4507,7 +4507,7 @@
       "tp_id": "hotbird_13:10796:V:27500"
     },
     {
-      "name": "Nuta Gold",
+      "name": "Music Gold",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
@@ -4534,11 +4534,11 @@
       "tid": 11400,
       "source_channel_id": 170031,
       "source_transponder_id": 3463,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:10796:V:27500"
     },
     {
-      "name": "Nuta TV",
+      "name": "Music TV",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
@@ -4565,7 +4565,7 @@
       "tid": 11400,
       "source_channel_id": 170032,
       "source_transponder_id": 3463,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:10796:V:27500"
     },
     {
@@ -5532,7 +5532,7 @@
     {
       "name": "ARTE",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -5557,7 +5557,7 @@
       "tid": 11900,
       "source_channel_id": 173804,
       "source_transponder_id": 15150,
-      "updated": "2026-11-14",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:10892:H:27500"
     },
     {
@@ -6026,7 +6026,7 @@
       "tp_id": "hotbird_13:10892:H:27500"
     },
     {
-      "name": "Sundance TV Europe HD",
+      "name": "FilmMania",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
@@ -6053,7 +6053,7 @@
       "tid": 12000,
       "source_channel_id": 75416,
       "source_transponder_id": 7089,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:10911:V:27500"
     },
     {
@@ -6648,7 +6648,7 @@
     {
       "name": "Class TV Moda",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -6673,7 +6673,7 @@
       "tid": 12100,
       "source_channel_id": 143194,
       "source_transponder_id": 3465,
-      "updated": "2026-11-26",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:10930:H:30000"
     },
     {
@@ -6772,7 +6772,7 @@
     {
       "name": "Salvation TV MENA",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -6797,7 +6797,7 @@
       "tid": 12100,
       "source_channel_id": 143197,
       "source_transponder_id": 3465,
-      "updated": "2026-11-26",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:10930:H:30000"
     },
     {
@@ -6896,7 +6896,7 @@
     {
       "name": "Dim TV",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -6921,7 +6921,7 @@
       "tid": 12100,
       "source_channel_id": 153084,
       "source_transponder_id": 3465,
-      "updated": "2026-11-26",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:10930:H:30000"
     },
     {
@@ -6989,7 +6989,7 @@
     {
       "name": "TVP World",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -7014,7 +7014,7 @@
       "tid": 12100,
       "source_channel_id": 170479,
       "source_transponder_id": 3465,
-      "updated": "2026-11-26",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:10930:H:30000"
     },
     {
@@ -9919,8 +9919,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1840,
       "audio": "1841 / ita / 1842 / ita / 1843 / eng",
@@ -9928,7 +9928,7 @@
       "tid": 12500,
       "source_channel_id": 94848,
       "source_transponder_id": 11218,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:11013:H:29900"
     },
     {
@@ -10950,161 +10950,6 @@
       "nid": 318,
       "tid": 12600,
       "source_channel_id": 175902,
-      "source_transponder_id": 3399,
-      "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11034:V:27500"
-    },
-    {
-      "name": "Eko TV",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 11034,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/4",
-      "system": "DVB-S",
-      "modulation": "QPSK",
-      "sid": 1721,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "GlobeCast",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 2120,
-      "audio": "2130 / ukr",
-      "nid": 318,
-      "tid": 12600,
-      "source_channel_id": 152426,
-      "source_transponder_id": 3399,
-      "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11034:V:27500"
-    },
-    {
-      "name": "Milady TV",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 11034,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/4",
-      "system": "DVB-S",
-      "modulation": "QPSK",
-      "sid": 1722,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "GlobeCast",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 2220,
-      "audio": "2230 / ukr",
-      "nid": 318,
-      "tid": 12600,
-      "source_channel_id": 152427,
-      "source_transponder_id": 3399,
-      "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11034:V:27500"
-    },
-    {
-      "name": "Natali",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 11034,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/4",
-      "system": "DVB-S",
-      "modulation": "QPSK",
-      "sid": 1723,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "GlobeCast",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 2320,
-      "audio": "2330 / ukr",
-      "nid": 318,
-      "tid": 12600,
-      "source_channel_id": 152428,
-      "source_transponder_id": 3399,
-      "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11034:V:27500"
-    },
-    {
-      "name": "Provence",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 11034,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/4",
-      "system": "DVB-S",
-      "modulation": "QPSK",
-      "sid": 1724,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "GlobeCast",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 2420,
-      "audio": "2430 / ukr",
-      "nid": 318,
-      "tid": 12600,
-      "source_channel_id": 152429,
-      "source_transponder_id": 3399,
-      "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11034:V:27500"
-    },
-    {
-      "name": "Karavan TV",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 11034,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/4",
-      "system": "DVB-S",
-      "modulation": "QPSK",
-      "sid": 1725,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "GlobeCast",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 2520,
-      "audio": "2530 / ukr",
-      "nid": 318,
-      "tid": 12600,
-      "source_channel_id": 152430,
       "source_transponder_id": 3399,
       "updated": "2026-11-19",
       "tp_id": "hotbird_13:11034:V:27500"
@@ -12352,7 +12197,7 @@
     {
       "name": "CNBC HD",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -12377,7 +12222,7 @@
       "tid": 13300,
       "source_channel_id": 175765,
       "source_transponder_id": 3406,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11179:H:27500"
     },
     {
@@ -12786,7 +12631,7 @@
     {
       "name": "Sportitalia SoloCalcio",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -12811,7 +12656,7 @@
       "tid": 13300,
       "source_channel_id": 144576,
       "source_transponder_id": 3406,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11179:H:27500"
     },
     {
@@ -13778,7 +13623,7 @@
     {
       "name": "TELERADIOPACE TV",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -13803,7 +13648,7 @@
       "tid": 500,
       "source_channel_id": 175772,
       "source_transponder_id": 11356,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11296:H:27500"
     },
     {
@@ -17219,7 +17064,7 @@
     {
       "name": "Active Family",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -17244,7 +17089,7 @@
       "tid": 1500,
       "source_channel_id": 175798,
       "source_transponder_id": 9792,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11488:H:27500"
     },
     {
@@ -18800,7 +18645,7 @@
     {
       "name": "Kiss Kiss TV",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -18825,7 +18670,7 @@
       "tid": 15800,
       "source_channel_id": 122472,
       "source_transponder_id": 3411,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11662:V:27500"
     },
     {
@@ -19079,7 +18924,7 @@
     {
       "name": "VideoLina",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -19104,7 +18949,7 @@
       "tid": 15800,
       "source_channel_id": 117369,
       "source_transponder_id": 3411,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11662:V:27500"
     },
     {
@@ -20344,7 +20189,7 @@
       "tid": 5200,
       "source_channel_id": 130733,
       "source_transponder_id": 3480,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:11766:V:29900"
     },
     {
@@ -20753,7 +20598,7 @@
     {
       "name": "Wedo Film al Femminile",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -20778,7 +20623,7 @@
       "tid": 5300,
       "source_channel_id": 163169,
       "source_transponder_id": 14564,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:11785:H:27500"
     },
     {
@@ -26147,7 +25992,7 @@
     {
       "name": "Documentari HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26172,7 +26017,7 @@
       "tid": 6600,
       "source_channel_id": 175959,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
@@ -26240,7 +26085,7 @@
     {
       "name": "Bambini HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26265,13 +26110,13 @@
       "tid": 6600,
       "source_channel_id": 175961,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
       "name": "News HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26296,13 +26141,13 @@
       "tid": 6600,
       "source_channel_id": 175962,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
       "name": "Cinema HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26327,13 +26172,13 @@
       "tid": 6600,
       "source_channel_id": 175963,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
       "name": "Primafila HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26358,13 +26203,13 @@
       "tid": 6600,
       "source_channel_id": 175964,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
       "name": "Sport HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26389,13 +26234,13 @@
       "tid": 6600,
       "source_channel_id": 175965,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
       "name": "Intrattenim. HD",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -26420,7 +26265,7 @@
       "tid": 6600,
       "source_channel_id": 175966,
       "source_transponder_id": 3437,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12034:V:29900"
     },
     {
@@ -27040,7 +26885,7 @@
       "tid": 7000,
       "source_channel_id": 136267,
       "source_transponder_id": 3483,
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:12111:V:27500"
     },
     {
@@ -27418,7 +27263,7 @@
     {
       "name": "MTA 2 Europe",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -27443,7 +27288,7 @@
       "tid": 7000,
       "source_channel_id": 91323,
       "source_transponder_id": 3483,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12111:V:27500"
     },
     {
@@ -32934,7 +32779,7 @@
       "tp_id": "hotbird_13:12466:V:29900"
     },
     {
-      "name": "Twilight Collection",
+      "name": "Cinema Christmas",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
@@ -32961,7 +32806,7 @@
       "tid": 8800,
       "source_channel_id": 176008,
       "source_transponder_id": 3458,
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:12466:V:29900"
     },
     {
@@ -33618,7 +33463,7 @@
     {
       "name": "Çira TV info card",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -33643,7 +33488,7 @@
       "tid": 9000,
       "source_channel_id": 85960,
       "source_transponder_id": 3413,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12520:V:27500"
     },
     {
@@ -33804,7 +33649,7 @@
     {
       "name": "Euronews English",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -33829,7 +33674,7 @@
       "tid": 9000,
       "source_channel_id": 176016,
       "source_transponder_id": 3413,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12520:V:27500"
     },
     {
@@ -34114,7 +33959,7 @@
     {
       "name": "Hotbird 4K1",
       "type": "TV",
-      "quality": "HD",
+      "quality": "4K",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -34139,7 +33984,7 @@
       "tid": 9200,
       "source_channel_id": 144568,
       "source_transponder_id": 3415,
-      "updated": "2026-11-19",
+      "updated": "2026-12-02",
       "tp_id": "hotbird_13:12558:V:27500"
     },
     {
@@ -39227,7 +39072,7 @@
       "tp_id": "hotbird_13:12654:H:30000"
     },
     {
-      "name": "7/8 TV",
+      "name": "No Name",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
@@ -39254,7 +39099,7 @@
       "tid": 9700,
       "source_channel_id": 163676,
       "source_transponder_id": 14607,
-      "updated": "2026-11-19",
+      "updated": "2026-12-01",
       "tp_id": "hotbird_13:12654:H:30000"
     },
     {

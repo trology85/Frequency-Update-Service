@@ -1,15 +1,15 @@
 {
   "uydu_id": "azerspace_46",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "olusturma_zamani_utc": "2026-12-01T05:34:03.367131+00:00",
+  "olusturma_zamani_utc": "2026-12-02T12:54:44.558058+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 144,
     "yeni_kanal": 144,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 4,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
@@ -19,7 +19,48 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "azerspace_46|azerspace_46:11094:H:30000|sid:1",
+      "kanal_adi": "1 TV Georgia",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "azerspace_46|azerspace_46:11094:H:30000|sid:13",
+      "kanal_adi": "Comedy TV (Georgia)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "azerspace_46|azerspace_46:11094:H:30000|sid:21",
+      "kanal_adi": "Anewz",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "azerspace_46|azerspace_46:11094:H:30000|sid:36",
+      "kanal_adi": "Marao TV F Geo",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

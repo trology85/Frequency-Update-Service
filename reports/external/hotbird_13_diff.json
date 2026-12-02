@@ -1,26 +1,432 @@
 {
   "uydu_id": "hotbird_13",
   "uydu_adi": "Hot Bird 13.0°E",
-  "olusturma_zamani_utc": "2026-12-01T05:33:54.706294+00:00",
+  "olusturma_zamani_utc": "2026-12-02T12:54:35.711205+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 1255,
-    "yeni_kanal": 1255,
+    "yeni_kanal": 1250,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 5,
+    "degisen_kanal": 30,
     "tur_degisen_kanal": 0,
     "onceki_tp": 85,
     "yeni_tp": 85,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Eko TV",
+      "frekans": 11034,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "2120",
+      "ses_pid": "2130 / ukr",
+      "uydu": "Eutelsat Hot Bird 13G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1721",
+      "paket": "GlobeCast",
+      "tp_id": "hotbird_13:11034:V:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    },
+    {
+      "kanal_adi": "Milady TV",
+      "frekans": 11034,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "2220",
+      "ses_pid": "2230 / ukr",
+      "uydu": "Eutelsat Hot Bird 13G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1722",
+      "paket": "GlobeCast",
+      "tp_id": "hotbird_13:11034:V:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    },
+    {
+      "kanal_adi": "Natali",
+      "frekans": 11034,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "2320",
+      "ses_pid": "2330 / ukr",
+      "uydu": "Eutelsat Hot Bird 13G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1723",
+      "paket": "GlobeCast",
+      "tp_id": "hotbird_13:11034:V:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    },
+    {
+      "kanal_adi": "Provence",
+      "frekans": 11034,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "2420",
+      "ses_pid": "2430 / ukr",
+      "uydu": "Eutelsat Hot Bird 13G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1724",
+      "paket": "GlobeCast",
+      "tp_id": "hotbird_13:11034:V:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    },
+    {
+      "kanal_adi": "Karavan TV",
+      "frekans": 11034,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "2520",
+      "ses_pid": "2530 / ukr",
+      "uydu": "Eutelsat Hot Bird 13G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1725",
+      "paket": "GlobeCast",
+      "tp_id": "hotbird_13:11034:V:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "hotbird_13|hotbird_13:10727:H:30000|sid:4603",
+      "kanal_adi": "TRAVELXP 4K",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "Bilinmeyen"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10727:H:30000|sid:4611",
+      "kanal_adi": "Greater Love Encoder",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10796:V:27500|sid:15734",
+      "kanal_adi": "Music Gold",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nuta Gold",
+          "yeni": "Music Gold"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10796:V:27500|sid:15735",
+      "kanal_adi": "Music TV",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nuta TV",
+          "yeni": "Music TV"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10892:H:27500|sid:1307",
+      "kanal_adi": "ARTE",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10911:V:27500|sid:15901",
+      "kanal_adi": "FilmMania",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sundance TV Europe HD",
+          "yeni": "FilmMania"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10930:H:30000|sid:16941",
+      "kanal_adi": "Class TV Moda",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10930:H:30000|sid:16945",
+      "kanal_adi": "Salvation TV MENA",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10930:H:30000|sid:16950",
+      "kanal_adi": "Dim TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:10930:H:30000|sid:16954",
+      "kanal_adi": "TVP World",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11179:H:27500|sid:4902",
+      "kanal_adi": "CNBC HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11179:H:27500|sid:4996",
+      "kanal_adi": "Sportitalia SoloCalcio",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11296:H:27500|sid:2208",
+      "kanal_adi": "TELERADIOPACE TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11488:H:27500|sid:5119",
+      "kanal_adi": "Active Family",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11662:V:27500|sid:16976",
+      "kanal_adi": "Kiss Kiss TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11662:V:27500|sid:16992",
+      "kanal_adi": "VideoLina",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:11785:H:27500|sid:713",
+      "kanal_adi": "Wedo Film al Femminile",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11307",
+      "kanal_adi": "Documentari HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11314",
+      "kanal_adi": "Bambini HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11325",
+      "kanal_adi": "News HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11334",
+      "kanal_adi": "Cinema HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11341",
+      "kanal_adi": "Primafila HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11346",
+      "kanal_adi": "Sport HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12034:V:29900|sid:11371",
+      "kanal_adi": "Intrattenim. HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12111:V:27500|sid:788",
+      "kanal_adi": "MTA 2 Europe",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12466:V:29900|sid:4204",
+      "kanal_adi": "Cinema Christmas",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Twilight Collection",
+          "yeni": "Cinema Christmas"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12520:V:27500|sid:9012",
+      "kanal_adi": "Çira TV info card",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12520:V:27500|sid:9022",
+      "kanal_adi": "Euronews English",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12558:V:27500|sid:1209",
+      "kanal_adi": "Hotbird 4K1",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "4K"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12654:H:30000|sid:210",
+      "kanal_adi": "No Name",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "7/8 TV",
+          "yeni": "No Name"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "hotbird_13:11034:V:27500",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 21,
+          "yeni": 16
+        },
+        "tv_sayisi": {
+          "onceki": 17,
+          "yeni": 12
+        }
+      }
+    }
+  ]
 }

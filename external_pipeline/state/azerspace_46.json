@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-11-27T11:50:24.288711+00:00",
+  "generated_utc": "2026-12-02T12:54:44.497450+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=46E",
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-12-02"
   },
   "satellite": {
     "id": "azerspace_46",
@@ -16,8 +16,8 @@
     "channels": 151,
     "tv": 119,
     "radio": 32,
-    "sd": 78,
-    "hd": 41,
+    "sd": 74,
+    "hd": 45,
     "uhd_4k": 0,
     "unknown_quality": 0
   },
@@ -2949,7 +2949,7 @@
     {
       "name": "1 TV Georgia",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Azerspace-1 46.0°E",
       "spacecraft": "Azerspace",
       "position": "46.0E",
@@ -2974,7 +2974,7 @@
       "tid": null,
       "source_channel_id": 103504,
       "source_transponder_id": 11895,
-      "updated": "2026-11-21",
+      "updated": "2026-12-02",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {
@@ -3135,7 +3135,7 @@
     {
       "name": "Comedy TV (Georgia)",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Azerspace-1 46.0°E",
       "spacecraft": "Azerspace",
       "position": "46.0E",
@@ -3160,7 +3160,7 @@
       "tid": null,
       "source_channel_id": 123730,
       "source_transponder_id": 11895,
-      "updated": "2026-11-27",
+      "updated": "2026-12-02",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {
@@ -3290,7 +3290,7 @@
     {
       "name": "Anewz",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Azerspace-1 46.0°E",
       "spacecraft": "Azerspace",
       "position": "46.0E",
@@ -3315,7 +3315,7 @@
       "tid": null,
       "source_channel_id": 176330,
       "source_transponder_id": 11895,
-      "updated": "2026-11-21",
+      "updated": "2026-12-02",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {
@@ -3569,7 +3569,7 @@
     {
       "name": "Marao TV F Geo",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Azerspace-1 46.0°E",
       "spacecraft": "Azerspace",
       "position": "46.0E",
@@ -3594,7 +3594,7 @@
       "tid": null,
       "source_channel_id": 137002,
       "source_transponder_id": 11895,
-      "updated": "2026-11-25",
+      "updated": "2026-12-02",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {

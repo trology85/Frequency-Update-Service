@@ -1,26 +1,557 @@
 {
   "uydu_id": "eutelsat_16",
   "uydu_adi": "Eutelsat 16A 16.0°E",
-  "olusturma_zamani_utc": "2026-12-01T05:34:09.496927+00:00",
+  "olusturma_zamani_utc": "2026-12-02T12:54:50.324906+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 920,
-    "yeni_kanal": 920,
+    "yeni_kanal": 916,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 4,
+    "degisen_kanal": 42,
     "tur_degisen_kanal": 0,
     "onceki_tp": 61,
-    "yeni_tp": 61,
+    "yeni_tp": 60,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
-    "degisen_tp": 0
+    "silinen_tp": 1,
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Viasat Nature East",
+      "frekans": 10928,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "3/5",
+      "video_pid": "1101",
+      "ses_pid": "1102 / eng / 1116 / rus / 1117 / hun / 1118 / cze",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1101",
+      "paket": "AntikSat",
+      "tp_id": "eutelsat_16:10928:H:30000",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEB"
+    },
+    {
+      "kanal_adi": "Viasat Explore East",
+      "frekans": 10928,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "3/5",
+      "video_pid": "1201",
+      "ses_pid": "1202 / eng / 1211 / bul / 1216 / rus / 1217 / hun / 1218 / cze",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1102",
+      "paket": "AntikSat",
+      "tp_id": "eutelsat_16:10928:H:30000",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEB"
+    },
+    {
+      "kanal_adi": "Viasat History",
+      "frekans": 10928,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "3/5",
+      "video_pid": "1301",
+      "ses_pid": "1302 / eng / 1316 / rus / 1317 / hun / 1318 / cze",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1103",
+      "paket": "AntikSat",
+      "tp_id": "eutelsat_16:10928:H:30000",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEB"
+    },
+    {
+      "kanal_adi": "POL-141 ENC1",
+      "frekans": 10972,
+      "polarizasyon": "V",
+      "sembol_orani": 4800,
+      "fec": "3/4",
+      "video_pid": "121",
+      "ses_pid": "221 / pol / 222 / und",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "141",
+      "paket": "EON Sat",
+      "tp_id": "eutelsat_16:10972:V:4800",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEB"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1151",
+      "kanal_adi": "AMC Central Europe",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1152",
+      "kanal_adi": "TV Barrandov HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1153",
+      "kanal_adi": "CT 1 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1154",
+      "kanal_adi": "CT 24 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1155",
+      "kanal_adi": "Prima Krimi",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1156",
+      "kanal_adi": "CT 2 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1157",
+      "kanal_adi": "Arena Sport 1 Slovakia",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1158",
+      "kanal_adi": "HBO Central Europe",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1159",
+      "kanal_adi": "CT:D (Decko) (06-20 CET)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1160",
+      "kanal_adi": "Nova Sport 1",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1161",
+      "kanal_adi": "Prima Cool HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1162",
+      "kanal_adi": "Prima Love",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1164",
+      "kanal_adi": "Prima MAX HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1165",
+      "kanal_adi": "Prima Plus",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1166",
+      "kanal_adi": "Sport 1 Czechia",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11055:V:27500|sid:1170",
+      "kanal_adi": "Joj 24",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1201",
+      "kanal_adi": "Eurosport 2 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1202",
+      "kanal_adi": "TV Lux",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1203",
+      "kanal_adi": "Nova International HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1204",
+      "kanal_adi": "Markiza Klasik",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1205",
+      "kanal_adi": "RTVS 24",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1206",
+      "kanal_adi": "Mnam TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1207",
+      "kanal_adi": "Minimax Czechia (06-20)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1208",
+      "kanal_adi": "Kinosvet",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1209",
+      "kanal_adi": "HBO 2 Central Europe",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1212",
+      "kanal_adi": "HBO 3 Central Europe",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1213",
+      "kanal_adi": "Senzi",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1215",
+      "kanal_adi": "WAU",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11092:V:27500|sid:1258",
+      "kanal_adi": "AXN",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2001",
+      "kanal_adi": "Jednotka HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2002",
+      "kanal_adi": "TV Dajto HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2003",
+      "kanal_adi": "TV Markíza HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2004",
+      "kanal_adi": "TV Joj HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2005",
+      "kanal_adi": "TV Doma HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2006",
+      "kanal_adi": "Joj Plus HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2007",
+      "kanal_adi": "TV Dajto HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2009",
+      "kanal_adi": "Markíza Krimi",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2011",
+      "kanal_adi": "Šlágr TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11324:V:30000|sid:2012",
+      "kanal_adi": "TA 3 HD",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11471:V:30000|sid:610",
+      "kanal_adi": "AutoMotorSport",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11678:H:30000|sid:132",
+      "kanal_adi": "ADRIA MUSIC TELEVISION.",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:12693:H:2222|sid:1",
+      "kanal_adi": "SNAI Sport Virtuali 1",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "silinen_transponderler": [
+    {
+      "tp_id": "eutelsat_16:10972:V:4800",
+      "frekans": 10972,
+      "polarizasyon": "V",
+      "sembol_orani": 4800,
+      "fec": "3/4",
+      "uydu": "Eutelsat 16D",
+      "kapsama": "EUROPEB",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 0,
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E"
+    }
+  ],
+  "degisen_transponderler": [
+    {
+      "anahtar": "eutelsat_16:11512:H:30000",
+      "degisiklikler": {
+        "fec": {
+          "onceki": "3/4",
+          "yeni": "2/3"
+        },
+        "kapsama": {
+          "onceki": "EUROPEB",
+          "yeni": "SEAfrica"
+        },
+        "kanal_sayisi": {
+          "onceki": 21,
+          "yeni": 23
+        },
+        "tv_sayisi": {
+          "onceki": 21,
+          "yeni": 23
+        }
+      }
+    }
+  ]
 }
