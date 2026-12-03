@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:55:07.668577+00:00",
+  "run_utc": "2026-12-03T17:03:39.370490+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-02T12:55:09.449963+00:00",
+  "run_utc": "2026-12-03T17:03:40.943317+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 481360,
+      "bytes": 481619,
       "frequency_rows": 62,
       "channel_rows": 371,
       "advertised_records": 415,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-02T12:55:11.659780+00:00",
+  "generated_utc": "2026-12-03T17:03:42.403314+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 497,
       "tv": 488,
       "radio": 9,
-      "sd": 236,
-      "hd": 250,
+      "sd": 235,
+      "hd": 251,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/turkmenalem_52.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:55:12.129606+00:00",
+  "run_utc": "2026-12-03T17:03:42.868244+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -117,19 +117,19 @@
       "channels": 497,
       "tv": 488,
       "radio": 9,
-      "sd": 236,
-      "hd": 250,
+      "sd": 235,
+      "hd": 251,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "df021fa46358e4323850a7cb2f726a1abcf78e5803342da8267d86799e34da12",
-      "current_hash": "5bed6cb2b81ccf381ebc3589d1a7ee1516aeb069d9db6c8341503ba371c8f5de",
+      "candidate_hash": "d9f344f5d2e98a28c896fd7d2ecd6e5c3f33869837d2417ceaa4eab7a48ed913",
+      "current_hash": "df021fa46358e4323850a7cb2f726a1abcf78e5803342da8267d86799e34da12",
       "changed": true,
-      "added": 2,
-      "removed": 1,
-      "updated": 96
+      "added": 0,
+      "removed": 0,
+      "updated": 1
     }
   ]
 }

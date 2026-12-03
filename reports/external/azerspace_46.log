@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:54:40.888349+00:00",
+  "run_utc": "2026-12-03T17:03:15.288027+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 31,
-      "channels": 158,
-      "raw_channel_rows": 158,
+      "transponders": 33,
+      "channels": 160,
+      "raw_channel_rows": 160,
       "raw_file": "raw/satbeams/azerspace_46.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-02T12:54:42.556823+00:00",
+  "run_utc": "2026-12-03T17:03:16.766043+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
       "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
-      "bytes": 331797,
-      "frequency_rows": 103,
-      "channel_rows": 177,
-      "advertised_records": 248,
+      "bytes": 335761,
+      "frequency_rows": 104,
+      "channel_rows": 180,
+      "advertised_records": 250,
       "block_markers": [],
       "raw_file": "raw/kingofsat/azerspace_46.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-02T12:54:44.193613+00:00",
+  "generated_utc": "2026-12-03T17:03:18.057864+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-11-13"
+      "source_updated": "2026-12-03"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:54:44.548459+00:00",
+  "run_utc": "2026-12-03T17:03:18.418115+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "387b02470ecbad6d8ab4538ee4b885a6b6e65df104fc9a2b4025464197603080",
-      "current_hash": "fc64d1358457f0f5b7673e23bd82c994bf7d52b04f91465df409330f2c96f9a3",
-      "changed": true,
+      "current_hash": "387b02470ecbad6d8ab4538ee4b885a6b6e65df104fc9a2b4025464197603080",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 4
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

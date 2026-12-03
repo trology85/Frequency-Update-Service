@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-02T12:55:12.065119+00:00",
+  "generated_utc": "2026-12-03T17:03:42.800831+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -16,8 +16,8 @@
     "channels": 497,
     "tv": 488,
     "radio": 9,
-    "sd": 236,
-    "hd": 250,
+    "sd": 235,
+    "hd": 251,
     "uhd_4k": 2,
     "unknown_quality": 0
   },
@@ -10741,7 +10741,7 @@
     {
       "name": "316 TV",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -10766,7 +10766,7 @@
       "tid": 10478,
       "source_channel_id": 178560,
       "source_transponder_id": 12418,
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "tp_id": "turkmenalem_52:11420:V:27500"
     },
     {

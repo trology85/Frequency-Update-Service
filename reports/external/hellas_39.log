@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:54:35.810619+00:00",
+  "run_utc": "2026-12-03T17:03:10.383355+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-02T12:54:37.733792+00:00",
+  "run_utc": "2026-12-03T17:03:12.017487+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 917061,
+      "bytes": 917023,
       "frequency_rows": 142,
       "channel_rows": 603,
       "advertised_records": 714,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-02T12:54:39.963175+00:00",
+  "generated_utc": "2026-12-03T17:03:14.290078+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 609,
       "tv": 572,
       "radio": 37,
-      "sd": 422,
-      "hd": 144,
+      "sd": 421,
+      "hd": 145,
       "uhd_4k": 6,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/hellas_39.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:54:40.778623+00:00",
+  "run_utc": "2026-12-03T17:03:15.174904+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -117,19 +117,19 @@
       "channels": 609,
       "tv": 572,
       "radio": 37,
-      "sd": 422,
-      "hd": 144,
+      "sd": 421,
+      "hd": 145,
       "uhd_4k": 6,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "fc494fb37067925a6308e67584ada3d9982d448e0f9a19e2b248f74e5468c793",
-      "current_hash": "adda91b30c6d680287d9625a7f6ee0fc22ace535cff499d0b0825432fa7189f9",
+      "candidate_hash": "b95f49cf1281ea046eda17a0f16314b34e0535cdd3b1fad44509b1f9b3992126",
+      "current_hash": "fc494fb37067925a6308e67584ada3d9982d448e0f9a19e2b248f74e5468c793",
       "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 150
+      "updated": 1
     }
   ]
 }

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:54:27.693344+00:00",
+  "run_utc": "2026-12-03T17:03:02.576650+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 97,
-      "channels": 1360,
-      "raw_channel_rows": 1360,
+      "transponders": 99,
+      "channels": 1359,
+      "raw_channel_rows": 1359,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-02T12:54:29.856822+00:00",
+  "run_utc": "2026-12-03T17:03:04.372860+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1820402,
-      "frequency_rows": 177,
-      "channel_rows": 1473,
-      "advertised_records": 1572,
+      "bytes": 1825163,
+      "frequency_rows": 178,
+      "channel_rows": 1476,
+      "advertised_records": 1576,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hotbird_13.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-02T12:54:33.528568+00:00",
+  "generated_utc": "2026-12-03T17:03:07.911030+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-02"
+      "source_updated": "2026-12-03"
     }
   ]
 }
@@ -67,12 +67,12 @@
     {
       "id": "hotbird_13",
       "ok": true,
-      "transponders": 85,
-      "channels": 1339,
-      "tv": 1102,
+      "transponders": 84,
+      "channels": 1334,
+      "tv": 1097,
       "radio": 237,
-      "sd": 558,
-      "hd": 529,
+      "sd": 543,
+      "hd": 539,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "candidate": "candidate/satbeams/hotbird_13.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-02T12:54:35.654582+00:00",
+  "run_utc": "2026-12-03T17:03:10.226896+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -113,23 +113,23 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 85,
-      "channels": 1339,
-      "tv": 1102,
+      "transponders": 84,
+      "channels": 1334,
+      "tv": 1097,
       "radio": 237,
-      "sd": 558,
-      "hd": 529,
+      "sd": 543,
+      "hd": 539,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "ef1848db407d95cd7e2d625c5e55730243a91c939d52b64e00d4363172ae451c",
-      "current_hash": "f666961822de0bc3d25dc4196431bb9eceb9422c5be081b777818a79b0d3eb6a",
+      "candidate_hash": "09d0512f39ab3bd1146c3fd2c630ac7846f6469d1c6e2864c328eac4a1cf3173",
+      "current_hash": "ef1848db407d95cd7e2d625c5e55730243a91c939d52b64e00d4363172ae451c",
       "changed": true,
-      "added": 0,
-      "removed": 5,
-      "updated": 33
+      "added": 6,
+      "removed": 11,
+      "updated": 20
     }
   ]
 }

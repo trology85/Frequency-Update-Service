@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-02T12:54:40.708097+00:00",
+  "guncelleme_tarihi": "2026-12-03T17:03:15.096639+00:00",
   "uydu_adi": "Hellas Sat 39.0°E",
   "toplam_kanal": 609,
   "toplam_tp": 35,
@@ -3962,7 +3962,7 @@
       "video_pid": "512",
       "ses_pid": "513",
       "uydu": "HellasSat 3",
-      "kalite": "SD",
+      "kalite": "HD",
       "tur": "TV",
       "sid": "7188",
       "paket": "",

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-02T12:54:40.708097+00:00",
+  "generated_utc": "2026-12-03T17:03:15.096639+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
   },
   "satellite": {
     "id": "hellas_39",
@@ -16,8 +16,8 @@
     "channels": 609,
     "tv": 572,
     "radio": 37,
-    "sd": 422,
-    "hd": 144,
+    "sd": 421,
+    "hd": 145,
     "uhd_4k": 6,
     "unknown_quality": 0
   },
@@ -3924,7 +3924,7 @@
     {
       "name": "EQUtv",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "Hellas Sat 39.0°E",
       "spacecraft": "HellasSat 3",
       "position": "39.0E",
@@ -3949,7 +3949,7 @@
       "tid": 160,
       "source_channel_id": 176324,
       "source_transponder_id": 15198,
-      "updated": "2026-11-25",
+      "updated": "2026-12-03",
       "tp_id": "hellas_39:11139:V:1000"
     },
     {

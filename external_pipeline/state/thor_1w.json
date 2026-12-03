@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-02T12:55:07.453302+00:00",
+  "generated_utc": "2026-12-03T17:03:39.144196+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
@@ -26719,7 +26719,7 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin / 4547 / dut",
+      "audio": "4547 / dut / 3534 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
@@ -26874,7 +26874,7 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin / 4551 / dut",
+      "audio": "4551 / dut / 4549 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,

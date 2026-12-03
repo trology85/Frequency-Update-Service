@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-02T12:55:12.065119+00:00",
+  "guncelleme_tarihi": "2026-12-03T17:03:42.800831+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
   "toplam_kanal": 497,
   "toplam_tp": 26,
@@ -416,7 +416,7 @@
       "video_pid": "3101",
       "ses_pid": "3102",
       "uydu": "TurkmenAlem",
-      "kalite": "SD",
+      "kalite": "HD",
       "tur": "TV",
       "sid": "21",
       "paket": "Wide Network Solutions",
