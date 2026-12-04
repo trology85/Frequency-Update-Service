@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-03T17:03:33.239820+00:00",
+  "generated_utc": "2026-12-04T13:47:08.198130+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-04"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 56,
-    "channels": 778,
-    "tv": 734,
+    "channels": 777,
+    "tv": 733,
     "radio": 44,
-    "sd": 523,
+    "sd": 522,
     "hd": 206,
     "uhd_4k": 5,
     "unknown_quality": 0
@@ -164,8 +164,8 @@
       "network": "Sky UK",
       "nid": 2,
       "tid": 2065,
-      "channel_count": 25,
-      "tv_count": 25,
+      "channel_count": 24,
+      "tv_count": 24,
       "radio_count": 0,
       "source_transponder_id": 10970
     },
@@ -3552,37 +3552,6 @@
       "nid": 2,
       "tid": 2065,
       "source_channel_id": 175468,
-      "source_transponder_id": 10970,
-      "updated": "2026-11-17",
-      "tp_id": "astra_28_2:11082:H:23000"
-    },
-    {
-      "name": "Faith UK",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Astra 2E/2F/2G 28.2°E",
-      "spacecraft": "Astra 2G",
-      "position": "28.2E",
-      "frequency": 11082,
-      "polarization": "H",
-      "symbol_rate": 23000,
-      "fec": "2/3",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 50384,
-      "country": "",
-      "country_code": "",
-      "beam": "Europe",
-      "provider": "Sky UK",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 2329,
-      "audio": "2328 / eng",
-      "nid": 2,
-      "tid": 2065,
-      "source_channel_id": 160017,
       "source_transponder_id": 10970,
       "updated": "2026-11-17",
       "tp_id": "astra_28_2:11082:H:23000"
@@ -20204,7 +20173,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Cinema Action",
+      "name": "TransformersHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20231,7 +20200,7 @@
       "tid": 2030,
       "source_channel_id": 134047,
       "source_transponder_id": 11724,
-      "updated": "2026-11-17",
+      "updated": "2026-12-04",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {

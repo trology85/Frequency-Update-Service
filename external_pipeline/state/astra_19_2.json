@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-03T17:03:02.349779+00:00",
+  "generated_utc": "2026-12-04T13:46:33.041676+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-04"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -19577,12 +19577,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu",
+      "audio": "515 / deu / 516 / eng",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154045,
       "source_transponder_id": 1364,
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -21096,12 +21096,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu / 516 / eng",
+      "audio": "515 / deu",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 159241,
       "source_transponder_id": 1367,
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21778,12 +21778,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3839,
-      "audio": "3842 / 3844",
+      "audio": "3842",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152417,
       "source_transponder_id": 1369,
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -26273,12 +26273,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "771 / deu / 772 / eng",
+      "audio": "771 / deu",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162018,
       "source_transponder_id": 1372,
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {
@@ -31951,7 +31951,7 @@
       "tid": 1115,
       "source_channel_id": 176132,
       "source_transponder_id": 1294,
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "tp_id": "astra_19_2:12663:H:22000"
     },
     {

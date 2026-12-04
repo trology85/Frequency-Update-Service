@@ -1,116 +1,26 @@
 {
   "uydu_id": "eutelsat_16",
   "uydu_adi": "Eutelsat 16A 16.0°E",
-  "olusturma_zamani_utc": "2026-12-03T17:03:23.606910+00:00",
+  "olusturma_zamani_utc": "2026-12-04T13:46:57.834533+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 916,
-    "yeni_kanal": 917,
-    "eklenen_kanal": 11,
-    "silinen_kanal": 10,
+    "onceki_kanal": 917,
+    "yeni_kanal": 923,
+    "eklenen_kanal": 6,
+    "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
-    "onceki_tp": 60,
+    "onceki_tp": 59,
     "yeni_tp": 59,
-    "eklenen_tp": 2,
-    "silinen_tp": 3,
-    "degisen_tp": 4
+    "eklenen_tp": 0,
+    "silinen_tp": 0,
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [
     {
-      "kanal_adi": "Big Brother VIP 1",
-      "frekans": 10762,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "5171",
-      "ses_pid": "5172 / alb",
-      "uydu": "Eutelsat 16D",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "5170",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10762:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "Big Brother VIP 2",
-      "frekans": 10762,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "5201",
-      "ses_pid": "5202 / alb",
-      "uydu": "Eutelsat 16D",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "5200",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10762:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "JOE TNZ",
-      "frekans": 10957,
-      "polarizasyon": "H",
-      "sembol_orani": 355,
-      "fec": "2/3",
-      "video_pid": "0",
-      "ses_pid": "201 / dut",
-      "uydu": "Eutelsat 16D",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "1010",
-      "paket": "",
-      "tp_id": "eutelsat_16:10957:H:355",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
-      "kanal_adi": "Radio 538 TNZ",
-      "frekans": 10957,
-      "polarizasyon": "H",
-      "sembol_orani": 355,
-      "fec": "2/3",
-      "video_pid": "0",
-      "ses_pid": "101 / dut",
-      "uydu": "Eutelsat 16D",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "5380",
-      "paket": "",
-      "tp_id": "eutelsat_16:10957:H:355",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
-      "kanal_adi": "O Kanal",
-      "frekans": 11402,
-      "polarizasyon": "V",
-      "sembol_orani": 17500,
-      "fec": "3/4",
-      "video_pid": "4113",
-      "ses_pid": "4115",
-      "uydu": "Eutelsat 16D",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "4001",
-      "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
       "kanal_adi": "ATV",
-      "frekans": 11402,
+      "frekans": 11401,
       "polarizasyon": "V",
       "sembol_orani": 17500,
       "fec": "3/4",
@@ -121,14 +31,14 @@
       "tur": "TV",
       "sid": "4002",
       "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
+      "tp_id": "eutelsat_16:11401:V:17500",
       "konum_id": "eutelsat_16",
       "konum_adi": "Eutelsat 16A 16.0°E",
       "kapsama": "EUROPEA"
     },
     {
-      "kanal_adi": "NOVA BH",
-      "frekans": 11402,
+      "kanal_adi": "Nova BH",
+      "frekans": 11401,
       "polarizasyon": "V",
       "sembol_orani": 17500,
       "fec": "3/4",
@@ -139,14 +49,14 @@
       "tur": "TV",
       "sid": "4003",
       "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
+      "tp_id": "eutelsat_16:11401:V:17500",
       "konum_id": "eutelsat_16",
       "konum_adi": "Eutelsat 16A 16.0°E",
       "kapsama": "EUROPEA"
     },
     {
       "kanal_adi": "BN TV",
-      "frekans": 11402,
+      "frekans": 11401,
       "polarizasyon": "V",
       "sembol_orani": 17500,
       "fec": "3/4",
@@ -157,14 +67,14 @@
       "tur": "TV",
       "sid": "4004",
       "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
+      "tp_id": "eutelsat_16:11401:V:17500",
       "konum_id": "eutelsat_16",
       "konum_adi": "Eutelsat 16A 16.0°E",
       "kapsama": "EUROPEA"
     },
     {
       "kanal_adi": "O Music",
-      "frekans": 11402,
+      "frekans": 11401,
       "polarizasyon": "V",
       "sembol_orani": 17500,
       "fec": "3/4",
@@ -175,14 +85,14 @@
       "tur": "TV",
       "sid": "4005",
       "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
+      "tp_id": "eutelsat_16:11401:V:17500",
       "konum_id": "eutelsat_16",
       "konum_adi": "Eutelsat 16A 16.0°E",
       "kapsama": "EUROPEA"
     },
     {
       "kanal_adi": "OBN",
-      "frekans": 11402,
+      "frekans": 11401,
       "polarizasyon": "V",
       "sembol_orani": 17500,
       "fec": "3/4",
@@ -193,14 +103,14 @@
       "tur": "TV",
       "sid": "4006",
       "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
+      "tp_id": "eutelsat_16:11401:V:17500",
       "konum_id": "eutelsat_16",
       "konum_adi": "Eutelsat 16A 16.0°E",
       "kapsama": "EUROPEA"
     },
     {
       "kanal_adi": "N1",
-      "frekans": 11402,
+      "frekans": 11401,
       "polarizasyon": "V",
       "sembol_orani": 17500,
       "fec": "3/4",
@@ -211,331 +121,27 @@
       "tur": "TV",
       "sid": "4007",
       "paket": "Vidi TV",
-      "tp_id": "eutelsat_16:11402:V:17500",
+      "tp_id": "eutelsat_16:11401:V:17500",
       "konum_id": "eutelsat_16",
       "konum_adi": "Eutelsat 16A 16.0°E",
       "kapsama": "EUROPEA"
     }
   ],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "FOX Movies",
-      "frekans": 10845,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "4461",
-      "ses_pid": "4462 / eng",
-      "uydu": "Eutelsat 16D",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "4460",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10845:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "24 kitchen",
-      "frekans": 10887,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "200",
-      "ses_pid": "201 / eng",
-      "uydu": "Eutelsat 16D",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1021",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10887:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "Fox Channel",
-      "frekans": 10887,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "210",
-      "ses_pid": "211 / eng",
-      "uydu": "Eutelsat 16D",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1022",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10887:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "Fox Crime Regional",
-      "frekans": 10887,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "250",
-      "ses_pid": "251 / eng",
-      "uydu": "Eutelsat 16D",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1026",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10887:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "Nat Geo",
-      "frekans": 10887,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/5",
-      "video_pid": "1391",
-      "ses_pid": "1392 / eng",
-      "uydu": "Eutelsat 16D",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1390",
-      "paket": "DigitAlb",
-      "tp_id": "eutelsat_16:10887:H:30000",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    },
-    {
-      "kanal_adi": "JOE TNZ",
-      "frekans": 10956,
-      "polarizasyon": "H",
-      "sembol_orani": 355,
-      "fec": "2/3",
-      "video_pid": "0",
-      "ses_pid": "201 / dut",
-      "uydu": "Eutelsat 16D",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "1010",
-      "paket": "",
-      "tp_id": "eutelsat_16:10956:H:355",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
-      "kanal_adi": "Radio 538",
-      "frekans": 10956,
-      "polarizasyon": "H",
-      "sembol_orani": 355,
-      "fec": "2/3",
-      "video_pid": "0",
-      "ses_pid": "101 / dut",
-      "uydu": "Eutelsat 16D",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "5380",
-      "paket": "",
-      "tp_id": "eutelsat_16:10956:H:355",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
-      "kanal_adi": "JOE TNZ",
-      "frekans": 10957,
-      "polarizasyon": "H",
-      "sembol_orani": 2821,
-      "fec": "2/3",
-      "video_pid": "0",
-      "ses_pid": "201 / dut",
-      "uydu": "Eutelsat 16D",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "1010",
-      "paket": "",
-      "tp_id": "eutelsat_16:10957:H:2821",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
-      "kanal_adi": "Radio 538 TNZ",
-      "frekans": 10957,
-      "polarizasyon": "H",
-      "sembol_orani": 2821,
-      "fec": "2/3",
-      "video_pid": "0",
-      "ses_pid": "101 / dut",
-      "uydu": "Eutelsat 16D",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "5380",
-      "paket": "",
-      "tp_id": "eutelsat_16:10957:H:2821",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEA"
-    },
-    {
-      "kanal_adi": "TRWAM Cz-wa",
-      "frekans": 12739,
-      "polarizasyon": "H",
-      "sembol_orani": 2667,
-      "fec": "3/5",
-      "video_pid": "33",
-      "ses_pid": "36 / pol",
-      "uydu": "Eutelsat 16D",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1",
-      "paket": "",
-      "tp_id": "eutelsat_16:12739:H:2667",
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E",
-      "kapsama": "EUROPEB"
-    }
-  ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [],
-  "eklenen_transponderler": [
-    {
-      "tp_id": "eutelsat_16:10957:H:355",
-      "frekans": 10957,
-      "polarizasyon": "H",
-      "sembol_orani": 355,
-      "fec": "2/3",
-      "uydu": "Eutelsat 16D",
-      "kapsama": "EUROPEA",
-      "kanal_sayisi": 2,
-      "tv_sayisi": 0,
-      "radyo_sayisi": 2,
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E"
-    },
-    {
-      "tp_id": "eutelsat_16:11402:V:17500",
-      "frekans": 11402,
-      "polarizasyon": "V",
-      "sembol_orani": 17500,
-      "fec": "3/4",
-      "uydu": "Eutelsat 16D",
-      "kapsama": "EUROPEA",
-      "kanal_sayisi": 7,
-      "tv_sayisi": 7,
-      "radyo_sayisi": 0,
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E"
-    }
-  ],
-  "silinen_transponderler": [
-    {
-      "tp_id": "eutelsat_16:10956:H:355",
-      "frekans": 10956,
-      "polarizasyon": "H",
-      "sembol_orani": 355,
-      "fec": "2/3",
-      "uydu": "Eutelsat 16D",
-      "kapsama": "EUROPEA",
-      "kanal_sayisi": 2,
-      "tv_sayisi": 0,
-      "radyo_sayisi": 2,
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E"
-    },
-    {
-      "tp_id": "eutelsat_16:10957:H:2821",
-      "frekans": 10957,
-      "polarizasyon": "H",
-      "sembol_orani": 2821,
-      "fec": "2/3",
-      "uydu": "Eutelsat 16D",
-      "kapsama": "EUROPEA",
-      "kanal_sayisi": 2,
-      "tv_sayisi": 0,
-      "radyo_sayisi": 2,
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E"
-    },
-    {
-      "tp_id": "eutelsat_16:12739:H:2667",
-      "frekans": 12739,
-      "polarizasyon": "H",
-      "sembol_orani": 2667,
-      "fec": "3/5",
-      "uydu": "Eutelsat 16D",
-      "kapsama": "EUROPEB",
-      "kanal_sayisi": 1,
-      "tv_sayisi": 1,
-      "radyo_sayisi": 0,
-      "konum_id": "eutelsat_16",
-      "konum_adi": "Eutelsat 16A 16.0°E"
-    }
-  ],
+  "eklenen_transponderler": [],
+  "silinen_transponderler": [],
   "degisen_transponderler": [
     {
-      "anahtar": "eutelsat_16:10762:H:30000",
+      "anahtar": "eutelsat_16:11401:V:17500",
       "degisiklikler": {
         "kanal_sayisi": {
-          "onceki": 25,
-          "yeni": 27
+          "onceki": 1,
+          "yeni": 7
         },
         "tv_sayisi": {
-          "onceki": 22,
-          "yeni": 24
-        }
-      }
-    },
-    {
-      "anahtar": "eutelsat_16:10845:H:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 22,
-          "yeni": 21
-        },
-        "tv_sayisi": {
-          "onceki": 22,
-          "yeni": 21
-        }
-      }
-    },
-    {
-      "anahtar": "eutelsat_16:10887:H:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 26,
-          "yeni": 22
-        },
-        "tv_sayisi": {
-          "onceki": 26,
-          "yeni": 22
-        }
-      }
-    },
-    {
-      "anahtar": "eutelsat_16:10928:H:30000",
-      "degisiklikler": {
-        "fec": {
-          "onceki": "2/3",
-          "yeni": "3/5"
-        },
-        "kapsama": {
-          "onceki": "SEAfrica",
-          "yeni": "EUROPEB"
-        },
-        "kanal_sayisi": {
-          "onceki": 6,
-          "yeni": 8
-        },
-        "tv_sayisi": {
-          "onceki": 0,
-          "yeni": 8
-        },
-        "radyo_sayisi": {
-          "onceki": 6,
-          "yeni": 0
+          "onceki": 1,
+          "yeni": 7
         }
       }
     }

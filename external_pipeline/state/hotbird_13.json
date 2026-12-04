@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-03T17:03:10.119153+00:00",
+  "generated_utc": "2026-12-04T13:46:41.812612+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-04"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -9960,8 +9960,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1840,
       "audio": "1841 / ita / 1842 / ita / 1843 / eng",
@@ -9969,7 +9969,7 @@
       "tid": 12500,
       "source_channel_id": 94848,
       "source_transponder_id": 11218,
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "tp_id": "hotbird_13:11013:H:29900"
     },
     {
@@ -23724,8 +23724,8 @@
       "beam": "Wide",
       "provider": "Mfe",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 391,
       "audio": "491 / ita",
@@ -23733,7 +23733,7 @@
       "tid": 6000,
       "source_channel_id": 165882,
       "source_transponder_id": 3394,
-      "updated": "2026-11-19",
+      "updated": "2026-12-04",
       "tp_id": "hotbird_13:11919:V:29900"
     },
     {
@@ -31013,12 +31013,12 @@
       "free_to_air": true,
       "compression": "",
       "vpid": 0,
-      "audio": "685 / fre",
+      "audio": "8012 / eng",
       "nid": 318,
       "tid": 8100,
       "source_channel_id": 175822,
       "source_transponder_id": 3451,
-      "updated": "2026-11-23",
+      "updated": "2026-12-04",
       "tp_id": "hotbird_13:12322:H:27500"
     },
     {
@@ -31044,12 +31044,12 @@
       "free_to_air": true,
       "compression": "",
       "vpid": 0,
-      "audio": "661 / fre",
+      "audio": "8022 / spa",
       "nid": 318,
       "tid": 8100,
       "source_channel_id": 175823,
       "source_transponder_id": 3451,
-      "updated": "2026-11-23",
+      "updated": "2026-12-04",
       "tp_id": "hotbird_13:12322:H:27500"
     },
     {
@@ -31075,12 +31075,12 @@
       "free_to_air": true,
       "compression": "",
       "vpid": 0,
-      "audio": "671 / fre",
+      "audio": "8032 / dan",
       "nid": 318,
       "tid": 8100,
       "source_channel_id": 175824,
       "source_transponder_id": 3451,
-      "updated": "2026-11-23",
+      "updated": "2026-12-04",
       "tp_id": "hotbird_13:12322:H:27500"
     },
     {

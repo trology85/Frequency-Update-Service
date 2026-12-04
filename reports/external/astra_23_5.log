@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-03T17:03:23.694064+00:00",
+  "run_utc": "2026-12-04T13:46:57.942002+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-03T17:03:25.369918+00:00",
+  "run_utc": "2026-12-04T13:47:00.012066+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-23.5E",
       "title": "Astra 3B / Astra 3C (23.5°E) -  - Frekanslar - KingOfSat",
-      "bytes": 855722,
+      "bytes": 855487,
       "frequency_rows": 86,
       "channel_rows": 659,
       "advertised_records": 720,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-03T17:03:27.564948+00:00",
+  "generated_utc": "2026-12-04T13:47:02.161957+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-03T17:03:28.500531+00:00",
+  "run_utc": "2026-12-04T13:47:03.095724+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "32491157481a6d4bd70aaabf87d9c79d87afb330f567ade3628864f4a6f9c3a7",
-      "current_hash": "93b4f6ed804dc213d78fe7817db039f17b0d1412d4937a578052fc4d55a6b7a3",
-      "changed": true,
-      "added": 1,
-      "removed": 17,
-      "updated": 1
+      "current_hash": "32491157481a6d4bd70aaabf87d9c79d87afb330f567ade3628864f4a6f9c3a7",
+      "changed": false,
+      "added": 0,
+      "removed": 0,
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

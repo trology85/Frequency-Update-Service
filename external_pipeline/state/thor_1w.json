@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-03T17:03:39.144196+00:00",
+  "generated_utc": "2026-12-04T13:47:14.742643+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-04"
   },
   "satellite": {
     "id": "thor_1w",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 67,
-    "channels": 869,
-    "tv": 765,
+    "channels": 871,
+    "tv": 767,
     "radio": 104,
-    "sd": 393,
+    "sd": 395,
     "hd": 369,
     "uhd_4k": 0,
     "unknown_quality": 3
@@ -815,8 +815,8 @@
       "network": "M7 Group",
       "nid": 1536,
       "tid": 712,
-      "channel_count": 23,
-      "tv_count": 23,
+      "channel_count": 25,
+      "tv_count": 25,
       "radio_count": 0,
       "source_transponder_id": 4034
     },
@@ -13973,7 +13973,7 @@
       "country_code": "",
       "beam": "T1Nordic",
       "provider": "M7 Group",
-      "package": "Magenta TV Sat / Slovak Telekom",
+      "package": "Magenta TV Sat / Slovak Telekom / Telly",
       "encryption": "Nagravision 3",
       "free_to_air": false,
       "compression": "MPEG-2",
@@ -13983,7 +13983,7 @@
       "tid": 707,
       "source_channel_id": 169694,
       "source_transponder_id": 8564,
-      "updated": "2026-11-10",
+      "updated": "2026-12-04",
       "tp_id": "thor_1w:11938:H:28000"
     },
     {
@@ -14004,7 +14004,7 @@
       "country_code": "",
       "beam": "T1Nordic",
       "provider": "M7 Group",
-      "package": "Magenta TV Sat / Slovak Telekom",
+      "package": "Magenta TV Sat / Slovak Telekom / Telly",
       "encryption": "Nagravision 3",
       "free_to_air": false,
       "compression": "MPEG-2",
@@ -14014,7 +14014,7 @@
       "tid": 707,
       "source_channel_id": 169693,
       "source_transponder_id": 8564,
-      "updated": "2026-11-10",
+      "updated": "2026-12-04",
       "tp_id": "thor_1w:11938:H:28000"
     },
     {
@@ -14235,6 +14235,37 @@
       "tp_id": "thor_1w:11938:H:28000"
     },
     {
+      "name": "Match4",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "spacecraft": "Thor 6",
+      "position": "0.8W",
+      "frequency": 11958,
+      "polarization": "V",
+      "symbol_rate": 28000,
+      "fec": "7/8",
+      "system": "DVB-S",
+      "modulation": "QPSK",
+      "sid": 31201,
+      "country": "",
+      "country_code": "",
+      "beam": "K2",
+      "provider": "M7 Group",
+      "package": "",
+      "encryption": "Conax / Cryptoworks / Irdeto / Nagravision",
+      "free_to_air": false,
+      "compression": "MPEG-2",
+      "vpid": 101,
+      "audio": "111 / hun",
+      "nid": 1536,
+      "tid": 712,
+      "source_channel_id": 178692,
+      "source_transponder_id": 4034,
+      "updated": "2026-12-04",
+      "tp_id": "thor_1w:11958:V:28000"
+    },
+    {
       "name": "Canal+ Action Hungary",
       "type": "TV",
       "quality": "SD",
@@ -14387,6 +14418,37 @@
       "source_channel_id": 157584,
       "source_transponder_id": 4034,
       "updated": "2026-11-10",
+      "tp_id": "thor_1w:11958:V:28000"
+    },
+    {
+      "name": "Max4",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "spacecraft": "Thor 6",
+      "position": "0.8W",
+      "frequency": 11958,
+      "polarization": "V",
+      "symbol_rate": 28000,
+      "fec": "7/8",
+      "system": "DVB-S",
+      "modulation": "QPSK",
+      "sid": 31210,
+      "country": "",
+      "country_code": "",
+      "beam": "K2",
+      "provider": "M7 Group",
+      "package": "",
+      "encryption": "Conax / Cryptoworks / Irdeto / Nagravision",
+      "free_to_air": false,
+      "compression": "MPEG-2",
+      "vpid": 601,
+      "audio": "611 / hun",
+      "nid": 1536,
+      "tid": 712,
+      "source_channel_id": 178693,
+      "source_transponder_id": 4034,
+      "updated": "2026-12-04",
       "tp_id": "thor_1w:11958:V:28000"
     },
     {
@@ -18840,7 +18902,7 @@
       "country_code": "",
       "beam": "T2",
       "provider": "DIGI HU",
-      "package": "Digi TV / Slovak Telekom / Direct One / freeSAT",
+      "package": "Digi TV / Slovak Telekom / Telly / Direct One / freeSAT",
       "encryption": "",
       "free_to_air": true,
       "compression": "MPEG-2",
@@ -18850,7 +18912,7 @@
       "tid": 3,
       "source_channel_id": 149121,
       "source_transponder_id": 12824,
-      "updated": "2026-11-10",
+      "updated": "2026-12-04",
       "tp_id": "thor_1w:12130:H:28000"
     },
     {
@@ -26719,12 +26781,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4547 / dut / 3534 / fin",
+      "audio": "3534 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26874,12 +26936,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4551 / dut / 4549 / fin",
+      "audio": "4549 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
