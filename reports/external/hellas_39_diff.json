@@ -1,13 +1,13 @@
 {
   "uydu_id": "hellas_39",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "olusturma_zamani_utc": "2026-12-04T13:46:47.444959+00:00",
+  "olusturma_zamani_utc": "2026-12-04T22:21:22.742848+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 595,
-    "yeni_kanal": 595,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 597,
+    "eklenen_kanal": 2,
     "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
@@ -15,12 +15,63 @@
     "yeni_tp": 35,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "BB VIP Albania 1",
+      "frekans": 10930,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "5/6",
+      "video_pid": "6801",
+      "ses_pid": "6802",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "6800",
+      "paket": "Tring Digital",
+      "tp_id": "hellas_39:10930:H:30000",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeFSS"
+    },
+    {
+      "kanal_adi": "BB VIP Albania 2",
+      "frekans": 10930,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "5/6",
+      "video_pid": "6901",
+      "ses_pid": "6902",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "6900",
+      "paket": "Tring Digital",
+      "tp_id": "hellas_39:10930:H:30000",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeFSS"
+    }
+  ],
   "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "hellas_39:10930:H:30000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 33,
+          "yeni": 35
+        },
+        "tv_sayisi": {
+          "onceki": 32,
+          "yeni": 34
+        }
+      }
+    }
+  ]
 }

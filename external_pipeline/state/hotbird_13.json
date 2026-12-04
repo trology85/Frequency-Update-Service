@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-04T13:46:41.812612+00:00",
+  "generated_utc": "2026-12-04T22:21:18.096385+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
@@ -2142,7 +2142,7 @@
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "sid": 4490,
+      "sid": 4499,
       "country": "",
       "country_code": "",
       "beam": "Wide",
@@ -2157,7 +2157,7 @@
       "tid": 11000,
       "source_channel_id": 178650,
       "source_transponder_id": 3409,
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "tp_id": "hotbird_13:10719:V:27500"
     },
     {

@@ -1,128 +1,26 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-04T13:47:14.893480+00:00",
+  "olusturma_zamani_utc": "2026-12-04T22:21:45.175936+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 869,
+    "onceki_kanal": 871,
     "yeni_kanal": 871,
-    "eklenen_kanal": 2,
+    "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 5,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 67,
     "yeni_tp": 67,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "Match4",
-      "frekans": 11958,
-      "polarizasyon": "V",
-      "sembol_orani": 28000,
-      "fec": "7/8",
-      "video_pid": "101",
-      "ses_pid": "111 / hun",
-      "uydu": "Thor 6",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31201",
-      "paket": "M7 Group",
-      "tp_id": "thor_1w:11958:V:28000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "K2"
-    },
-    {
-      "kanal_adi": "Max4",
-      "frekans": 11958,
-      "polarizasyon": "V",
-      "sembol_orani": 28000,
-      "fec": "7/8",
-      "video_pid": "601",
-      "ses_pid": "611 / hun",
-      "uydu": "Thor 6",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31210",
-      "paket": "M7 Group",
-      "tp_id": "thor_1w:11958:V:28000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "K2"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "thor_1w|thor_1w:11938:H:28000|sid:30716",
-      "kanal_adi": "ducktv (SVT )",
-      "degisiklikler": {
-        "paket": {
-          "onceki": "Magenta TV Sat / Slovak Telekom",
-          "yeni": "Magenta TV Sat / Slovak Telekom / Telly"
-        }
-      }
-    },
-    {
-      "anahtar": "thor_1w|thor_1w:11938:H:28000|sid:30721",
-      "kanal_adi": "Disney Channel (SVT)",
-      "degisiklikler": {
-        "paket": {
-          "onceki": "Magenta TV Sat / Slovak Telekom",
-          "yeni": "Magenta TV Sat / Slovak Telekom / Telly"
-        }
-      }
-    },
-    {
-      "anahtar": "thor_1w|thor_1w:12130:H:28000|sid:2710",
-      "kanal_adi": "Galaxy4",
-      "degisiklikler": {
-        "paket": {
-          "onceki": "Digi TV / Slovak Telekom / Direct One / freeSAT",
-          "yeni": "Digi TV / Slovak Telekom / Telly / Direct One / freeSAT"
-        }
-      }
-    },
-    {
-      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:17052",
-      "kanal_adi": "Yle Teema & Fem HD",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "4551 / dut / 4549 / fin",
-          "yeni": "4549 / fin"
-        }
-      }
-    },
-    {
-      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7503",
-      "kanal_adi": "Yle Teema & Fem",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "4547 / dut / 3534 / fin",
-          "yeni": "3534 / fin"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "thor_1w:11958:V:28000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 23,
-          "yeni": 25
-        },
-        "tv_sayisi": {
-          "onceki": 23,
-          "yeni": 25
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

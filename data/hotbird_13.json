@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-04T13:46:41.812612+00:00",
+  "guncelleme_tarihi": "2026-12-04T22:21:18.096385+00:00",
   "uydu_adi": "Hot Bird 13.0°E",
   "toplam_kanal": 1334,
   "toplam_tp": 84,
@@ -23064,7 +23064,7 @@
       "uydu": "Eutelsat Hot Bird 13G",
       "kalite": "SD",
       "tur": "TV",
-      "sid": "4490",
+      "sid": "4499",
       "paket": "Canal+ Polska",
       "tp_id": "hotbird_13:10719:V:27500",
       "konum_id": "hotbird_13",

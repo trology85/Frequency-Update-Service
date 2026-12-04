@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-03T17:03:15.096639+00:00",
+  "guncelleme_tarihi": "2026-12-04T22:21:22.660472+00:00",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "toplam_kanal": 609,
+  "toplam_kanal": 611,
   "toplam_tp": 35,
   "transponderler": [
     {
@@ -41,8 +41,8 @@
       "fec": "5/6",
       "uydu": "HellasSat 4",
       "kapsama": "EuropeFSS",
-      "kanal_sayisi": 33,
-      "tv_sayisi": 32,
+      "kanal_sayisi": 35,
+      "tv_sayisi": 34,
       "radyo_sayisi": 1,
       "konum_id": "hellas_39",
       "konum_adi": "Hellas Sat 39.0°E"
@@ -1648,6 +1648,42 @@
       "konum_id": "hellas_39",
       "konum_adi": "Hellas Sat 39.0°E",
       "kapsama": "EuropeBSS"
+    },
+    {
+      "kanal_adi": "BB VIP Albania 1",
+      "frekans": 10930,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "5/6",
+      "video_pid": "6801",
+      "ses_pid": "6802",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "6800",
+      "paket": "Tring Digital",
+      "tp_id": "hellas_39:10930:H:30000",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeFSS"
+    },
+    {
+      "kanal_adi": "BB VIP Albania 2",
+      "frekans": 10930,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "5/6",
+      "video_pid": "6901",
+      "ses_pid": "6902",
+      "uydu": "HellasSat 4",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "6900",
+      "paket": "Tring Digital",
+      "tp_id": "hellas_39:10930:H:30000",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeFSS"
     },
     {
       "kanal_adi": "BB VIP Kosova 1",

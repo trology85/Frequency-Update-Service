@@ -1,70 +1,26 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-04T13:47:08.327474+00:00",
+  "olusturma_zamani_utc": "2026-12-04T22:21:39.765397+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 766,
+    "onceki_kanal": 765,
     "yeni_kanal": 765,
     "eklenen_kanal": 0,
-    "silinen_kanal": 1,
-    "degisen_kanal": 1,
+    "silinen_kanal": 0,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 56,
     "yeni_tp": 56,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "Faith UK",
-      "frekans": 11082,
-      "polarizasyon": "H",
-      "sembol_orani": 23000,
-      "fec": "2/3",
-      "video_pid": "2329",
-      "ses_pid": "2328 / eng",
-      "uydu": "Astra 2G",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "50384",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:11082:H:23000",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    }
-  ],
-  "degisen_kanallar": [
-    {
-      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6014",
-      "kanal_adi": "TransformersHD",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Sky Cinema Action",
-          "yeni": "TransformersHD"
-        }
-      }
-    }
-  ],
+  "silinen_kanallar": [],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "astra_28_2:11082:H:23000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 25,
-          "yeni": 24
-        },
-        "tv_sayisi": {
-          "onceki": 25,
-          "yeni": 24
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

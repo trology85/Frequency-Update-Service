@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-04T13:46:57.942002+00:00",
+  "run_utc": "2026-12-04T22:21:30.864136+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 44,
-      "channels": 661,
-      "raw_channel_rows": 661,
+      "transponders": 43,
+      "channels": 660,
+      "raw_channel_rows": 660,
       "raw_file": "raw/satbeams/astra_23_5.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-04T13:47:00.012066+00:00",
+  "run_utc": "2026-12-04T22:21:32.623310+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-23.5E",
       "title": "Astra 3B / Astra 3C (23.5°E) -  - Frekanslar - KingOfSat",
-      "bytes": 855487,
+      "bytes": 855433,
       "frequency_rows": 86,
       "channel_rows": 659,
       "advertised_records": 720,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-04T13:47:02.161957+00:00",
+  "generated_utc": "2026-12-04T22:21:34.530489+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,11 +67,11 @@
     {
       "id": "astra_23_5",
       "ok": true,
-      "transponders": 34,
-      "channels": 649,
-      "tv": 539,
+      "transponders": 33,
+      "channels": 648,
+      "tv": 538,
       "radio": 110,
-      "sd": 355,
+      "sd": 354,
       "hd": 184,
       "uhd_4k": 0,
       "unknown_quality": 0,
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-04T13:47:03.095724+00:00",
+  "run_utc": "2026-12-04T22:21:35.193937+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 34,
-      "channels": 649,
-      "tv": 539,
+      "transponders": 33,
+      "channels": 648,
+      "tv": 538,
       "radio": 110,
-      "sd": 355,
+      "sd": 354,
       "hd": 184,
       "uhd_4k": 0,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "32491157481a6d4bd70aaabf87d9c79d87afb330f567ade3628864f4a6f9c3a7",
+      "candidate_hash": "c571b107b19b2a2d5586b8693d28eb6c4ce4127fdce1c5ac25f01dd08306454c",
       "current_hash": "32491157481a6d4bd70aaabf87d9c79d87afb330f567ade3628864f4a6f9c3a7",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
