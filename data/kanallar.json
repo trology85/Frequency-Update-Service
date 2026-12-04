@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "04.12.2026 13:46:10",
+  "guncelleme_tarihi": "04.12.2026 22:20:51",
   "uydu_adi": "Türksat 42.0°E",
-  "toplam_kanal": 726,
+  "toplam_kanal": 724,
   "toplam_tp": 49,
   "transponderler": [
     {
@@ -405,9 +405,9 @@
       "fec": "3/4",
       "uydu": "T6A",
       "kapsama": "Batı",
-      "kanal_sayisi": 16,
+      "kanal_sayisi": 14,
       "tv_sayisi": 9,
-      "radyo_sayisi": 7,
+      "radyo_sayisi": 5,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
     },
@@ -6534,22 +6534,6 @@
       "konum_adi": "Türksat 42.0°E"
     },
     {
-      "kanal_adi": "AKRA FM",
-      "frekans": 12149,
-      "polarizasyon": "V",
-      "kapsama": "Batı",
-      "sembol_orani": 27500,
-      "fec": "3/4",
-      "video_pid": "",
-      "ses_pid": "6136",
-      "uydu": "T6A",
-      "kalite": "Bilinmeyen",
-      "tur": "RADYO",
-      "tp_id": "12149_V_27500",
-      "konum_id": "turksat_42",
-      "konum_adi": "Türksat 42.0°E"
-    },
-    {
       "kanal_adi": "AL HADATH NEWS CHANNEL",
       "frekans": 12149,
       "polarizasyon": "V",
@@ -6689,22 +6673,6 @@
       "uydu": "T6A",
       "kalite": "SD",
       "tur": "TV",
-      "tp_id": "12149_V_27500",
-      "konum_id": "turksat_42",
-      "konum_adi": "Türksat 42.0°E"
-    },
-    {
-      "kanal_adi": "PAL NOSTALJİ",
-      "frekans": 12149,
-      "polarizasyon": "V",
-      "kapsama": "Batı",
-      "sembol_orani": 27500,
-      "fec": "3/4",
-      "video_pid": "",
-      "ses_pid": "6133",
-      "uydu": "T6A",
-      "kalite": "Bilinmeyen",
-      "tur": "RADYO",
       "tp_id": "12149_V_27500",
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
