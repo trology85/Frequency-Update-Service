@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-04T13:46:33.041676+00:00",
+  "generated_utc": "2026-12-05T11:32:57.071539+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-05"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -8199,13 +8199,13 @@
       "encryption": "",
       "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 5401,
-      "audio": "5402 / deu",
+      "vpid": 5411,
+      "audio": "5412 / deu",
       "nid": 1,
       "tid": 1039,
       "source_channel_id": 176113,
       "source_transponder_id": 1330,
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11053:H:22000"
     },
     {
@@ -14245,12 +14245,12 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 167,
-      "audio": "108 / 109",
+      "audio": "108 / spa / 109",
       "nid": 1,
       "tid": 1008,
       "source_channel_id": 153568,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
@@ -17748,12 +17748,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "771 / deu / 772 / eng",
+      "audio": "771 / deu",
       "nid": 133,
       "tid": 2,
       "source_channel_id": 159224,
       "source_transponder_id": 1357,
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11759:H:27500"
     },
     {
@@ -19515,12 +19515,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1535,
-      "audio": "1539 / deu",
+      "audio": "1539 / deu / 1540 / eng",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154044,
       "source_transponder_id": 1364,
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -19608,12 +19608,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "770 / 772",
+      "audio": "770",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154046,
       "source_transponder_id": 1364,
-      "updated": "2026-11-26",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -21096,12 +21096,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu",
+      "audio": "515 / deu / 516 / eng",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 159241,
       "source_transponder_id": 1367,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21189,12 +21189,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 2047,
-      "audio": "2050 / 2052",
+      "audio": "2050",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 154057,
       "source_transponder_id": 1367,
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21747,12 +21747,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3327,
-      "audio": "3330",
+      "audio": "3330 / 3332",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152418,
       "source_transponder_id": 1369,
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -26211,12 +26211,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1279,
-      "audio": "1280 / deu / 1281 / eng",
+      "audio": "1280 / deu",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162019,
       "source_transponder_id": 1372,
-      "updated": "2026-11-19",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {
@@ -26242,12 +26242,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 255,
-      "audio": "258 / 260",
+      "audio": "258",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162021,
       "source_transponder_id": 1372,
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {

@@ -1,60 +1,26 @@
 {
   "uydu_id": "astra_23_5",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "olusturma_zamani_utc": "2026-12-04T22:21:35.217178+00:00",
+  "olusturma_zamani_utc": "2026-12-05T11:33:23.714360+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 643,
+    "onceki_kanal": 642,
     "yeni_kanal": 642,
     "eklenen_kanal": 0,
-    "silinen_kanal": 1,
+    "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
-    "onceki_tp": 34,
+    "onceki_tp": 33,
     "yeni_tp": 33,
     "eklenen_tp": 0,
-    "silinen_tp": 1,
+    "silinen_tp": 0,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "DSNS Informed",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "video_pid": "112",
-      "ses_pid": "113",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1",
-      "paket": "Ukrainian mux",
-      "tp_id": "astra_23_5:12285:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    }
-  ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [
-    {
-      "tp_id": "astra_23_5:12285:V:30000",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "uydu": "Astra 3C",
-      "kapsama": "East",
-      "kanal_sayisi": 1,
-      "tv_sayisi": 1,
-      "radyo_sayisi": 0,
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E"
-    }
-  ],
+  "silinen_transponderler": [],
   "degisen_transponderler": []
 }

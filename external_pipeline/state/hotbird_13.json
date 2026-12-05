@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-04T22:21:18.096385+00:00",
+  "generated_utc": "2026-12-05T11:33:05.586135+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-05"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -17,8 +17,8 @@
     "tv": 1097,
     "radio": 237,
     "sd": 543,
-    "hd": 539,
-    "uhd_4k": 8,
+    "hd": 540,
+    "uhd_4k": 7,
     "unknown_quality": 7
   },
   "transponders": [
@@ -9960,8 +9960,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "",
-      "encryption": "Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1840,
       "audio": "1841 / ita / 1842 / ita / 1843 / eng",
@@ -9969,7 +9969,7 @@
       "tid": 12500,
       "source_channel_id": 94848,
       "source_transponder_id": 11218,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:11013:H:29900"
     },
     {
@@ -18556,7 +18556,7 @@
       "tid": 15800,
       "source_channel_id": 113592,
       "source_transponder_id": 3411,
-      "updated": "2026-11-25",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:11662:V:27500"
     },
     {
@@ -23724,8 +23724,8 @@
       "beam": "Wide",
       "provider": "Mfe",
       "package": "",
-      "encryption": "Videoguard / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 391,
       "audio": "491 / ita",
@@ -23733,7 +23733,7 @@
       "tid": 6000,
       "source_channel_id": 165882,
       "source_transponder_id": 3394,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:11919:V:29900"
     },
     {
@@ -31013,12 +31013,12 @@
       "free_to_air": true,
       "compression": "",
       "vpid": 0,
-      "audio": "8012 / eng",
+      "audio": "685 / fre",
       "nid": 318,
       "tid": 8100,
       "source_channel_id": 175822,
       "source_transponder_id": 3451,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:12322:H:27500"
     },
     {
@@ -31044,12 +31044,12 @@
       "free_to_air": true,
       "compression": "",
       "vpid": 0,
-      "audio": "8022 / spa",
+      "audio": "661 / fre",
       "nid": 318,
       "tid": 8100,
       "source_channel_id": 175823,
       "source_transponder_id": 3451,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:12322:H:27500"
     },
     {
@@ -31075,12 +31075,12 @@
       "free_to_air": true,
       "compression": "",
       "vpid": 0,
-      "audio": "8032 / dan",
+      "audio": "671 / fre",
       "nid": 318,
       "tid": 8100,
       "source_channel_id": 175824,
       "source_transponder_id": 3451,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:12322:H:27500"
     },
     {
@@ -33814,7 +33814,7 @@
     {
       "name": "Hotbird 4K1",
       "type": "TV",
-      "quality": "4K",
+      "quality": "HD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -33839,7 +33839,7 @@
       "tid": 9200,
       "source_channel_id": 144568,
       "source_transponder_id": 3415,
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "tp_id": "hotbird_13:12558:V:27500"
     },
     {

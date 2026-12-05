@@ -1,15 +1,15 @@
 {
   "uydu_id": "hotbird_13",
   "uydu_adi": "Hot Bird 13.0°E",
-  "olusturma_zamani_utc": "2026-12-04T22:21:18.238942+00:00",
+  "olusturma_zamani_utc": "2026-12-05T11:33:05.789498+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 1245,
     "yeni_kanal": 1245,
-    "eklenen_kanal": 1,
-    "silinen_kanal": 1,
-    "degisen_kanal": 0,
+    "eklenen_kanal": 0,
+    "silinen_kanal": 0,
+    "degisen_kanal": 4,
     "tur_degisen_kanal": 0,
     "onceki_tp": 84,
     "yeni_tp": 84,
@@ -17,47 +17,50 @@
     "silinen_tp": 0,
     "degisen_tp": 0
   },
-  "eklenen_kanallar": [
+  "eklenen_kanallar": [],
+  "silinen_kanallar": [],
+  "degisen_kanallar": [
     {
-      "kanal_adi": "TV RACHUNEK",
-      "frekans": 10719,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "5/6",
-      "video_pid": "0",
-      "ses_pid": "8180 / pol",
-      "uydu": "Eutelsat Hot Bird 13G",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "4499",
-      "paket": "Canal+ Polska",
-      "tp_id": "hotbird_13:10719:V:27500",
-      "konum_id": "hotbird_13",
-      "konum_adi": "Hot Bird 13.0°E",
-      "kapsama": "Wide"
+      "anahtar": "hotbird_13|hotbird_13:12322:H:27500|sid:14801",
+      "kanal_adi": "CHAINE 1",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "8012 / eng",
+          "yeni": "685 / fre"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12322:H:27500|sid:14802",
+      "kanal_adi": "CHAINE 2",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "8022 / spa",
+          "yeni": "661 / fre"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12322:H:27500|sid:14803",
+      "kanal_adi": "CHAINE 3",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "8032 / dan",
+          "yeni": "671 / fre"
+        }
+      }
+    },
+    {
+      "anahtar": "hotbird_13|hotbird_13:12558:V:27500|sid:1209",
+      "kanal_adi": "Hotbird 4K1",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "4K",
+          "yeni": "HD"
+        }
+      }
     }
   ],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "TV RACHUNEK",
-      "frekans": 10719,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "5/6",
-      "video_pid": "0",
-      "ses_pid": "8180 / pol",
-      "uydu": "Eutelsat Hot Bird 13G",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "4490",
-      "paket": "Canal+ Polska",
-      "tp_id": "hotbird_13:10719:V:27500",
-      "konum_id": "hotbird_13",
-      "konum_adi": "Hot Bird 13.0°E",
-      "kapsama": "Wide"
-    }
-  ],
-  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

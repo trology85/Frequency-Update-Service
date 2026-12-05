@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-04T22:21:10.814437+00:00",
+  "run_utc": "2026-12-05T11:32:57.359105+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-04T22:21:12.861047+00:00",
+  "run_utc": "2026-12-05T11:32:59.028966+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1820436,
+      "bytes": 1820519,
       "frequency_rows": 178,
       "channel_rows": 1476,
       "advertised_records": 1576,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-04T22:21:16.248937+00:00",
+  "generated_utc": "2026-12-05T11:33:02.964476+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -72,8 +72,8 @@
       "tv": 1097,
       "radio": 237,
       "sd": 543,
-      "hd": 539,
-      "uhd_4k": 8,
+      "hd": 540,
+      "uhd_4k": 7,
       "unknown_quality": 7,
       "candidate": "candidate/satbeams/hotbird_13.json"
     }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-04T22:21:18.193747+00:00",
+  "run_utc": "2026-12-05T11:33:05.717229+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -118,18 +118,18 @@
       "tv": 1097,
       "radio": 237,
       "sd": 543,
-      "hd": 539,
-      "uhd_4k": 8,
+      "hd": 540,
+      "uhd_4k": 7,
       "unknown_quality": 7,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "60ee659fc0e17e9118c2784ffeda4d909a88b5e84d2c7f3f4c6c77d1f7b2c731",
-      "current_hash": "5179da4fa3f59bda200e7f7b4bc4b7cf1b7d04004bff5bf7a7a01e0233fb5640",
+      "candidate_hash": "b5c958d3e08ab65bfeefa979e663f89efd5039603c443c08a6cd947f8dac409a",
+      "current_hash": "60ee659fc0e17e9118c2784ffeda4d909a88b5e84d2c7f3f4c6c77d1f7b2c731",
       "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 1
+      "updated": 7
     }
   ]
 }

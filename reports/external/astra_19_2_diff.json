@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-04T22:21:10.752715+00:00",
+  "olusturma_zamani_utc": "2026-12-05T11:32:57.239607+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 975,
     "yeni_kanal": 975,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 10,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
     "yeni_tp": 93,
@@ -19,7 +19,112 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_19_2|astra_19_2:11053:H:22000|sid:10390",
+      "kanal_adi": "ARD-Test-R",
+      "degisiklikler": {
+        "video_pid": {
+          "onceki": "5401",
+          "yeni": "5411"
+        },
+        "ses_pid": {
+          "onceki": "5402 / deu",
+          "yeni": "5412 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29809",
+      "kanal_adi": "M+ Documentales",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "108 / 109",
+          "yeni": "108 / spa / 109"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
+      "kanal_adi": "Sky Cinema Feelgood",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "771 / deu / 772 / eng",
+          "yeni": "771 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:129",
+      "kanal_adi": "Sky Sport Top Event",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "770 / 772",
+          "yeni": "770"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:13",
+      "kanal_adi": "Sky Crime",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1539 / deu",
+          "yeni": "1539 / deu / 1540 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
+      "kanal_adi": "Sky Documentaries",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu",
+          "yeni": "515 / deu / 516 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:144",
+      "kanal_adi": "Sky Sport Golf",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2050 / 2052",
+          "yeni": "2050"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:143",
+      "kanal_adi": "Sky Sport Austria 1",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3330",
+          "yeni": "3330 / 3332"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:105",
+      "kanal_adi": "Sky Sport Bundesliga",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "258 / 260",
+          "yeni": "258"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:28",
+      "kanal_adi": "Cartoonito Deutschland",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1280 / deu / 1281 / eng",
+          "yeni": "1280 / deu"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

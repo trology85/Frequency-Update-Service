@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-04T22:21:18.321820+00:00",
+  "run_utc": "2026-12-05T11:33:05.918837+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 38,
-      "channels": 614,
-      "raw_channel_rows": 614,
+      "channels": 621,
+      "raw_channel_rows": 621,
       "raw_file": "raw/satbeams/hellas_39.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-04T22:21:20.026945+00:00",
+  "run_utc": "2026-12-05T11:33:07.466884+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 920306,
+      "bytes": 922285,
       "frequency_rows": 142,
-      "channel_rows": 603,
-      "advertised_records": 714,
+      "channel_rows": 605,
+      "advertised_records": 716,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hellas_39.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-04T22:21:22.059873+00:00",
+  "generated_utc": "2026-12-05T11:33:09.673380+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-02"
+      "source_updated": "2026-12-05"
     }
   ]
 }
@@ -68,9 +68,9 @@
       "id": "hellas_39",
       "ok": true,
       "transponders": 35,
-      "channels": 611,
+      "channels": 618,
       "tv": 574,
-      "radio": 37,
+      "radio": 44,
       "sd": 423,
       "hd": 145,
       "uhd_4k": 6,
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-04T22:21:22.721183+00:00",
+  "run_utc": "2026-12-05T11:33:10.715018+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,9 +114,9 @@
       "errors": [],
       "warnings": [],
       "transponders": 35,
-      "channels": 611,
+      "channels": 618,
       "tv": 574,
-      "radio": 37,
+      "radio": 44,
       "sd": 423,
       "hd": 145,
       "uhd_4k": 6,
@@ -124,10 +124,10 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "3c9e52432708a459ab64ce219532332a219662bf07a702db4226dfa442e90b0a",
-      "current_hash": "b95f49cf1281ea046eda17a0f16314b34e0535cdd3b1fad44509b1f9b3992126",
+      "candidate_hash": "05ecede183a92d347cb8f28251064057211dc7a2155c3169be4456f2d0017726",
+      "current_hash": "3c9e52432708a459ab64ce219532332a219662bf07a702db4226dfa442e90b0a",
       "changed": true,
-      "added": 2,
+      "added": 7,
       "removed": 0,
       "updated": 0
     }
