@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-05T11:33:19.233375+00:00",
+  "run_utc": "2026-12-05T22:11:17.638006+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-05T11:33:20.706624+00:00",
+  "run_utc": "2026-12-05T22:11:18.938073+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-23.5E",
       "title": "Astra 3B / Astra 3C (23.5°E) -  - Frekanslar - KingOfSat",
-      "bytes": 854245,
+      "bytes": 854700,
       "frequency_rows": 86,
       "channel_rows": 659,
       "advertised_records": 720,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-05T11:33:22.621721+00:00",
+  "generated_utc": "2026-12-05T22:11:20.649699+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-05T11:33:23.679814+00:00",
+  "run_utc": "2026-12-05T22:11:21.476501+00:00",
   "ok": true,
   "should_publish": false,
   "source": "Satbeams API",

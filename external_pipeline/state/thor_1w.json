@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-04T13:47:14.742643+00:00",
+  "generated_utc": "2026-12-05T22:11:30.413428+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-05"
   },
   "satellite": {
     "id": "thor_1w",
@@ -296,7 +296,7 @@
       "source_transponder_id": 15257
     },
     {
-      "tp_id": "thor_1w:11049:V:4099",
+      "tp_id": "thor_1w:11049:V:3500",
       "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "spacecraft": "Intelsat 10-02 + MEV2",
       "position": "0.8W",
@@ -305,12 +305,12 @@
       "transponder": "11307",
       "beam": "Spot2",
       "system": "DVB-S2",
-      "modulation": "8PSK",
-      "symbol_rate": 4099,
-      "fec": "5/6",
+      "modulation": "QPSK",
+      "symbol_rate": 3500,
+      "fec": "2/5",
       "network": "",
-      "nid": 65535,
-      "tid": 1,
+      "nid": 1326,
+      "tid": 513,
       "channel_count": 1,
       "tv_count": 1,
       "radio_count": 0,
@@ -5904,10 +5904,10 @@
       "position": "0.8W",
       "frequency": 11049,
       "polarization": "V",
-      "symbol_rate": 4099,
-      "fec": "5/6",
+      "symbol_rate": 3500,
+      "fec": "2/5",
       "system": "DVB-S2",
-      "modulation": "8PSK",
+      "modulation": "QPSK",
       "sid": 1,
       "country": "",
       "country_code": "",
@@ -5919,12 +5919,12 @@
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 101,
       "audio": "201 / rum,ron",
-      "nid": 65535,
-      "tid": 1,
+      "nid": 1326,
+      "tid": 513,
       "source_channel_id": 177303,
       "source_transponder_id": 11307,
       "updated": "2026-11-23",
-      "tp_id": "thor_1w:11049:V:4099"
+      "tp_id": "thor_1w:11049:V:3500"
     },
     {
       "name": "New Life",
@@ -26750,12 +26750,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1108,
-      "audio": "3028 / fin / 4265 / eng",
+      "audio": "3028 / fin / 4251 / swe / 4265 / eng",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153480,
       "source_transponder_id": 4014,
-      "updated": "2026-12-01",
+      "updated": "2026-12-05",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26781,12 +26781,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin",
+      "audio": "3534 / fin / 4547 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26936,12 +26936,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin",
+      "audio": "4549 / fin / 4551 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
