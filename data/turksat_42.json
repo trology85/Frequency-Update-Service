@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "04.12.2026 22:20:51",
+  "guncelleme_tarihi": "05.12.2026 11:32:38",
   "uydu_adi": "Türksat 42.0°E",
-  "toplam_kanal": 724,
+  "toplam_kanal": 728,
   "toplam_tp": 49,
   "transponderler": [
     {
@@ -405,9 +405,9 @@
       "fec": "3/4",
       "uydu": "T6A",
       "kapsama": "Batı",
-      "kanal_sayisi": 14,
+      "kanal_sayisi": 16,
       "tv_sayisi": 9,
-      "radyo_sayisi": 5,
+      "radyo_sayisi": 7,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
     },
@@ -559,8 +559,8 @@
       "fec": "2/3",
       "uydu": "T4A",
       "kapsama": "Batı",
-      "kanal_sayisi": 12,
-      "tv_sayisi": 10,
+      "kanal_sayisi": 14,
+      "tv_sayisi": 12,
       "radyo_sayisi": 2,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
@@ -6534,6 +6534,22 @@
       "konum_adi": "Türksat 42.0°E"
     },
     {
+      "kanal_adi": "AKRA FM",
+      "frekans": 12149,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "",
+      "ses_pid": "6136",
+      "uydu": "T6A",
+      "kalite": "Bilinmeyen",
+      "tur": "RADYO",
+      "tp_id": "12149_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
       "kanal_adi": "AL HADATH NEWS CHANNEL",
       "frekans": 12149,
       "polarizasyon": "V",
@@ -6673,6 +6689,22 @@
       "uydu": "T6A",
       "kalite": "SD",
       "tur": "TV",
+      "tp_id": "12149_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
+      "kanal_adi": "PAL NOSTALJİ",
+      "frekans": 12149,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "",
+      "ses_pid": "6133",
+      "uydu": "T6A",
+      "kalite": "Bilinmeyen",
+      "tur": "RADYO",
       "tp_id": "12149_V_27500",
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
@@ -9670,6 +9702,22 @@
       "konum_adi": "Türksat 42.0°E"
     },
     {
+      "kanal_adi": "FM TV",
+      "frekans": 12423,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "5808",
+      "ses_pid": "5908",
+      "uydu": "T4A",
+      "kalite": "SD",
+      "tur": "TV",
+      "tp_id": "12423_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
       "kanal_adi": "GRT",
       "frekans": 12423,
       "polarizasyon": "V",
@@ -9758,6 +9806,22 @@
       "fec": "2/3",
       "video_pid": "5801",
       "ses_pid": "5901",
+      "uydu": "T4A",
+      "kalite": "SD",
+      "tur": "TV",
+      "tp_id": "12423_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
+      "kanal_adi": "LALEGÜL",
+      "frekans": 12423,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "5804",
+      "ses_pid": "5904",
       "uydu": "T4A",
       "kalite": "SD",
       "tur": "TV",
