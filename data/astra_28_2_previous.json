@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-03T17:03:33.239820+00:00",
+  "guncelleme_tarihi": "2026-12-04T13:47:08.198130+00:00",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "toplam_kanal": 778,
+  "toplam_kanal": 777,
   "toplam_tp": 56,
   "transponderler": [
     {
@@ -97,8 +97,8 @@
       "fec": "2/3",
       "uydu": "Astra 2G",
       "kapsama": "Europe",
-      "kanal_sayisi": 25,
-      "tv_sayisi": 25,
+      "kanal_sayisi": 24,
+      "tv_sayisi": 24,
       "radyo_sayisi": 0,
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E"
@@ -4912,24 +4912,6 @@
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "WAfrica"
-    },
-    {
-      "kanal_adi": "Faith UK",
-      "frekans": 11082,
-      "polarizasyon": "H",
-      "sembol_orani": 23000,
-      "fec": "2/3",
-      "video_pid": "2329",
-      "ses_pid": "2328 / eng",
-      "uydu": "Astra 2G",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "50384",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:11082:H:23000",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
     },
     {
       "kanal_adi": "Faith World TV",
@@ -10980,24 +10962,6 @@
       "kapsama": "Europe"
     },
     {
-      "kanal_adi": "Sky Cinema Action",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "516",
-      "ses_pid": "644 / eng / 647 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "6014",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12285:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
       "kanal_adi": "Sky Cinema Comedy HD",
       "frekans": 12285,
       "polarizasyon": "V",
@@ -13498,6 +13462,24 @@
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "WAfrica"
+    },
+    {
+      "kanal_adi": "TransformersHD",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "516",
+      "ses_pid": "644 / eng / 647 / eng",
+      "uydu": "Astra 2F",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "6014",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:12285:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
     },
     {
       "kanal_adi": "Travelxp HD Europe",

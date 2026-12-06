@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-06T11:27:51.864076+00:00",
+  "run_utc": "2026-12-06T22:16:24.038609+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 38,
-      "channels": 614,
-      "raw_channel_rows": 614,
+      "transponders": 39,
+      "channels": 615,
+      "raw_channel_rows": 615,
       "raw_file": "raw/satbeams/hellas_39.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-06T11:27:53.751795+00:00",
+  "run_utc": "2026-12-06T22:16:25.953430+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-06T11:27:56.274496+00:00",
+  "generated_utc": "2026-12-06T22:16:28.318943+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-06T11:27:57.374050+00:00",
+  "run_utc": "2026-12-06T22:16:29.186736+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "3c9e52432708a459ab64ce219532332a219662bf07a702db4226dfa442e90b0a",
-      "current_hash": "05ecede183a92d347cb8f28251064057211dc7a2155c3169be4456f2d0017726",
-      "changed": true,
+      "current_hash": "3c9e52432708a459ab64ce219532332a219662bf07a702db4226dfa442e90b0a",
+      "changed": false,
       "added": 0,
-      "removed": 7,
+      "removed": 0,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

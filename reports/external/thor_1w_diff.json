@@ -1,26 +1,81 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-06T11:28:24.996507+00:00",
+  "olusturma_zamani_utc": "2026-12-06T22:16:55.807077+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 871,
-    "yeni_kanal": 871,
+    "yeni_kanal": 870,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 1,
+    "degisen_kanal": 2,
     "tur_degisen_kanal": 0,
     "onceki_tp": 67,
-    "yeni_tp": 67,
+    "yeni_tp": 66,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
+    "silinen_tp": 1,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "SWE-043 - SJ Lillehammer",
+      "frekans": 11497,
+      "polarizasyon": "V",
+      "sembol_orani": 9875,
+      "fec": "3/4",
+      "video_pid": "512",
+      "ses_pid": "4112 / 4128",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "thor_1w:11497:V:9875",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "Spot1"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:17052",
+      "kanal_adi": "Yle Teema & Fem HD",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "4549 / fin / 4551 / dut",
+          "yeni": "4549 / fin"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7503",
+      "kanal_adi": "Yle Teema & Fem",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3534 / fin / 4547 / dut",
+          "yeni": "3534 / fin"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
+  "silinen_transponderler": [
+    {
+      "tp_id": "thor_1w:11497:V:9875",
+      "frekans": 11497,
+      "polarizasyon": "V",
+      "sembol_orani": 9875,
+      "fec": "3/4",
+      "uydu": "Intelsat 10-02 + MEV2",
+      "kapsama": "Spot1",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 0,
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
+    }
+  ],
   "degisen_transponderler": []
 }

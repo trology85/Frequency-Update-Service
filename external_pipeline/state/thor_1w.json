@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-05T22:11:30.413428+00:00",
+  "generated_utc": "2026-12-06T22:16:55.670377+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   "satellite": {
     "id": "thor_1w",
@@ -12,11 +12,11 @@
     "position": "0.8W"
   },
   "counts": {
-    "transponders": 67,
-    "channels": 871,
-    "tv": 767,
+    "transponders": 66,
+    "channels": 870,
+    "tv": 766,
     "radio": 104,
-    "sd": 395,
+    "sd": 394,
     "hd": 369,
     "uhd_4k": 0,
     "unknown_quality": 3
@@ -588,27 +588,6 @@
       "tv_count": 1,
       "radio_count": 0,
       "source_transponder_id": 15105
-    },
-    {
-      "tp_id": "thor_1w:11497:V:9875",
-      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "spacecraft": "Intelsat 10-02 + MEV2",
-      "position": "0.8W",
-      "frequency": 11497,
-      "polarization": "V",
-      "transponder": "4018",
-      "beam": "Spot1",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "symbol_rate": 9875,
-      "fec": "3/4",
-      "network": "",
-      "nid": 65535,
-      "tid": 1,
-      "channel_count": 1,
-      "tv_count": 1,
-      "radio_count": 0,
-      "source_transponder_id": 4018
     },
     {
       "tp_id": "thor_1w:11688:H:1480",
@@ -9645,37 +9624,6 @@
       "source_transponder_id": 15105,
       "updated": "2026-11-12",
       "tp_id": "thor_1w:11477:V:16962"
-    },
-    {
-      "name": "SWE-043 - SJ Lillehammer",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "spacecraft": "Intelsat 10-02 + MEV2",
-      "position": "0.8W",
-      "frequency": 11497,
-      "polarization": "V",
-      "symbol_rate": 9875,
-      "fec": "3/4",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 1,
-      "country": "",
-      "country_code": "",
-      "beam": "Spot1",
-      "provider": "",
-      "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
-      "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 512,
-      "audio": "4112 / 4128",
-      "nid": 65535,
-      "tid": 1,
-      "source_channel_id": 177302,
-      "source_transponder_id": 4018,
-      "updated": "2026-11-23",
-      "tp_id": "thor_1w:11497:V:9875"
     },
     {
       "name": "Hona Baghdad",
@@ -26781,12 +26729,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin / 4547 / dut",
+      "audio": "3534 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26936,12 +26884,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin / 4551 / dut",
+      "audio": "4549 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {

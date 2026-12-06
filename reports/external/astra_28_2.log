@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-06T11:28:12.996914+00:00",
+  "run_utc": "2026-12-06T22:16:44.232262+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 65,
-      "channels": 792,
-      "raw_channel_rows": 792,
+      "transponders": 66,
+      "channels": 802,
+      "raw_channel_rows": 802,
       "raw_file": "raw/satbeams/astra_28_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-06T11:28:14.798088+00:00",
+  "run_utc": "2026-12-06T22:16:46.198327+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-28.2E",
       "title": "Astra 2E / Astra 2F / Astra 2G (28.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 894174,
+      "bytes": 894838,
       "frequency_rows": 144,
       "channel_rows": 580,
       "advertised_records": 678,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-06T11:28:17.082632+00:00",
+  "generated_utc": "2026-12-06T22:16:48.371115+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,12 +67,12 @@
     {
       "id": "astra_28_2",
       "ok": true,
-      "transponders": 56,
-      "channels": 777,
-      "tv": 733,
+      "transponders": 57,
+      "channels": 787,
+      "tv": 743,
       "radio": 44,
       "sd": 522,
-      "hd": 206,
+      "hd": 216,
       "uhd_4k": 5,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/astra_28_2.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-06T11:28:18.214857+00:00",
+  "run_utc": "2026-12-06T22:16:49.200271+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 56,
-      "channels": 777,
-      "tv": 733,
+      "transponders": 57,
+      "channels": 787,
+      "tv": 743,
       "radio": 44,
       "sd": 522,
-      "hd": 206,
+      "hd": 216,
       "uhd_4k": 5,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "a9ef63af681196243d0ce1a39f75830345ce144905c43ecd8fcc3b736c659f52",
+      "candidate_hash": "bfeee2d1caf296e6709731c8e9481137ba87e393388bbed8b28010fb3d51bd1f",
       "current_hash": "a9ef63af681196243d0ce1a39f75830345ce144905c43ecd8fcc3b736c659f52",
-      "changed": false,
-      "added": 0,
+      "changed": true,
+      "added": 10,
       "removed": 0,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

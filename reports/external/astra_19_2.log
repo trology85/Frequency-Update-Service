@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-06T11:27:34.614929+00:00",
+  "run_utc": "2026-12-06T22:16:08.881422+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 97,
-      "channels": 1010,
-      "raw_channel_rows": 1010,
+      "transponders": 99,
+      "channels": 1012,
+      "raw_channel_rows": 1012,
       "raw_file": "raw/satbeams/astra_19_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-06T11:27:36.571806+00:00",
+  "run_utc": "2026-12-06T22:16:10.880516+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1374733,
+      "bytes": 1375404,
       "frequency_rows": 138,
       "channel_rows": 1071,
       "advertised_records": 1116,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-06T11:27:40.152685+00:00",
+  "generated_utc": "2026-12-06T22:16:14.319723+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-02"
+      "source_updated": "2026-12-06"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-06T11:27:42.160931+00:00",
+  "run_utc": "2026-12-06T22:16:15.859257+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "26c95e1adcde6ce52e0cb9612a009564f119bacf7515b0f1a946191231efa6d5",
-      "current_hash": "703dbdffa3c38202ff2baf92bd3a3a166e403118736e9e8efae9ec2bebe46dbb",
-      "changed": true,
-      "added": 1,
+      "current_hash": "26c95e1adcde6ce52e0cb9612a009564f119bacf7515b0f1a946191231efa6d5",
+      "changed": false,
+      "added": 0,
       "removed": 0,
-      "updated": 9
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false
