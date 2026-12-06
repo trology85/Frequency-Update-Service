@@ -1,15 +1,15 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-05T22:11:33.947576+00:00",
+  "olusturma_zamani_utc": "2026-12-06T11:28:29.139568+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 493,
     "yeni_kanal": 493,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 7,
     "tur_degisen_kanal": 0,
     "onceki_tp": 26,
     "yeni_tp": 26,
@@ -19,7 +19,78 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10804:H:27500|sid:14",
+      "kanal_adi": "Persiana Nostalgia",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10804:H:27500|sid:2",
+      "kanal_adi": "TBN Nejat TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:11221:V:27500|sid:18",
+      "kanal_adi": "MTC",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:11221:V:27500|sid:24",
+      "kanal_adi": "4U TV",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:11221:V:27500|sid:25",
+      "kanal_adi": "See TV",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Royal TV",
+          "yeni": "See TV"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:11221:V:27500|sid:27",
+      "kanal_adi": "Iran Film",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "HD",
+          "yeni": "SD"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:11221:V:27500|sid:3",
+      "kanal_adi": "ITN (Iran TV Network)",
+      "degisiklikler": {
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

@@ -1,26 +1,151 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-05T22:10:59.094342+00:00",
+  "olusturma_zamani_utc": "2026-12-06T11:27:42.219076+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 975,
-    "yeni_kanal": 975,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 976,
+    "eklenen_kanal": 1,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 9,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
-    "yeni_tp": 93,
-    "eklenen_tp": 0,
+    "yeni_tp": 94,
+    "eklenen_tp": 1,
     "silinen_tp": 0,
     "degisen_tp": 0
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "Audio PID 257",
+      "frekans": 12441,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/5",
+      "video_pid": "0",
+      "ses_pid": "257",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "257",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12441:V:27500",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    }
+  ],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
-  "eklenen_transponderler": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:141",
+      "kanal_adi": "Sky Sport Mix",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "258",
+          "yeni": "258 / 260"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:118",
+      "kanal_adi": "Sky Nature",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu / 516 / eng",
+          "yeni": "515 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:129",
+      "kanal_adi": "Sky Sport Top Event",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "770",
+          "yeni": "770 / 772"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:131",
+      "kanal_adi": "Sky Cinema Premiere",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1283 / deu / 1284 / eng",
+          "yeni": "1283 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:144",
+      "kanal_adi": "Sky Sport Golf",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2050",
+          "yeni": "2050 / 2052"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:143",
+      "kanal_adi": "Sky Sport Austria 1",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3330 / 3332",
+          "yeni": "3330"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:28",
+      "kanal_adi": "Cartoonito Deutschland",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1280 / deu",
+          "yeni": "1280 / deu / 1281 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:142",
+      "kanal_adi": "Sky Showcase",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1283 / deu",
+          "yeni": "1283 / deu / 1284 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:168",
+      "kanal_adi": "Motorvision+",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1024 / ger",
+          "yeni": "1024 / ger / 1025 / eng"
+        }
+      }
+    }
+  ],
+  "eklenen_transponderler": [
+    {
+      "tp_id": "astra_19_2:12441:V:27500",
+      "frekans": 12441,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/5",
+      "uydu": "Astra 1N",
+      "kapsama": "PE",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 0,
+      "radyo_sayisi": 1,
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E"
+    }
+  ],
   "silinen_transponderler": [],
   "degisen_transponderler": []
 }

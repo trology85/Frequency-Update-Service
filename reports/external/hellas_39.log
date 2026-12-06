@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-05T22:11:06.105603+00:00",
+  "run_utc": "2026-12-06T11:27:51.864076+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 38,
-      "channels": 621,
-      "raw_channel_rows": 621,
+      "channels": 614,
+      "raw_channel_rows": 614,
       "raw_file": "raw/satbeams/hellas_39.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-05T22:11:07.469033+00:00",
+  "run_utc": "2026-12-06T11:27:53.751795+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 922289,
+      "bytes": 922632,
       "frequency_rows": 142,
       "channel_rows": 605,
       "advertised_records": 716,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-05T22:11:09.174225+00:00",
+  "generated_utc": "2026-12-06T11:27:56.274496+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,9 +68,9 @@
       "id": "hellas_39",
       "ok": true,
       "transponders": 35,
-      "channels": 618,
+      "channels": 611,
       "tv": 574,
-      "radio": 44,
+      "radio": 37,
       "sd": 423,
       "hd": 145,
       "uhd_4k": 6,
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-05T22:11:09.987112+00:00",
+  "run_utc": "2026-12-06T11:27:57.374050+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -114,9 +114,9 @@
       "errors": [],
       "warnings": [],
       "transponders": 35,
-      "channels": 618,
+      "channels": 611,
       "tv": 574,
-      "radio": 44,
+      "radio": 37,
       "sd": 423,
       "hd": 145,
       "uhd_4k": 6,
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "05ecede183a92d347cb8f28251064057211dc7a2155c3169be4456f2d0017726",
+      "candidate_hash": "3c9e52432708a459ab64ce219532332a219662bf07a702db4226dfa442e90b0a",
       "current_hash": "05ecede183a92d347cb8f28251064057211dc7a2155c3169be4456f2d0017726",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
+      "removed": 7,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

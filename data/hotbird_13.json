@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-05T11:33:05.586135+00:00",
+  "guncelleme_tarihi": "2026-12-06T11:27:51.518937+00:00",
   "uydu_adi": "Hot Bird 13.0°E",
   "toplam_kanal": 1334,
   "toplam_tp": 84,
@@ -10210,7 +10210,7 @@
       "video_pid": "2091",
       "ses_pid": "2092 / eng",
       "uydu": "Eutelsat Hot Bird 13F",
-      "kalite": "HD",
+      "kalite": "4K",
       "tur": "TV",
       "sid": "1209",
       "paket": "Saudi Broadcasting Authority",

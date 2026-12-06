@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-05T11:33:38.522037+00:00",
+  "generated_utc": "2026-12-06T11:28:29.019404+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -16,8 +16,8 @@
     "channels": 497,
     "tv": 488,
     "radio": 9,
-    "sd": 230,
-    "hd": 256,
+    "sd": 226,
+    "hd": 260,
     "uhd_4k": 2,
     "unknown_quality": 0
   },
@@ -1720,7 +1720,7 @@
     {
       "name": "TBN Nejat TV",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -1745,7 +1745,7 @@
       "tid": 7478,
       "source_channel_id": 137507,
       "source_transponder_id": 13435,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:10804:H:27500"
     },
     {
@@ -1999,7 +1999,7 @@
     {
       "name": "Persiana Nostalgia",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -2024,7 +2024,7 @@
       "tid": 7478,
       "source_channel_id": 126951,
       "source_transponder_id": 13435,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:10804:H:27500"
     },
     {
@@ -7672,7 +7672,7 @@
     {
       "name": "ITN (Iran TV Network)",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -7697,7 +7697,7 @@
       "tid": 9478,
       "source_channel_id": 132903,
       "source_transponder_id": 13790,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:11221:V:27500"
     },
     {
@@ -7889,7 +7889,7 @@
     {
       "name": "MTC",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -7914,13 +7914,13 @@
       "tid": 9478,
       "source_channel_id": 134116,
       "source_transponder_id": 13790,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:11221:V:27500"
     },
     {
       "name": "4U TV",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -7945,11 +7945,11 @@
       "tid": 9478,
       "source_channel_id": 140209,
       "source_transponder_id": 13790,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:11221:V:27500"
     },
     {
-      "name": "Royal TV",
+      "name": "See TV",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
@@ -7976,7 +7976,7 @@
       "tid": 9478,
       "source_channel_id": 169582,
       "source_transponder_id": 13790,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:11221:V:27500"
     },
     {
@@ -8013,7 +8013,7 @@
     {
       "name": "Iran Film",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -8038,7 +8038,7 @@
       "tid": 9478,
       "source_channel_id": 155408,
       "source_transponder_id": 13790,
-      "updated": "2026-11-19",
+      "updated": "2026-12-06",
       "tp_id": "turkmenalem_52:11221:V:27500"
     },
     {
