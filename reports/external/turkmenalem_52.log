@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-06T22:16:55.900380+00:00",
+  "run_utc": "2026-12-07T12:46:41.952809+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 26,
-      "channels": 497,
-      "raw_channel_rows": 497,
+      "transponders": 25,
+      "channels": 487,
+      "raw_channel_rows": 487,
       "raw_file": "raw/satbeams/turkmenalem_52.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-06T22:16:57.625083+00:00",
+  "run_utc": "2026-12-07T12:46:43.652957+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 481336,
+      "bytes": 481556,
       "frequency_rows": 62,
       "channel_rows": 371,
       "advertised_records": 415,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-06T22:16:59.286800+00:00",
+  "generated_utc": "2026-12-07T12:46:45.360235+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,12 +67,12 @@
     {
       "id": "turkmenalem_52",
       "ok": true,
-      "transponders": 26,
-      "channels": 497,
-      "tv": 488,
-      "radio": 9,
-      "sd": 226,
-      "hd": 260,
+      "transponders": 25,
+      "channels": 487,
+      "tv": 481,
+      "radio": 6,
+      "sd": 230,
+      "hd": 249,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/turkmenalem_52.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-06T22:16:59.749607+00:00",
+  "run_utc": "2026-12-07T12:46:45.864186+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 26,
-      "channels": 497,
-      "tv": 488,
-      "radio": 9,
-      "sd": 226,
-      "hd": 260,
+      "transponders": 25,
+      "channels": 487,
+      "tv": 481,
+      "radio": 6,
+      "sd": 230,
+      "hd": 249,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "b0fdf26d5218a7a17bfd31e99f569223ae5fcafe70d7ab82cc9a099af7f72f49",
+      "candidate_hash": "e28893c0ef2d5f57aef98c4e3ff52c86548e4829b555274cb17e1fa77d629b73",
       "current_hash": "b0fdf26d5218a7a17bfd31e99f569223ae5fcafe70d7ab82cc9a099af7f72f49",
-      "changed": false,
-      "added": 0,
-      "removed": 0,
-      "updated": 0
+      "changed": true,
+      "added": 13,
+      "removed": 23,
+      "updated": 38
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

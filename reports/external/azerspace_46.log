@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-06T22:16:29.281311+00:00",
+  "run_utc": "2026-12-07T12:46:17.897374+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 33,
-      "channels": 160,
-      "raw_channel_rows": 160,
+      "channels": 161,
+      "raw_channel_rows": 161,
       "raw_file": "raw/satbeams/azerspace_46.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-06T22:16:30.953227+00:00",
+  "run_utc": "2026-12-07T12:46:19.440514+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
       "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
-      "bytes": 339167,
+      "bytes": 339114,
       "frequency_rows": 105,
       "channel_rows": 180,
       "advertised_records": 251,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-06T22:16:32.957032+00:00",
+  "generated_utc": "2026-12-07T12:46:20.824027+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,12 +67,12 @@
     {
       "id": "azerspace_46",
       "ok": true,
-      "transponders": 24,
-      "channels": 151,
-      "tv": 119,
+      "transponders": 25,
+      "channels": 152,
+      "tv": 120,
       "radio": 32,
       "sd": 74,
-      "hd": 45,
+      "hd": 46,
       "uhd_4k": 0,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/azerspace_46.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-06T22:16:33.291810+00:00",
+  "run_utc": "2026-12-07T12:46:21.205951+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 24,
-      "channels": 151,
-      "tv": 119,
+      "transponders": 25,
+      "channels": 152,
+      "tv": 120,
       "radio": 32,
       "sd": 74,
-      "hd": 45,
+      "hd": 46,
       "uhd_4k": 0,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "387b02470ecbad6d8ab4538ee4b885a6b6e65df104fc9a2b4025464197603080",
+      "candidate_hash": "cb0e4ce6419fbddc3f7077ae8f4417b86d18fd27c1161a1d9e33ffd289aa177a",
       "current_hash": "387b02470ecbad6d8ab4538ee4b885a6b6e65df104fc9a2b4025464197603080",
-      "changed": false,
-      "added": 0,
+      "changed": true,
+      "added": 1,
       "removed": 0,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

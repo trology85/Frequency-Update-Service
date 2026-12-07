@@ -1,222 +1,112 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-06T22:16:49.231120+00:00",
+  "olusturma_zamani_utc": "2026-12-07T12:46:35.974114+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 765,
+    "onceki_kanal": 775,
     "yeni_kanal": 775,
-    "eklenen_kanal": 10,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "eklenen_kanal": 1,
+    "silinen_kanal": 1,
+    "degisen_kanal": 2,
     "tur_degisen_kanal": 0,
-    "onceki_tp": 56,
+    "onceki_tp": 57,
     "yeni_tp": 57,
-    "eklenen_tp": 1,
+    "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 2
   },
   "eklenen_kanallar": [
     {
-      "kanal_adi": "SkySp+ HD",
-      "frekans": 12226,
-      "polarizasyon": "H",
+      "kanal_adi": "55260",
+      "frekans": 11343,
+      "polarizasyon": "V",
       "sembol_orani": 27500,
       "fec": "2/3",
-      "video_pid": "522",
-      "ses_pid": "653 / nar / 656 / eng",
+      "video_pid": "2318",
+      "ses_pid": "2316 / eng",
       "uydu": "Astra 2F",
-      "kalite": "HD",
+      "kalite": "SD",
       "tur": "TV",
-      "sid": "3858",
+      "sid": "6872",
       "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
+      "tp_id": "astra_28_2:11343:V:27500",
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
+      "kapsama": "Spot"
+    }
+  ],
+  "silinen_kanallar": [
     {
-      "kanal_adi": "Nat Geo Wild HD Europe",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "514",
-      "ses_pid": "662 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "3885",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "SkySp Golf HD",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "516",
-      "ses_pid": "657 / nar / 655 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "4234",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "E4 HD",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "512",
-      "ses_pid": "642 / nar / 640 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "5076",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "Channel 4 HD",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "518",
-      "ses_pid": "646 / nar / 645 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "5246",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "Virgin One HD",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "520",
-      "ses_pid": "654 / nar / 641 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "5881",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "SkySpMainEvHD",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "515",
-      "ses_pid": "652 / nar / 649 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "6007",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "RTÉ One",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "519",
-      "ses_pid": "650 / nar / 651 / gle / 647 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "6818",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "Nat Geo HD",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "517",
-      "ses_pid": "644 / nar / 643 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "7031",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "Virgin Two HD",
-      "frekans": 12226,
+      "kanal_adi": "Together TV",
+      "frekans": 12148,
       "polarizasyon": "H",
       "sembol_orani": 27500,
       "fec": "2/3",
       "video_pid": "513",
-      "ses_pid": "648 / eng",
+      "ses_pid": "641 / eng",
       "uydu": "Astra 2F",
-      "kalite": "HD",
+      "kalite": "SD",
       "tur": "TV",
-      "sid": "7046",
+      "sid": "6872",
       "paket": "Sky UK",
-      "tp_id": "astra_28_2:12226:H:27500",
+      "tp_id": "astra_28_2:12148:H:27500",
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
+      "kapsama": "Spot"
     }
   ],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
-  "eklenen_transponderler": [
+  "degisen_kanallar": [
     {
-      "tp_id": "astra_28_2:12226:H:27500",
-      "frekans": 12226,
-      "polarizasyon": "H",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "uydu": "Astra 2F",
-      "kapsama": "Europe",
-      "kanal_sayisi": 10,
-      "tv_sayisi": 10,
-      "radyo_sayisi": 0,
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E"
+      "anahtar": "astra_28_2|astra_28_2:11343:V:27500|sid:55260",
+      "kanal_adi": "Together",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "55260",
+          "yeni": "Together"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6014",
+      "kanal_adi": "Sky Action HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "TransformersHD",
+          "yeni": "Sky Action HD"
+        }
+      }
     }
   ],
+  "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "astra_28_2:11343:V:27500",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 23,
+          "yeni": 24
+        },
+        "tv_sayisi": {
+          "onceki": 23,
+          "yeni": 24
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2:12148:H:27500",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 34,
+          "yeni": 33
+        },
+        "tv_sayisi": {
+          "onceki": 28,
+          "yeni": 27
+        }
+      }
+    }
+  ]
 }

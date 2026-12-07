@@ -1,26 +1,60 @@
 {
   "uydu_id": "azerspace_46",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "olusturma_zamani_utc": "2026-12-06T22:16:33.301213+00:00",
+  "olusturma_zamani_utc": "2026-12-07T12:46:21.216116+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 144,
-    "yeni_kanal": 144,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 145,
+    "eklenen_kanal": 1,
     "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
-    "yeni_tp": 24,
-    "eklenen_tp": 0,
+    "yeni_tp": 25,
+    "eklenen_tp": 1,
     "silinen_tp": 0,
     "degisen_tp": 0
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "CBC-01",
+      "frekans": 11060,
+      "polarizasyon": "H",
+      "sembol_orani": 10000,
+      "fec": "5/6",
+      "video_pid": "512",
+      "ses_pid": "4112 / 4128 / 4144 / eng",
+      "uydu": "Azerspace",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "azerspace_46:11060:H:10000",
+      "konum_id": "azerspace_46",
+      "konum_adi": "Azerspace-1 46.0°E",
+      "kapsama": "CAsia"
+    }
+  ],
   "silinen_kanallar": [],
   "degisen_kanallar": [],
-  "eklenen_transponderler": [],
+  "eklenen_transponderler": [
+    {
+      "tp_id": "azerspace_46:11060:H:10000",
+      "frekans": 11060,
+      "polarizasyon": "H",
+      "sembol_orani": 10000,
+      "fec": "5/6",
+      "uydu": "Azerspace",
+      "kapsama": "CAsia",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 0,
+      "konum_id": "azerspace_46",
+      "konum_adi": "Azerspace-1 46.0°E"
+    }
+  ],
   "silinen_transponderler": [],
   "degisen_transponderler": []
 }

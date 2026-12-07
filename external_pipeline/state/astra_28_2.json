@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-06T22:16:49.122749+00:00",
+  "generated_utc": "2026-12-07T12:46:35.862152+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-06"
+    "last_updated": "2026-12-07"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -374,8 +374,8 @@
       "network": "Sky UK",
       "nid": 2,
       "tid": 2112,
-      "channel_count": 23,
-      "tv_count": 23,
+      "channel_count": 24,
+      "tv_count": 24,
       "radio_count": 0,
       "source_transponder_id": 1988
     },
@@ -920,8 +920,8 @@
       "network": "Sky UK",
       "nid": 2,
       "tid": 2023,
-      "channel_count": 34,
-      "tv_count": 28,
+      "channel_count": 33,
+      "tv_count": 27,
       "radio_count": 6,
       "source_transponder_id": 14470
     },
@@ -6709,6 +6709,37 @@
       "tp_id": "astra_28_2:11307:V:27500"
     },
     {
+      "name": "55260",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Astra 2E/2F/2G 28.2°E",
+      "spacecraft": "Astra 2F",
+      "position": "28.2E",
+      "frequency": 11343,
+      "polarization": "V",
+      "symbol_rate": 27500,
+      "fec": "2/3",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 6872,
+      "country": "",
+      "country_code": "",
+      "beam": "Spot",
+      "provider": "Sky UK",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 2318,
+      "audio": "2316 / eng",
+      "nid": 2,
+      "tid": 2112,
+      "source_channel_id": 178957,
+      "source_transponder_id": 1988,
+      "updated": "2026-12-07",
+      "tp_id": "astra_28_2:11343:V:27500"
+    },
+    {
       "name": "Reality Xtra UK",
       "type": "TV",
       "quality": "SD",
@@ -7112,7 +7143,7 @@
       "tp_id": "astra_28_2:11343:V:27500"
     },
     {
-      "name": "55260",
+      "name": "Together",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -7139,7 +7170,7 @@
       "tid": 2112,
       "source_channel_id": 177627,
       "source_transponder_id": 1988,
-      "updated": "2026-11-25",
+      "updated": "2026-12-07",
       "tp_id": "astra_28_2:11343:V:27500"
     },
     {
@@ -18892,37 +18923,6 @@
       "tp_id": "astra_28_2:12148:H:27500"
     },
     {
-      "name": "Together TV",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Astra 2E/2F/2G 28.2°E",
-      "spacecraft": "Astra 2F",
-      "position": "28.2E",
-      "frequency": 12148,
-      "polarization": "H",
-      "symbol_rate": 27500,
-      "fec": "2/3",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 6872,
-      "country": "",
-      "country_code": "",
-      "beam": "Spot",
-      "provider": "Sky UK",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-4",
-      "vpid": 513,
-      "audio": "641 / eng",
-      "nid": 2,
-      "tid": 2023,
-      "source_channel_id": 156510,
-      "source_transponder_id": 14470,
-      "updated": "2026-11-17",
-      "tp_id": "astra_28_2:12148:H:27500"
-    },
-    {
       "name": "Sky Witness UK",
       "type": "TV",
       "quality": "SD",
@@ -20504,7 +20504,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "TransformersHD",
+      "name": "Sky Action HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20531,7 +20531,7 @@
       "tid": 2030,
       "source_channel_id": 134047,
       "source_transponder_id": 11724,
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-02T12:54:44.497450+00:00",
+  "generated_utc": "2026-12-07T12:46:21.151622+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=46E",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-07"
   },
   "satellite": {
     "id": "azerspace_46",
@@ -12,12 +12,12 @@
     "position": "46.0E"
   },
   "counts": {
-    "transponders": 24,
-    "channels": 151,
-    "tv": 119,
+    "transponders": 25,
+    "channels": 152,
+    "tv": 120,
     "radio": 32,
     "sd": 74,
-    "hd": 45,
+    "hd": 46,
     "uhd_4k": 0,
     "unknown_quality": 0
   },
@@ -462,6 +462,27 @@
       "tv_count": 1,
       "radio_count": 0,
       "source_transponder_id": 10913
+    },
+    {
+      "tp_id": "azerspace_46:11060:H:10000",
+      "satellite_group": "Azerspace-1 46.0°E",
+      "spacecraft": "Azerspace",
+      "position": "46.0E",
+      "frequency": 11060,
+      "polarization": "H",
+      "transponder": "12800",
+      "beam": "CAsia",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "symbol_rate": 10000,
+      "fec": "5/6",
+      "network": "",
+      "nid": 65535,
+      "tid": 1,
+      "channel_count": 1,
+      "tv_count": 1,
+      "radio_count": 0,
+      "source_transponder_id": 12800
     },
     {
       "tp_id": "azerspace_46:11094:H:30000",
@@ -2945,6 +2966,37 @@
       "source_transponder_id": 10913,
       "updated": "2026-11-21",
       "tp_id": "azerspace_46:11054:H:2500"
+    },
+    {
+      "name": "CBC-01",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "Azerspace-1 46.0°E",
+      "spacecraft": "Azerspace",
+      "position": "46.0E",
+      "frequency": 11060,
+      "polarization": "H",
+      "symbol_rate": 10000,
+      "fec": "5/6",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 1,
+      "country": "",
+      "country_code": "",
+      "beam": "CAsia",
+      "provider": "",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 512,
+      "audio": "4112 / 4128 / 4144 / eng",
+      "nid": 65535,
+      "tid": 1,
+      "source_channel_id": 178956,
+      "source_transponder_id": 12800,
+      "updated": "2026-12-07",
+      "tp_id": "azerspace_46:11060:H:10000"
     },
     {
       "name": "1 TV Georgia",

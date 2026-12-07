@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-06T22:16:15.900733+00:00",
+  "olusturma_zamani_utc": "2026-12-07T12:46:05.022706+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 976,
     "yeni_kanal": 976,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 8,
     "tur_degisen_kanal": 0,
     "onceki_tp": 94,
     "yeni_tp": 94,
@@ -19,7 +19,88 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
+      "kanal_adi": "Sky Cinema Feelgood",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "771 / deu",
+          "yeni": "771 / deu / 772 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:118",
+      "kanal_adi": "Sky Nature",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu",
+          "yeni": "515 / deu / 516 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:13",
+      "kanal_adi": "Sky Crime",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1539 / deu / 1540 / eng",
+          "yeni": "1539 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:131",
+      "kanal_adi": "Sky Cinema Premiere",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1283 / deu",
+          "yeni": "1283 / deu / 1284 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:105",
+      "kanal_adi": "Sky Sport Bundesliga",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "258",
+          "yeni": "258 / 260"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:107",
+      "kanal_adi": "Sky Cinema Classics",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "771 / deu",
+          "yeni": "771 / deu / 772 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:142",
+      "kanal_adi": "Sky Showcase",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1283 / deu / 1284 / eng",
+          "yeni": "1283 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:168",
+      "kanal_adi": "Motorvision+",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1024 / ger / 1025 / eng",
+          "yeni": "1024 / ger"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []
