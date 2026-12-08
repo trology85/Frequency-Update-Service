@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-06T22:16:55.670377+00:00",
+  "generated_utc": "2026-12-08T04:01:08.748132+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-06"
+    "last_updated": "2026-12-07"
   },
   "satellite": {
     "id": "thor_1w",
@@ -26636,12 +26636,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1450,
-      "audio": "3550 / fin",
+      "audio": "3550 / fin / 3000 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153479,
       "source_transponder_id": 4014,
-      "updated": "2026-11-10",
+      "updated": "2026-12-07",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26698,12 +26698,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1108,
-      "audio": "3028 / fin / 4251 / swe / 4265 / eng",
+      "audio": "3028 / fin / 4264 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153480,
       "source_transponder_id": 4014,
-      "updated": "2026-12-05",
+      "updated": "2026-12-07",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26729,12 +26729,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin",
+      "audio": "3534 / fin / 4547 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26884,12 +26884,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin",
+      "audio": "4549 / fin / 4551 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
