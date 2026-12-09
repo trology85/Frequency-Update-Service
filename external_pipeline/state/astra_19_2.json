@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-09T01:11:57.489642+00:00",
+  "generated_utc": "2026-12-09T16:00:36.782466+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-09"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 93,
-    "channels": 984,
-    "tv": 841,
+    "channels": 983,
+    "tv": 840,
     "radio": 143,
-    "sd": 372,
+    "sd": 371,
     "hd": 457,
     "uhd_4k": 12,
     "unknown_quality": 0
@@ -1402,9 +1402,9 @@
       "fec": "4/5",
       "network": "",
       "nid": 1,
-      "tid": 14,
-      "channel_count": 2,
-      "tv_count": 2,
+      "tid": 8,
+      "channel_count": 1,
+      "tv_count": 1,
       "radio_count": 0,
       "source_transponder_id": 1272
     },
@@ -16104,13 +16104,13 @@
       "encryption": "",
       "free_to_air": true,
       "compression": "MPEG-4",
-      "vpid": 5121,
-      "audio": "5122 / deu / 5123 / mis / 5127 / 5126 / deu",
+      "vpid": 5131,
+      "audio": "5132 / deu / 5133 / mis / 5137 / 5136 / deu",
       "nid": 1,
       "tid": 1019,
       "source_channel_id": 158262,
       "source_transponder_id": 14480,
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11494:H:22000"
     },
     {
@@ -17354,7 +17354,7 @@
       "tp_id": "astra_19_2:11671:H:22000"
     },
     {
-      "name": "4mediathek HD (HbbTV)",
+      "name": "JOYN MEDIATHEK Austria",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -17381,7 +17381,7 @@
       "tid": 1031,
       "source_channel_id": 158318,
       "source_transponder_id": 8567,
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11671:H:22000"
     },
     {
@@ -17748,12 +17748,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "771 / deu",
+      "audio": "771 / deu / 772 / eng",
       "nid": 133,
       "tid": 2,
       "source_channel_id": 159224,
       "source_transponder_id": 1357,
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11759:H:27500"
     },
     {
@@ -19577,12 +19577,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu / 516 / eng",
+      "audio": "515 / deu",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154045,
       "source_transponder_id": 1364,
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -21065,12 +21065,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 255,
-      "audio": "259 / deu / 260 / eng",
+      "audio": "259 / deu",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 154056,
       "source_transponder_id": 1367,
-      "updated": "2026-11-26",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21096,12 +21096,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu / 516 / eng",
+      "audio": "515 / deu",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 159241,
       "source_transponder_id": 1367,
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21127,12 +21127,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1023,
-      "audio": "1026 / 1028",
+      "audio": "1026",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 159242,
       "source_transponder_id": 1367,
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21778,12 +21778,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3839,
-      "audio": "3842",
+      "audio": "3842 / 3844",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152417,
       "source_transponder_id": 1369,
-      "updated": "2026-12-04",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -22159,37 +22159,6 @@
       "tp_id": "astra_19_2:12051:V:27500"
     },
     {
-      "name": "PGA WF Feed A",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Astra 19.2°E",
-      "spacecraft": "Astra 1N",
-      "position": "19.2E",
-      "frequency": 12071,
-      "polarization": "H",
-      "symbol_rate": 31423,
-      "fec": "4/5",
-      "system": "DVB-S2",
-      "modulation": "16APSK",
-      "sid": 1,
-      "country": "",
-      "country_code": "",
-      "beam": "PE",
-      "provider": "",
-      "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
-      "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 1001,
-      "audio": "1002 / und / 1003 / und / 1004 / und / 1005 / und / 1006 / und / 1007 / und / 1008 / und / 1009 / und",
-      "nid": 1,
-      "tid": 14,
-      "source_channel_id": 176123,
-      "source_transponder_id": 1272,
-      "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12071:H:31423"
-    },
-    {
       "name": "PGA ANC",
       "type": "TV",
       "quality": "SD",
@@ -22214,7 +22183,7 @@
       "vpid": 8001,
       "audio": "8002 / und / 8003 / und / 8004 / und / 8005 / und / 8006 / und / 8007 / und / 8008 / und / 8009 / und",
       "nid": 1,
-      "tid": 14,
+      "tid": 8,
       "source_channel_id": 176124,
       "source_transponder_id": 1272,
       "updated": "2026-11-19",
@@ -26242,12 +26211,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 255,
-      "audio": "258",
+      "audio": "258 / 260",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162021,
       "source_transponder_id": 1372,
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {

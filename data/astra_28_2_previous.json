@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-07T12:46:35.862152+00:00",
+  "guncelleme_tarihi": "2026-12-09T01:12:25.644726+00:00",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "toplam_kanal": 787,
+  "toplam_kanal": 786,
   "toplam_tp": 57,
   "transponderler": [
     {
@@ -237,8 +237,8 @@
       "fec": "2/3",
       "uydu": "Astra 2F",
       "kapsama": "Spot",
-      "kanal_sayisi": 24,
-      "tv_sayisi": 24,
+      "kanal_sayisi": 23,
+      "tv_sayisi": 23,
       "radyo_sayisi": 0,
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E"
@@ -1056,24 +1056,6 @@
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "55260",
-      "frekans": 11343,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "2318",
-      "ses_pid": "2316 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "6872",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:11343:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Spot"
     },
     {
       "kanal_adi": "5Select",

@@ -1,38 +1,38 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-09T01:11:57.646164+00:00",
+  "olusturma_zamani_utc": "2026-12-09T16:00:36.966434+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 976,
-    "yeni_kanal": 975,
+    "onceki_kanal": 975,
+    "yeni_kanal": 974,
     "eklenen_kanal": 0,
     "silinen_kanal": 1,
-    "degisen_kanal": 3,
+    "degisen_kanal": 9,
     "tur_degisen_kanal": 0,
-    "onceki_tp": 94,
+    "onceki_tp": 93,
     "yeni_tp": 93,
     "eklenen_tp": 0,
-    "silinen_tp": 1,
-    "degisen_tp": 0
+    "silinen_tp": 0,
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [
     {
-      "kanal_adi": "Audio PID 257",
-      "frekans": 12441,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "3/5",
-      "video_pid": "0",
-      "ses_pid": "257",
+      "kanal_adi": "PGA WF Feed A",
+      "frekans": 12071,
+      "polarizasyon": "H",
+      "sembol_orani": 31423,
+      "fec": "4/5",
+      "video_pid": "1001",
+      "ses_pid": "1002 / und / 1003 / und / 1004 / und / 1005 / und / 1006 / und / 1007 / und / 1008 / und / 1009 / und",
       "uydu": "Astra 1N",
-      "kalite": "",
-      "tur": "RADYO",
-      "sid": "257",
-      "paket": "CanalSat France",
-      "tp_id": "astra_19_2:12441:V:27500",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "astra_19_2:12071:H:31423",
       "konum_id": "astra_19_2",
       "konum_adi": "Astra 19.2°E",
       "kapsama": "PE"
@@ -40,22 +40,86 @@
   ],
   "degisen_kanallar": [
     {
-      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
-      "kanal_adi": "Sky Cinema Feelgood",
+      "anahtar": "astra_19_2|astra_19_2:11494:H:22000|sid:10304",
+      "kanal_adi": "Sudwest Fernsehen Rheinland-Pfalz",
       "degisiklikler": {
+        "video_pid": {
+          "onceki": "5121",
+          "yeni": "5131"
+        },
         "ses_pid": {
-          "onceki": "771 / deu / 772 / eng",
-          "yeni": "771 / deu"
+          "onceki": "5122 / deu / 5123 / mis / 5127 / 5126 / deu",
+          "yeni": "5132 / deu / 5133 / mis / 5137 / 5136 / deu"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:143",
-      "kanal_adi": "Sky Sport Austria 1",
+      "anahtar": "astra_19_2|astra_19_2:11671:H:22000|sid:5305",
+      "kanal_adi": "JOYN MEDIATHEK Austria",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "4mediathek HD (HbbTV)",
+          "yeni": "JOYN MEDIATHEK Austria"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
+      "kanal_adi": "Sky Cinema Feelgood",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "3330",
-          "yeni": "3330 / 3332"
+          "onceki": "771 / deu",
+          "yeni": "771 / deu / 772 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:118",
+      "kanal_adi": "Sky Nature",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu / 516 / eng",
+          "yeni": "515 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:111",
+      "kanal_adi": "Sky Cinema Blockbuster",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "259 / deu / 260 / eng",
+          "yeni": "259 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
+      "kanal_adi": "Sky Documentaries",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu / 516 / eng",
+          "yeni": "515 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:114",
+      "kanal_adi": "Sky Sport Tennis",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1026 / 1028",
+          "yeni": "1026"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:145",
+      "kanal_adi": "Sky Sport Premier League",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3842",
+          "yeni": "3842 / 3844"
         }
       }
     },
@@ -64,28 +128,27 @@
       "kanal_adi": "Sky Sport Bundesliga",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "258 / 260",
-          "yeni": "258"
+          "onceki": "258",
+          "yeni": "258 / 260"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [
+  "silinen_transponderler": [],
+  "degisen_transponderler": [
     {
-      "tp_id": "astra_19_2:12441:V:27500",
-      "frekans": 12441,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "3/5",
-      "uydu": "Astra 1N",
-      "kapsama": "PE",
-      "kanal_sayisi": 1,
-      "tv_sayisi": 0,
-      "radyo_sayisi": 1,
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E"
+      "anahtar": "astra_19_2:12071:H:31423",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 2,
+          "yeni": 1
+        },
+        "tv_sayisi": {
+          "onceki": 2,
+          "yeni": 1
+        }
+      }
     }
-  ],
-  "degisen_transponderler": []
+  ]
 }

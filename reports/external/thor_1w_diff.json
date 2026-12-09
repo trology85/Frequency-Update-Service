@@ -1,106 +1,37 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-09T01:12:31.347580+00:00",
+  "olusturma_zamani_utc": "2026-12-09T16:01:28.911869+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 870,
+    "onceki_kanal": 867,
     "yeni_kanal": 867,
     "eklenen_kanal": 0,
-    "silinen_kanal": 3,
+    "silinen_kanal": 0,
     "degisen_kanal": 1,
     "tur_degisen_kanal": 0,
     "onceki_tp": 66,
     "yeni_tp": 66,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "Šláger Original",
-      "frekans": 12111,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "2401",
-      "ses_pid": "2411 / cze",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31315",
-      "paket": "freeSAT",
-      "tp_id": "thor_1w:12111:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
-    },
-    {
-      "kanal_adi": "TV Lux",
-      "frekans": 12111,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "2501",
-      "ses_pid": "2511 / slo,slk",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31316",
-      "paket": "freeSAT",
-      "tp_id": "thor_1w:12111:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
-    },
-    {
-      "kanal_adi": "Mezzo",
-      "frekans": 12111,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "3801",
-      "ses_pid": "3811 / fre",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31329",
-      "paket": "Focus Sat / freeSAT",
-      "tp_id": "thor_1w:12111:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
-    }
-  ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7430",
-      "kanal_adi": "YLE TV 1",
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7499",
+      "kanal_adi": "YLE TV 2",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "3550 / fin / 3000 / dut",
-          "yeni": "3550 / fin"
+          "onceki": "3028 / fin / 4264 / dut",
+          "yeni": "3028 / fin"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "thor_1w:12111:V:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 28,
-          "yeni": 25
-        },
-        "tv_sayisi": {
-          "onceki": 28,
-          "yeni": 25
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

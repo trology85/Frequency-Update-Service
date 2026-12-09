@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-09T01:12:25.644726+00:00",
+  "guncelleme_tarihi": "2026-12-09T16:01:20.376940+00:00",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "toplam_kanal": 786,
+  "toplam_kanal": 788,
   "toplam_tp": 57,
   "transponderler": [
     {
@@ -223,8 +223,8 @@
       "fec": "2/3",
       "uydu": "Astra 2F",
       "kapsama": "Spot",
-      "kanal_sayisi": 18,
-      "tv_sayisi": 18,
+      "kanal_sayisi": 20,
+      "tv_sayisi": 20,
       "radyo_sayisi": 0,
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E"
@@ -5756,6 +5756,42 @@
       "kapsama": "Spot"
     },
     {
+      "kanal_adi": "Great! Christmas Ireland",
+      "frekans": 11307,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "2337",
+      "ses_pid": "2338 / eng",
+      "uydu": "Astra 2F",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "53330",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:11307:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Spot"
+    },
+    {
+      "kanal_adi": "Great! Christmas Ireland +1",
+      "frekans": 11307,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "2340",
+      "ses_pid": "2343 / eng",
+      "uydu": "Astra 2F",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "53335",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:11307:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Spot"
+    },
+    {
       "kanal_adi": "Great! Christmas UK",
       "frekans": 11307,
       "polarizasyon": "V",
@@ -10940,24 +10976,6 @@
       "kapsama": "Europe"
     },
     {
-      "kanal_adi": "Sky Action HD",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "516",
-      "ses_pid": "644 / eng / 647 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "6014",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12285:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
       "kanal_adi": "Sky Arts HD",
       "frekans": 12188,
       "polarizasyon": "H",
@@ -11334,6 +11352,24 @@
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "Spot"
+    },
+    {
+      "kanal_adi": "Sky Fast HD",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "516",
+      "ses_pid": "644 / eng / 647 / eng",
+      "uydu": "Astra 2F",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "6014",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:12285:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
     },
     {
       "kanal_adi": "Sky History",

@@ -1,24 +1,23 @@
 {
   "uydu_id": "eutelsat_16",
   "uydu_adi": "Eutelsat 16A 16.0°E",
-  "olusturma_zamani_utc": "2026-12-09T01:12:17.509859+00:00",
+  "olusturma_zamani_utc": "2026-12-09T16:01:07.424453+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 925,
-    "yeni_kanal": 918,
-    "eklenen_kanal": 0,
-    "silinen_kanal": 7,
-    "degisen_kanal": 2,
+    "onceki_kanal": 918,
+    "yeni_kanal": 925,
+    "eklenen_kanal": 7,
+    "silinen_kanal": 0,
+    "degisen_kanal": 1,
     "tur_degisen_kanal": 0,
-    "onceki_tp": 60,
-    "yeni_tp": 59,
-    "eklenen_tp": 0,
-    "silinen_tp": 1,
-    "degisen_tp": 2
+    "onceki_tp": 59,
+    "yeni_tp": 60,
+    "eklenen_tp": 1,
+    "silinen_tp": 0,
+    "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
-  "silinen_kanallar": [
+  "eklenen_kanallar": [
     {
       "kanal_adi": "O Kanal",
       "frekans": 11402,
@@ -26,7 +25,7 @@
       "sembol_orani": 17500,
       "fec": "3/4",
       "video_pid": "4113",
-      "ses_pid": "4115 / bos",
+      "ses_pid": "4115",
       "uydu": "Eutelsat 16D",
       "kalite": "HD",
       "tur": "TV",
@@ -146,30 +145,20 @@
       "kapsama": "EUROPEA"
     }
   ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "eutelsat_16|eutelsat_16:11401:V:17500|sid:4001",
-      "kanal_adi": "O Kanal",
+      "anahtar": "eutelsat_16|eutelsat_16:12700:H:9880|sid:5",
+      "kanal_adi": "Virtuali 1",
       "degisiklikler": {
-        "ses_pid": {
-          "onceki": "4115",
-          "yeni": "4115 / bos"
-        }
-      }
-    },
-    {
-      "anahtar": "eutelsat_16|eutelsat_16:11401:V:17500|sid:4003",
-      "kanal_adi": "NOVA BH",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Nova BH",
-          "yeni": "NOVA BH"
+        "kalite": {
+          "onceki": "SD",
+          "yeni": "HD"
         }
       }
     }
   ],
-  "eklenen_transponderler": [],
-  "silinen_transponderler": [
+  "eklenen_transponderler": [
     {
       "tp_id": "eutelsat_16:11402:V:17500",
       "frekans": 11402,
@@ -185,50 +174,26 @@
       "konum_adi": "Eutelsat 16A 16.0°E"
     }
   ],
+  "silinen_transponderler": [],
   "degisen_transponderler": [
-    {
-      "anahtar": "eutelsat_16:10928:H:30000",
-      "degisiklikler": {
-        "fec": {
-          "onceki": "2/3",
-          "yeni": "3/5"
-        },
-        "kapsama": {
-          "onceki": "SEAfrica",
-          "yeni": "EUROPEB"
-        },
-        "kanal_sayisi": {
-          "onceki": 6,
-          "yeni": 8
-        },
-        "tv_sayisi": {
-          "onceki": 0,
-          "yeni": 8
-        },
-        "radyo_sayisi": {
-          "onceki": 6,
-          "yeni": 0
-        }
-      }
-    },
     {
       "anahtar": "eutelsat_16:11512:H:30000",
       "degisiklikler": {
         "fec": {
-          "onceki": "2/3",
-          "yeni": "3/4"
+          "onceki": "3/4",
+          "yeni": "2/3"
         },
         "kapsama": {
-          "onceki": "SEAfrica",
-          "yeni": "EUROPEB"
+          "onceki": "EUROPEB",
+          "yeni": "SEAfrica"
         },
         "kanal_sayisi": {
-          "onceki": 23,
-          "yeni": 21
+          "onceki": 21,
+          "yeni": 23
         },
         "tv_sayisi": {
-          "onceki": 23,
-          "yeni": 21
+          "onceki": 21,
+          "yeni": 23
         }
       }
     }

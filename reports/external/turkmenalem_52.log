@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-09T01:12:31.451790+00:00",
+  "run_utc": "2026-12-09T16:01:29.043674+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-09T01:12:32.770829+00:00",
+  "run_utc": "2026-12-09T16:01:31.000436+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 481516,
+      "bytes": 481515,
       "frequency_rows": 62,
       "channel_rows": 371,
       "advertised_records": 415,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-09T01:12:34.176224+00:00",
+  "generated_utc": "2026-12-09T16:01:32.922852+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-09T01:12:34.701899+00:00",
+  "run_utc": "2026-12-09T16:01:33.685743+00:00",
   "ok": true,
   "should_publish": false,
   "source": "Satbeams API",
