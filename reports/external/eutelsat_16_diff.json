@@ -1,26 +1,236 @@
 {
   "uydu_id": "eutelsat_16",
   "uydu_adi": "Eutelsat 16A 16.0°E",
-  "olusturma_zamani_utc": "2026-12-08T04:00:48.492082+00:00",
+  "olusturma_zamani_utc": "2026-12-09T01:12:17.509859+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 925,
-    "yeni_kanal": 925,
+    "yeni_kanal": 918,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 7,
+    "degisen_kanal": 2,
     "tur_degisen_kanal": 0,
     "onceki_tp": 60,
-    "yeni_tp": 60,
+    "yeni_tp": 59,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
-    "degisen_tp": 0
+    "silinen_tp": 1,
+    "degisen_tp": 2
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "O Kanal",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4113",
+      "ses_pid": "4115 / bos",
+      "uydu": "Eutelsat 16D",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "4001",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    },
+    {
+      "kanal_adi": "ATV",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4193",
+      "ses_pid": "4195 / srp",
+      "uydu": "Eutelsat 16D",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "4002",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    },
+    {
+      "kanal_adi": "NOVA BH",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4273",
+      "ses_pid": "4275 / bos",
+      "uydu": "Eutelsat 16D",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "4003",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    },
+    {
+      "kanal_adi": "BN TV",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4145",
+      "ses_pid": "4147 / srp",
+      "uydu": "Eutelsat 16D",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "4004",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    },
+    {
+      "kanal_adi": "O Music",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4257",
+      "ses_pid": "4259 / bos",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "4005",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    },
+    {
+      "kanal_adi": "OBN",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4209",
+      "ses_pid": "4211 / bos",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "4006",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    },
+    {
+      "kanal_adi": "N1",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "video_pid": "4097",
+      "ses_pid": "4099 / bos",
+      "uydu": "Eutelsat 16D",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "4007",
+      "paket": "Vidi TV",
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E",
+      "kapsama": "EUROPEA"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11401:V:17500|sid:4001",
+      "kanal_adi": "O Kanal",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "4115",
+          "yeni": "4115 / bos"
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16|eutelsat_16:11401:V:17500|sid:4003",
+      "kanal_adi": "NOVA BH",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nova BH",
+          "yeni": "NOVA BH"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "silinen_transponderler": [
+    {
+      "tp_id": "eutelsat_16:11402:V:17500",
+      "frekans": 11402,
+      "polarizasyon": "V",
+      "sembol_orani": 17500,
+      "fec": "3/4",
+      "uydu": "Eutelsat 16D",
+      "kapsama": "EUROPEA",
+      "kanal_sayisi": 7,
+      "tv_sayisi": 7,
+      "radyo_sayisi": 0,
+      "konum_id": "eutelsat_16",
+      "konum_adi": "Eutelsat 16A 16.0°E"
+    }
+  ],
+  "degisen_transponderler": [
+    {
+      "anahtar": "eutelsat_16:10928:H:30000",
+      "degisiklikler": {
+        "fec": {
+          "onceki": "2/3",
+          "yeni": "3/5"
+        },
+        "kapsama": {
+          "onceki": "SEAfrica",
+          "yeni": "EUROPEB"
+        },
+        "kanal_sayisi": {
+          "onceki": 6,
+          "yeni": 8
+        },
+        "tv_sayisi": {
+          "onceki": 0,
+          "yeni": 8
+        },
+        "radyo_sayisi": {
+          "onceki": 6,
+          "yeni": 0
+        }
+      }
+    },
+    {
+      "anahtar": "eutelsat_16:11512:H:30000",
+      "degisiklikler": {
+        "fec": {
+          "onceki": "2/3",
+          "yeni": "3/4"
+        },
+        "kapsama": {
+          "onceki": "SEAfrica",
+          "yeni": "EUROPEB"
+        },
+        "kanal_sayisi": {
+          "onceki": 23,
+          "yeni": 21
+        },
+        "tv_sayisi": {
+          "onceki": 23,
+          "yeni": 21
+        }
+      }
+    }
+  ]
 }

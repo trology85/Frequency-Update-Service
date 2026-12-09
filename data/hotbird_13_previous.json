@@ -1,9 +1,9 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-06T11:27:51.518937+00:00",
+  "guncelleme_tarihi": "2026-12-06T22:16:23.785051+00:00",
   "uydu_adi": "Hot Bird 13.0°E",
-  "toplam_kanal": 1334,
-  "toplam_tp": 84,
+  "toplam_kanal": 1332,
+  "toplam_tp": 83,
   "transponderler": [
     {
       "tp_id": "hotbird_13:10719:V:27500",
@@ -510,15 +510,15 @@
       "konum_adi": "Hot Bird 13.0°E"
     },
     {
-      "tp_id": "hotbird_13:11642:H:9875",
+      "tp_id": "hotbird_13:11642:H:7200",
       "frekans": 11642,
       "polarizasyon": "H",
-      "sembol_orani": 9875,
-      "fec": "3/5",
+      "sembol_orani": 7200,
+      "fec": "3/4",
       "uydu": "Eutelsat Hot Bird 13F",
       "kapsama": "Wide",
-      "kanal_sayisi": 2,
-      "tv_sayisi": 2,
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
       "radyo_sayisi": 0,
       "konum_id": "hotbird_13",
       "konum_adi": "Hot Bird 13.0°E"
@@ -1140,20 +1140,6 @@
       "konum_adi": "Hot Bird 13.0°E"
     },
     {
-      "tp_id": "hotbird_13:12679:H:7200",
-      "frekans": 12679,
-      "polarizasyon": "H",
-      "sembol_orani": 7200,
-      "fec": "3/4",
-      "uydu": "Eutelsat Hot Bird 13G",
-      "kapsama": "Wide",
-      "kanal_sayisi": 1,
-      "tv_sayisi": 1,
-      "radyo_sayisi": 0,
-      "konum_id": "hotbird_13",
-      "konum_adi": "Hot Bird 13.0°E"
-    },
-    {
       "tp_id": "hotbird_13:12713:V:30000",
       "frekans": 12713,
       "polarizasyon": "V",
@@ -1439,8 +1425,8 @@
       "kanal_adi": "[Empty TP]",
       "frekans": 11642,
       "polarizasyon": "H",
-      "sembol_orani": 9875,
-      "fec": "3/5",
+      "sembol_orani": 7200,
+      "fec": "3/4",
       "video_pid": "0",
       "ses_pid": "",
       "uydu": "Eutelsat Hot Bird 13F",
@@ -1448,7 +1434,7 @@
       "tur": "TV",
       "sid": "0",
       "paket": "M-Three satcom",
-      "tp_id": "hotbird_13:11642:H:9875",
+      "tp_id": "hotbird_13:11642:H:7200",
       "konum_id": "hotbird_13",
       "konum_adi": "Hot Bird 13.0°E",
       "kapsama": "Wide"
@@ -7952,24 +7938,6 @@
       "kapsama": "SouthEast"
     },
     {
-      "kanal_adi": "ENC 6",
-      "frekans": 12679,
-      "polarizasyon": "H",
-      "sembol_orani": 7200,
-      "fec": "3/4",
-      "video_pid": "2001",
-      "ses_pid": "3101 / und / 3201 / und / 3301 / und / 3401 / und",
-      "uydu": "Eutelsat Hot Bird 13G",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "1",
-      "paket": "",
-      "tp_id": "hotbird_13:12679:H:7200",
-      "konum_id": "hotbird_13",
-      "konum_adi": "Hot Bird 13.0°E",
-      "kapsama": "Wide"
-    },
-    {
       "kanal_adi": "ENERGY",
       "frekans": 12635,
       "polarizasyon": "V",
@@ -11259,24 +11227,6 @@
       "sid": "1313",
       "paket": "",
       "tp_id": "hotbird_13:10892:H:27500",
-      "konum_id": "hotbird_13",
-      "konum_adi": "Hot Bird 13.0°E",
-      "kapsama": "Wide"
-    },
-    {
-      "kanal_adi": "LEUK_Fi02_M33A",
-      "frekans": 11642,
-      "polarizasyon": "H",
-      "sembol_orani": 9875,
-      "fec": "3/5",
-      "video_pid": "512",
-      "ses_pid": "4112 / und / 4128 / und / 4160 / und",
-      "uydu": "Eutelsat Hot Bird 13F",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1",
-      "paket": "M-Three satcom",
-      "tp_id": "hotbird_13:11642:H:9875",
       "konum_id": "hotbird_13",
       "konum_adi": "Hot Bird 13.0°E",
       "kapsama": "Wide"

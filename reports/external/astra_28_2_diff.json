@@ -1,26 +1,59 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-08T04:01:00.892671+00:00",
+  "olusturma_zamani_utc": "2026-12-09T01:12:25.775631+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 775,
-    "yeni_kanal": 775,
+    "yeni_kanal": 774,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
+    "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
     "yeni_tp": 57,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "55260",
+      "frekans": 11343,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "2318",
+      "ses_pid": "2316 / eng",
+      "uydu": "Astra 2F",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "6872",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:11343:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Spot"
+    }
+  ],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "astra_28_2:11343:V:27500",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 24,
+          "yeni": 23
+        },
+        "tv_sayisi": {
+          "onceki": 24,
+          "yeni": 23
+        }
+      }
+    }
+  ]
 }

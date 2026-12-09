@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-08T04:00:18.541565+00:00",
+  "run_utc": "2026-12-09T01:11:57.781269+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 3,
-      "transponders": 105,
-      "channels": 1365,
-      "raw_channel_rows": 1365,
+      "transponders": 106,
+      "channels": 1363,
+      "raw_channel_rows": 1363,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-08T04:00:21.488361+00:00",
+  "run_utc": "2026-12-09T01:11:59.743593+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1827527,
-      "frequency_rows": 180,
+      "bytes": 1825444,
+      "frequency_rows": 181,
       "channel_rows": 1476,
-      "advertised_records": 1578,
+      "advertised_records": 1579,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hotbird_13.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-08T04:00:27.037612+00:00",
+  "generated_utc": "2026-12-09T01:12:03.210502+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,11 +68,11 @@
       "id": "hotbird_13",
       "ok": true,
       "transponders": 83,
-      "channels": 1332,
-      "tv": 1095,
+      "channels": 1329,
+      "tv": 1092,
       "radio": 237,
       "sd": 542,
-      "hd": 538,
+      "hd": 535,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "candidate": "candidate/satbeams/hotbird_13.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-08T04:00:30.726509+00:00",
+  "run_utc": "2026-12-09T01:12:05.536860+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,22 +114,22 @@
       "errors": [],
       "warnings": [],
       "transponders": 83,
-      "channels": 1332,
-      "tv": 1095,
+      "channels": 1329,
+      "tv": 1092,
       "radio": 237,
       "sd": 542,
-      "hd": 538,
+      "hd": 535,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "bab44d6d26de26c2685860672b475c09a5342d22125ec2c523bef575a696ae9d",
-      "current_hash": "8376fa1ca6cc14f70cfd0b14629bd93d35caf4be2144d8fe8ec39f14131b46ac",
+      "candidate_hash": "b3ab893b4881cfaa8c7e8db867b55d07dee065980435874b36daf8141b16d4ee",
+      "current_hash": "bab44d6d26de26c2685860672b475c09a5342d22125ec2c523bef575a696ae9d",
       "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 2
+      "removed": 3,
+      "updated": 3
     }
   ]
 }

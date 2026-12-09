@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-08T04:01:00.993588+00:00",
+  "run_utc": "2026-12-09T01:12:25.877983+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 99,
-      "channels": 913,
-      "raw_channel_rows": 913,
+      "channels": 910,
+      "raw_channel_rows": 910,
       "raw_file": "raw/satbeams/thor_1w.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-08T04:01:02.920942+00:00",
+  "run_utc": "2026-12-09T01:12:27.249106+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1367728,
+      "bytes": 1367675,
       "frequency_rows": 155,
       "channel_rows": 1028,
       "advertised_records": 1122,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-08T04:01:06.590311+00:00",
+  "generated_utc": "2026-12-09T01:12:29.765229+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,10 +68,10 @@
       "id": "thor_1w",
       "ok": true,
       "transponders": 66,
-      "channels": 870,
-      "tv": 766,
+      "channels": 867,
+      "tv": 763,
       "radio": 104,
-      "sd": 394,
+      "sd": 391,
       "hd": 369,
       "uhd_4k": 0,
       "unknown_quality": 3,
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-08T04:01:08.863951+00:00",
+  "run_utc": "2026-12-09T01:12:31.296580+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,22 +114,22 @@
       "errors": [],
       "warnings": [],
       "transponders": 66,
-      "channels": 870,
-      "tv": 766,
+      "channels": 867,
+      "tv": 763,
       "radio": 104,
-      "sd": 394,
+      "sd": 391,
       "hd": 369,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "0e3d6cd950e993a5930227558d73001531b9771fd7bf9a539e9a8d460ca871e2",
-      "current_hash": "57e6224baf9b824c0dce3942259c72684892604d17a4cddcaa6a2f98a1427dd2",
+      "candidate_hash": "bc3fc48804d6b3d5c6e542192a9e88ad84b20cacf81f78eaad9e45f14e15d966",
+      "current_hash": "0e3d6cd950e993a5930227558d73001531b9771fd7bf9a539e9a8d460ca871e2",
       "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 4
+      "removed": 3,
+      "updated": 1
     }
   ]
 }

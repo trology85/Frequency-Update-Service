@@ -1,26 +1,91 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-08T04:00:18.438426+00:00",
+  "olusturma_zamani_utc": "2026-12-09T01:11:57.646164+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 976,
-    "yeni_kanal": 976,
+    "yeni_kanal": 975,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 1,
+    "degisen_kanal": 3,
     "tur_degisen_kanal": 0,
     "onceki_tp": 94,
-    "yeni_tp": 94,
+    "yeni_tp": 93,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
+    "silinen_tp": 1,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Audio PID 257",
+      "frekans": 12441,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/5",
+      "video_pid": "0",
+      "ses_pid": "257",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "257",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12441:V:27500",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
+      "kanal_adi": "Sky Cinema Feelgood",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "771 / deu / 772 / eng",
+          "yeni": "771 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:143",
+      "kanal_adi": "Sky Sport Austria 1",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3330",
+          "yeni": "3330 / 3332"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:105",
+      "kanal_adi": "Sky Sport Bundesliga",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "258 / 260",
+          "yeni": "258"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
+  "silinen_transponderler": [
+    {
+      "tp_id": "astra_19_2:12441:V:27500",
+      "frekans": 12441,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "3/5",
+      "uydu": "Astra 1N",
+      "kapsama": "PE",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 0,
+      "radyo_sayisi": 1,
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E"
+    }
+  ],
   "degisen_transponderler": []
 }

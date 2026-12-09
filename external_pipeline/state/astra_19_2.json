@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-07T12:46:04.887203+00:00",
+  "generated_utc": "2026-12-09T01:11:57.489642+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -12,10 +12,10 @@
     "position": "19.2E"
   },
   "counts": {
-    "transponders": 94,
-    "channels": 985,
+    "transponders": 93,
+    "channels": 984,
     "tv": 841,
-    "radio": 144,
+    "radio": 143,
     "sd": 372,
     "hd": 457,
     "uhd_4k": 12,
@@ -1722,27 +1722,6 @@
       "tv_count": 2,
       "radio_count": 0,
       "source_transponder_id": 1286
-    },
-    {
-      "tp_id": "astra_19_2:12441:V:27500",
-      "satellite_group": "Astra 19.2°E",
-      "spacecraft": "Astra 1N",
-      "position": "19.2E",
-      "frequency": 12441,
-      "polarization": "V",
-      "transponder": "1255",
-      "beam": "PE",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "symbol_rate": 27500,
-      "fec": "3/5",
-      "network": "CanalSat France",
-      "nid": 65281,
-      "tid": 1,
-      "channel_count": 1,
-      "tv_count": 0,
-      "radio_count": 1,
-      "source_transponder_id": 1255
     },
     {
       "tp_id": "astra_19_2:12460:H:27500",
@@ -17769,12 +17748,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "771 / deu / 772 / eng",
+      "audio": "771 / deu",
       "nid": 133,
       "tid": 2,
       "source_channel_id": 159224,
       "source_transponder_id": 1357,
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "tp_id": "astra_19_2:11759:H:27500"
     },
     {
@@ -21768,12 +21747,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3327,
-      "audio": "3330",
+      "audio": "3330 / 3332",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152418,
       "source_transponder_id": 1369,
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -26263,12 +26242,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 255,
-      "audio": "258 / 260",
+      "audio": "258",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162021,
       "source_transponder_id": 1372,
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {
@@ -28688,37 +28667,6 @@
       "source_transponder_id": 1286,
       "updated": "2026-11-19",
       "tp_id": "astra_19_2:12422:H:27500"
-    },
-    {
-      "name": "Audio PID 257",
-      "type": "RADIO",
-      "quality": "RADIO",
-      "satellite_group": "Astra 19.2°E",
-      "spacecraft": "Astra 1N",
-      "position": "19.2E",
-      "frequency": 12441,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/5",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 257,
-      "country": "",
-      "country_code": "",
-      "beam": "PE",
-      "provider": "CanalSat France",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "",
-      "vpid": 0,
-      "audio": "257",
-      "nid": 65281,
-      "tid": 1,
-      "source_channel_id": 178880,
-      "source_transponder_id": 1255,
-      "updated": "2026-12-06",
-      "tp_id": "astra_19_2:12441:V:27500"
     },
     {
       "name": "N24 Doku",

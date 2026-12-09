@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-08T04:01:08.748132+00:00",
+  "guncelleme_tarihi": "2026-12-09T01:12:31.196045+00:00",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "toplam_kanal": 870,
+  "toplam_kanal": 867,
   "toplam_tp": 66,
   "transponderler": [
     {
@@ -615,8 +615,8 @@
       "fec": "3/4",
       "uydu": "Thor 7",
       "kapsama": "CEE",
-      "kanal_sayisi": 28,
-      "tv_sayisi": 28,
+      "kanal_sayisi": 25,
+      "tv_sayisi": 25,
       "radyo_sayisi": 0,
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
@@ -7338,24 +7338,6 @@
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "kapsama": "T1Nordic"
-    },
-    {
-      "kanal_adi": "Mezzo",
-      "frekans": 12111,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "3801",
-      "ses_pid": "3811 / fre",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31329",
-      "paket": "Focus Sat / freeSAT",
-      "tp_id": "thor_1w:12111:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
     },
     {
       "kanal_adi": "Mezzo",
@@ -14090,24 +14072,6 @@
       "kapsama": "K1"
     },
     {
-      "kanal_adi": "TV Lux",
-      "frekans": 12111,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "2501",
-      "ses_pid": "2511 / slo,slk",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31316",
-      "paket": "freeSAT",
-      "tp_id": "thor_1w:12111:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
-    },
-    {
       "kanal_adi": "TV Lux HD",
       "frekans": 12380,
       "polarizasyon": "V",
@@ -16454,7 +16418,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "1450",
-      "ses_pid": "3550 / fin / 3000 / dut",
+      "ses_pid": "3550 / fin",
       "uydu": "Thor 7",
       "kalite": "HD",
       "tur": "TV",
@@ -16500,24 +16464,6 @@
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "kapsama": "K2"
-    },
-    {
-      "kanal_adi": "Šláger Original",
-      "frekans": 12111,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "2401",
-      "ses_pid": "2411 / cze",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31315",
-      "paket": "freeSAT",
-      "tp_id": "thor_1w:12111:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
     },
     {
       "kanal_adi": "Šport 1 HD CZ",

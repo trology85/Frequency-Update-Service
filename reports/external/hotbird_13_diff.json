@@ -1,26 +1,106 @@
 {
   "uydu_id": "hotbird_13",
   "uydu_adi": "Hot Bird 13.0°E",
-  "olusturma_zamani_utc": "2026-12-08T04:00:30.800755+00:00",
+  "olusturma_zamani_utc": "2026-12-09T01:12:05.599547+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 1243,
-    "yeni_kanal": 1243,
+    "yeni_kanal": 1240,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "silinen_kanal": 3,
+    "degisen_kanal": 1,
     "tur_degisen_kanal": 0,
     "onceki_tp": 83,
     "yeni_tp": 83,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Bare Knuckles Fighting Championship",
+      "frekans": 11785,
+      "polarizasyon": "H",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "7081",
+      "ses_pid": "7082 / eng",
+      "uydu": "Eutelsat Hot Bird 13F",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "708",
+      "paket": "",
+      "tp_id": "hotbird_13:11785:H:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    },
+    {
+      "kanal_adi": "MVMT Movement of Culture",
+      "frekans": 11785,
+      "polarizasyon": "H",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "7091",
+      "ses_pid": "7092 / eng",
+      "uydu": "Eutelsat Hot Bird 13F",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "709",
+      "paket": "",
+      "tp_id": "hotbird_13:11785:H:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    },
+    {
+      "kanal_adi": "Wild TV",
+      "frekans": 11785,
+      "polarizasyon": "H",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "7111",
+      "ses_pid": "7112 / eng",
+      "uydu": "Eutelsat Hot Bird 13F",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "711",
+      "paket": "",
+      "tp_id": "hotbird_13:11785:H:27500",
+      "konum_id": "hotbird_13",
+      "konum_adi": "Hot Bird 13.0°E",
+      "kapsama": "Wide"
+    }
+  ],
+  "degisen_kanallar": [
+    {
+      "anahtar": "hotbird_13|hotbird_13:10758:V:27500|sid:17011",
+      "kanal_adi": "test17011",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "411",
+          "yeni": "411 / pol / 511 / pol"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "hotbird_13:11785:H:27500",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 11,
+          "yeni": 8
+        },
+        "tv_sayisi": {
+          "onceki": 11,
+          "yeni": 8
+        }
+      }
+    }
+  ]
 }
