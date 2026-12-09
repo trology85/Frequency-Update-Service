@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "09.12.2026 01:11:37",
+  "guncelleme_tarihi": "09.12.2026 16:00:10",
   "uydu_adi": "Türksat 42.0°E",
-  "toplam_kanal": 728,
+  "toplam_kanal": 727,
   "toplam_tp": 49,
   "transponderler": [
     {
@@ -573,8 +573,8 @@
       "fec": "2/3",
       "uydu": "T4A",
       "kapsama": "Doğu",
-      "kanal_sayisi": 8,
-      "tv_sayisi": 7,
+      "kanal_sayisi": 7,
+      "tv_sayisi": 6,
       "radyo_sayisi": 1,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
@@ -9984,22 +9984,6 @@
       "ses_pid": "7202",
       "uydu": "T4A",
       "kalite": "HD",
-      "tur": "TV",
-      "tp_id": "12458_H_27500",
-      "konum_id": "turksat_42",
-      "konum_adi": "Türksat 42.0°E"
-    },
-    {
-      "kanal_adi": "TÜRKSAT SAAT",
-      "frekans": 12458,
-      "polarizasyon": "H",
-      "kapsama": "Doğu",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "7106",
-      "ses_pid": "7206",
-      "uydu": "T4A",
-      "kalite": "SD",
       "tur": "TV",
       "tp_id": "12458_H_27500",
       "konum_id": "turksat_42",
