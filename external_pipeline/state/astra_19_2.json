@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-09T16:00:36.782466+00:00",
+  "generated_utc": "2026-12-10T17:47:33.030906+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -4179,7 +4179,7 @@
       "tp_id": "astra_19_2:10847:V:22000"
     },
     {
-      "name": "CANAL GUÍA",
+      "name": "GUA̋",
       "type": "RADIO",
       "quality": "RADIO",
       "satellite_group": "Astra 19.2°E",
@@ -4206,7 +4206,7 @@
       "tid": 1058,
       "source_channel_id": 79416,
       "source_transponder_id": 1306,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:10847:V:22000"
     },
     {
@@ -4861,7 +4861,7 @@
       "tp_id": "astra_19_2:10876:V:22000"
     },
     {
-      "name": "LALIGA TV BAR 7",
+      "name": "M+LCAMPEON14",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -4888,7 +4888,7 @@
       "tid": 1060,
       "source_channel_id": 167430,
       "source_transponder_id": 1299,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:10876:V:22000"
     },
     {
@@ -6876,7 +6876,7 @@
       "tp_id": "astra_19_2:10979:V:22000"
     },
     {
-      "name": "M+. CLASICOS",
+      "name": "M+ CLS̀ICOS",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -6903,7 +6903,7 @@
       "tid": 1034,
       "source_channel_id": 161960,
       "source_transponder_id": 1313,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:10979:V:22000"
     },
     {
@@ -8199,13 +8199,13 @@
       "encryption": "",
       "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 5411,
-      "audio": "5412 / deu",
+      "vpid": 5401,
+      "audio": "5402 / deu",
       "nid": 1,
       "tid": 1039,
       "source_channel_id": 176113,
       "source_transponder_id": 1330,
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11053:H:22000"
     },
     {
@@ -10069,7 +10069,7 @@
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
-      "name": "DAZN MotoGP",
+      "name": "TEST TP 42",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10096,7 +10096,7 @@
       "tid": 1042,
       "source_channel_id": 159325,
       "source_transponder_id": 1316,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
@@ -10627,7 +10627,7 @@
       "tp_id": "astra_19_2:11112:H:22000"
     },
     {
-      "name": "LALIGA TV BAR 8",
+      "name": "M+LCAMPEON15",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10654,11 +10654,11 @@
       "tid": 1044,
       "source_channel_id": 160215,
       "source_transponder_id": 1334,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
-      "name": "DAZN LALIGA 4",
+      "name": "M+LCAMPEON18",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10685,7 +10685,7 @@
       "tid": 1044,
       "source_channel_id": 160387,
       "source_transponder_id": 1334,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
@@ -10813,7 +10813,7 @@
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
-      "name": "M+ LALIGA 5",
+      "name": "M+LCAMPEON16",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10840,11 +10840,11 @@
       "tid": 1044,
       "source_channel_id": 160388,
       "source_transponder_id": 1334,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
-      "name": "DAZN Mundial 5",
+      "name": "M+LCAMPEON19",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10871,7 +10871,7 @@
       "tid": 1044,
       "source_channel_id": 160425,
       "source_transponder_id": 1334,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
@@ -11030,7 +11030,7 @@
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
-      "name": "DAZN LALIGA 3",
+      "name": "M+LCAMPEON17",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -11057,7 +11057,7 @@
       "tid": 1044,
       "source_channel_id": 160214,
       "source_transponder_id": 1334,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
@@ -11482,8 +11482,8 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "Mediaguard 2 / Nagravision 3",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-2",
       "vpid": 173,
       "audio": "132 / spa",
@@ -11491,7 +11491,7 @@
       "tid": 1046,
       "source_channel_id": 15426,
       "source_transponder_id": 1317,
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
@@ -12301,7 +12301,7 @@
       "tp_id": "astra_19_2:11244:H:22000"
     },
     {
-      "name": "M+. LCAMPEONES",
+      "name": "M+LCAMPEONES.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12328,11 +12328,11 @@
       "tid": 1004,
       "source_channel_id": 161967,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "M+ELLAS V HD",
+      "name": "M+ VAMOS 3 HD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12359,11 +12359,11 @@
       "tid": 1004,
       "source_channel_id": 140021,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "M+.HITS HD",
+      "name": "M+ HITS HD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12390,11 +12390,11 @@
       "tid": 1004,
       "source_channel_id": 136783,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "M+ Golf HD",
+      "name": "M+ GOLF HD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12421,11 +12421,11 @@
       "tid": 1004,
       "source_channel_id": 98794,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "CAZAyPESCA HD",
+      "name": "CAZAyPESCA HD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12452,11 +12452,11 @@
       "tid": 1004,
       "source_channel_id": 161961,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "M+DOCUMENTALES HD",
+      "name": "M+Documentales HD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12483,11 +12483,11 @@
       "tid": 1004,
       "source_channel_id": 159343,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "M+. CLASICOS HD",
+      "name": "M+ CLS̀ICOS HD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12514,11 +12514,11 @@
       "tid": 1004,
       "source_channel_id": 161959,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
-      "name": "M+DEPORTES HD",
+      "name": "M+DEPORTESHD.",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -12545,7 +12545,7 @@
       "tid": 1004,
       "source_channel_id": 161968,
       "source_transponder_id": 9310,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11259:V:22000"
     },
     {
@@ -13975,7 +13975,7 @@
       "tp_id": "astra_19_2:11303:H:22000"
     },
     {
-      "name": "M+ Ellas V",
+      "name": "M+ VAMOS 3.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14002,11 +14002,11 @@
       "tid": 1008,
       "source_channel_id": 153564,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "Nova España",
+      "name": "NOVA.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14033,11 +14033,11 @@
       "tid": 1008,
       "source_channel_id": 153565,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "Iberalia Original",
+      "name": "IBERALIA TV.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14064,11 +14064,11 @@
       "tid": 1008,
       "source_channel_id": 153566,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "Disney Junior España",
+      "name": "Disney Channel.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14095,11 +14095,11 @@
       "tid": 1008,
       "source_channel_id": 15430,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "M+.ACCION",
+      "name": "M+ ACCIÓN.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14126,11 +14126,11 @@
       "tid": 1008,
       "source_channel_id": 15434,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "M+.COMEDIA",
+      "name": "M+ COMEDIA.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14157,11 +14157,11 @@
       "tid": 1008,
       "source_channel_id": 15435,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "M+. Drama",
+      "name": "M+ DRAMA.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14188,11 +14188,11 @@
       "tid": 1008,
       "source_channel_id": 153567,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "Star Channel España",
+      "name": "STAR Channel.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14219,11 +14219,11 @@
       "tid": 1008,
       "source_channel_id": 153563,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "M+ Documentales",
+      "name": "M+ Documentales.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14250,11 +14250,11 @@
       "tid": 1008,
       "source_channel_id": 153568,
       "source_transponder_id": 1318,
-      "updated": "2026-12-05",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "Nat Geo Wild España",
+      "name": "NAT GEO WILD.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14281,11 +14281,11 @@
       "tid": 1008,
       "source_channel_id": 126502,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "ARAGON TV INT",
+      "name": "ARAGON TV INT.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14312,11 +14312,11 @@
       "tid": 1008,
       "source_channel_id": 158531,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "TVE La 2",
+      "name": "LA 2.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14343,11 +14343,11 @@
       "tid": 1008,
       "source_channel_id": 126501,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "AXN Španielsko",
+      "name": "AXN.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14374,11 +14374,11 @@
       "tid": 1008,
       "source_channel_id": 161969,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
-      "name": "M+ Origináles",
+      "name": "M+ Originales.",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14405,7 +14405,7 @@
       "tid": 1008,
       "source_channel_id": 161970,
       "source_transponder_id": 1318,
-      "updated": "2026-11-19",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11318:V:22000"
     },
     {
@@ -14936,7 +14936,7 @@
       "tp_id": "astra_19_2:11377:V:22000"
     },
     {
-      "name": "NOVA.",
+      "name": "NOVA",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14963,11 +14963,11 @@
       "tid": 1014,
       "source_channel_id": 177490,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ VAMOS 3.",
+      "name": "M+ VAMOS 3",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -14994,11 +14994,11 @@
       "tid": 1014,
       "source_channel_id": 177491,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ Originales.",
+      "name": "M+ Originales",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15025,11 +15025,11 @@
       "tid": 1014,
       "source_channel_id": 177492,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "AXN.",
+      "name": "AXN",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15056,11 +15056,11 @@
       "tid": 1014,
       "source_channel_id": 177493,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "ARAGON TV INT.",
+      "name": "ARAGON TV INT",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15087,11 +15087,11 @@
       "tid": 1014,
       "source_channel_id": 177494,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "LA 2.",
+      "name": "LA 2",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15118,11 +15118,11 @@
       "tid": 1014,
       "source_channel_id": 177495,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "STAR Channel.",
+      "name": "STAR Channel",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15149,11 +15149,11 @@
       "tid": 1014,
       "source_channel_id": 177496,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ DRAMA.",
+      "name": "M+ DRAMA",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15180,11 +15180,11 @@
       "tid": 1014,
       "source_channel_id": 177497,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "Disney Channel.",
+      "name": "Disney Channel",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15211,11 +15211,11 @@
       "tid": 1014,
       "source_channel_id": 177498,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ ACCIÓN.",
+      "name": "M+ ACCIÓN",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15242,11 +15242,11 @@
       "tid": 1014,
       "source_channel_id": 177488,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "NAT GEO WILD.",
+      "name": "NAT GEO WILD",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15273,11 +15273,11 @@
       "tid": 1014,
       "source_channel_id": 177499,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "IBERALIA TV.",
+      "name": "IBERALIA TV",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15304,11 +15304,11 @@
       "tid": 1014,
       "source_channel_id": 177500,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ COMEDIA.",
+      "name": "M+ COMEDIA",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15335,11 +15335,11 @@
       "tid": 1014,
       "source_channel_id": 177502,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ Documentales.",
+      "name": "M+ Documentales",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -15366,11 +15366,11 @@
       "tid": 1014,
       "source_channel_id": 177508,
       "source_transponder_id": 15225,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11406:V:22000"
     },
     {
-      "name": "M+ GOLF HD.",
+      "name": "M+ GOLF HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15397,11 +15397,11 @@
       "tid": 1016,
       "source_channel_id": 177841,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "CAZAyPESCA HD.",
+      "name": "CAZAyPESCA HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15428,11 +15428,11 @@
       "tid": 1016,
       "source_channel_id": 177509,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "M+DEPORTESHD.",
+      "name": "M+DEPORTESHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15459,11 +15459,11 @@
       "tid": 1016,
       "source_channel_id": 177511,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "M+LCAMPEONES.",
+      "name": "M+LCAMPEONES",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15490,11 +15490,11 @@
       "tid": 1016,
       "source_channel_id": 177515,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "M+ VAMOS 3 HD.",
+      "name": "M+ VAMOS 3 HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15521,11 +15521,11 @@
       "tid": 1016,
       "source_channel_id": 177514,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "M+ HITS HD.",
+      "name": "M+ HITS HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15552,11 +15552,11 @@
       "tid": 1016,
       "source_channel_id": 177513,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "M+ CLÁSICOS HD.",
+      "name": "M+ CLS̀ICOS HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15583,11 +15583,11 @@
       "tid": 1016,
       "source_channel_id": 177510,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
-      "name": "M+Documentales HD.",
+      "name": "M+Documentales HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 19.2°E",
@@ -15614,7 +15614,7 @@
       "tid": 1016,
       "source_channel_id": 177512,
       "source_transponder_id": 15226,
-      "updated": "2026-11-26",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
@@ -19515,12 +19515,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1535,
-      "audio": "1539 / deu",
+      "audio": "1539 / deu / 1540 / eng",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154044,
       "source_transponder_id": 1364,
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -19577,12 +19577,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu",
+      "audio": "515 / deu / 516 / eng",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154045,
       "source_transponder_id": 1364,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -21065,12 +21065,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 255,
-      "audio": "259 / deu",
+      "audio": "259 / deu / 260 / eng",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 154056,
       "source_transponder_id": 1367,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21127,12 +21127,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1023,
-      "audio": "1026",
+      "audio": "1026 / 1028",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 159242,
       "source_transponder_id": 1367,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -21778,12 +21778,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3839,
-      "audio": "3842 / 3844",
+      "audio": "3842",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152417,
       "source_transponder_id": 1369,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -26211,12 +26211,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 255,
-      "audio": "258 / 260",
+      "audio": "258",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162021,
       "source_transponder_id": 1372,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {

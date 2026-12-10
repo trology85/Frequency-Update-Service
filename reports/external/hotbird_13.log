@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-09T16:00:37.097971+00:00",
+  "run_utc": "2026-12-10T17:47:33.286190+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 3,
-      "transponders": 108,
-      "channels": 1364,
-      "raw_channel_rows": 1364,
+      "transponders": 111,
+      "channels": 1367,
+      "raw_channel_rows": 1367,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-09T16:00:39.809193+00:00",
+  "run_utc": "2026-12-10T17:47:35.640303+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1825572,
-      "frequency_rows": 181,
+      "bytes": 1832950,
+      "frequency_rows": 183,
       "channel_rows": 1476,
-      "advertised_records": 1579,
+      "advertised_records": 1581,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hotbird_13.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-09T16:00:45.302171+00:00",
+  "generated_utc": "2026-12-10T17:47:39.325648+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-09T16:00:49.132494+00:00",
+  "run_utc": "2026-12-10T17:47:41.639195+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "9423725b9bd2992be2c98e95861233c0d528dadc979dfcc36253ef12d399cd9a",
-      "current_hash": "b3ab893b4881cfaa8c7e8db867b55d07dee065980435874b36daf8141b16d4ee",
-      "changed": true,
+      "current_hash": "9423725b9bd2992be2c98e95861233c0d528dadc979dfcc36253ef12d399cd9a",
+      "changed": false,
       "added": 0,
-      "removed": 2,
-      "updated": 1
+      "removed": 0,
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

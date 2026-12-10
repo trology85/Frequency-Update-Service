@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-09T16:01:20.376940+00:00",
+  "generated_utc": "2026-12-10T17:48:04.669311+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -6364,7 +6364,7 @@
       "tid": 2110,
       "source_channel_id": 179205,
       "source_transponder_id": 2002,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_28_2:11307:V:27500"
     },
     {
@@ -6395,7 +6395,7 @@
       "tid": 2110,
       "source_channel_id": 179206,
       "source_transponder_id": 2002,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tp_id": "astra_28_2:11307:V:27500"
     },
     {
@@ -17063,7 +17063,7 @@
       "tp_id": "astra_28_2:12110:H:27500"
     },
     {
-      "name": "Sky Sports F1",
+      "name": "SkySp DartsHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -17090,7 +17090,7 @@
       "tid": 2021,
       "source_channel_id": 107978,
       "source_transponder_id": 10124,
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "tp_id": "astra_28_2:12110:H:27500"
     },
     {
@@ -18086,7 +18086,7 @@
       "tp_id": "astra_28_2:12129:V:27500"
     },
     {
-      "name": "Sky Sports F1",
+      "name": "SkySp Darts",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -18113,7 +18113,7 @@
       "tid": 2023,
       "source_channel_id": 163332,
       "source_transponder_id": 14470,
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "tp_id": "astra_28_2:12148:H:27500"
     },
     {
@@ -20752,7 +20752,7 @@
       "tp_id": "astra_28_2:12324:V:27500"
     },
     {
-      "name": "Sky Sports F1 (UK) (6)",
+      "name": "SkySpDartsUHD",
       "type": "TV",
       "quality": "4K",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20779,7 +20779,7 @@
       "tid": 2032,
       "source_channel_id": 171908,
       "source_transponder_id": 13526,
-      "updated": "2026-11-17",
+      "updated": "2026-12-10",
       "tp_id": "astra_28_2:12324:V:27500"
     },
     {

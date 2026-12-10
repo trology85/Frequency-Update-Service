@@ -1,88 +1,57 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-09T16:01:20.534857+00:00",
+  "olusturma_zamani_utc": "2026-12-10T17:48:04.800901+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 774,
+    "onceki_kanal": 776,
     "yeni_kanal": 776,
-    "eklenen_kanal": 2,
+    "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 1,
+    "degisen_kanal": 3,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
     "yeni_tp": 57,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "Great! Christmas Ireland",
-      "frekans": 11307,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "2337",
-      "ses_pid": "2338 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "53330",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:11307:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Spot"
-    },
-    {
-      "kanal_adi": "Great! Christmas Ireland +1",
-      "frekans": 11307,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "2340",
-      "ses_pid": "2343 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "53335",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:11307:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Spot"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6014",
-      "kanal_adi": "Sky Fast HD",
+      "anahtar": "astra_28_2|astra_28_2:12110:H:27500|sid:3835",
+      "kanal_adi": "SkySp DartsHD",
       "degisiklikler": {
         "kanal_adi": {
-          "onceki": "Sky Action HD",
-          "yeni": "Sky Fast HD"
+          "onceki": "Sky Sports F1",
+          "yeni": "SkySp DartsHD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12148:H:27500|sid:1307",
+      "kanal_adi": "SkySp Darts",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sky Sports F1",
+          "yeni": "SkySp Darts"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12324:V:27500|sid:9802",
+      "kanal_adi": "SkySpDartsUHD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sky Sports F1 (UK) (6)",
+          "yeni": "SkySpDartsUHD"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "astra_28_2:11307:V:27500",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 18,
-          "yeni": 20
-        },
-        "tv_sayisi": {
-          "onceki": 18,
-          "yeni": 20
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

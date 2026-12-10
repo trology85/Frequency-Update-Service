@@ -1,75 +1,566 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-09T16:00:36.966434+00:00",
+  "olusturma_zamani_utc": "2026-12-10T17:47:33.181983+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 975,
+    "onceki_kanal": 974,
     "yeni_kanal": 974,
     "eklenen_kanal": 0,
-    "silinen_kanal": 1,
-    "degisen_kanal": 9,
+    "silinen_kanal": 0,
+    "degisen_kanal": 60,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
     "yeni_tp": 93,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "PGA WF Feed A",
-      "frekans": 12071,
-      "polarizasyon": "H",
-      "sembol_orani": 31423,
-      "fec": "4/5",
-      "video_pid": "1001",
-      "ses_pid": "1002 / und / 1003 / und / 1004 / und / 1005 / und / 1006 / und / 1007 / und / 1008 / und / 1009 / und",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1",
-      "paket": "",
-      "tp_id": "astra_19_2:12071:H:31423",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    }
-  ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "astra_19_2|astra_19_2:11494:H:22000|sid:10304",
-      "kanal_adi": "Sudwest Fernsehen Rheinland-Pfalz",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "5121",
-          "yeni": "5131"
-        },
-        "ses_pid": {
-          "onceki": "5122 / deu / 5123 / mis / 5127 / 5126 / deu",
-          "yeni": "5132 / deu / 5133 / mis / 5137 / 5136 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11671:H:22000|sid:5305",
-      "kanal_adi": "JOYN MEDIATHEK Austria",
+      "anahtar": "astra_19_2|astra_19_2:10847:V:22000|sid:30121",
+      "kanal_adi": "GUA̋",
       "degisiklikler": {
         "kanal_adi": {
-          "onceki": "4mediathek HD (HbbTV)",
-          "yeni": "JOYN MEDIATHEK Austria"
+          "onceki": "CANAL GUÍA",
+          "yeni": "GUA̋"
         }
       }
     },
     {
-      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:139",
-      "kanal_adi": "Sky Cinema Feelgood",
+      "anahtar": "astra_19_2|astra_19_2:10876:V:22000|sid:30616",
+      "kanal_adi": "M+LCAMPEON14",
       "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "LALIGA TV BAR 7",
+          "yeni": "M+LCAMPEON14"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:10979:V:22000|sid:30662",
+      "kanal_adi": "M+ CLS̀ICOS",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+. CLASICOS",
+          "yeni": "M+ CLS̀ICOS"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11053:H:22000|sid:10390",
+      "kanal_adi": "ARD-Test-R",
+      "degisiklikler": {
+        "video_pid": {
+          "onceki": "5411",
+          "yeni": "5401"
+        },
         "ses_pid": {
-          "onceki": "771 / deu",
-          "yeni": "771 / deu / 772 / eng"
+          "onceki": "5412 / deu",
+          "yeni": "5402 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11097:V:22000|sid:30057",
+      "kanal_adi": "TEST TP 42",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "DAZN MotoGP",
+          "yeni": "TEST TP 42"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11127:V:22000|sid:30850",
+      "kanal_adi": "M+LCAMPEON15",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "LALIGA TV BAR 8",
+          "yeni": "M+LCAMPEON15"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11127:V:22000|sid:30852",
+      "kanal_adi": "M+LCAMPEON18",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "DAZN LALIGA 4",
+          "yeni": "M+LCAMPEON18"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11127:V:22000|sid:30860",
+      "kanal_adi": "M+LCAMPEON16",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ LALIGA 5",
+          "yeni": "M+LCAMPEON16"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11127:V:22000|sid:30861",
+      "kanal_adi": "M+LCAMPEON19",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "DAZN Mundial 5",
+          "yeni": "M+LCAMPEON19"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11127:V:22000|sid:30868",
+      "kanal_adi": "M+LCAMPEON17",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "DAZN LALIGA 3",
+          "yeni": "M+LCAMPEON17"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30900",
+      "kanal_adi": "M+LCAMPEONES.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+. LCAMPEONES",
+          "yeni": "M+LCAMPEONES."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30901",
+      "kanal_adi": "M+ VAMOS 3 HD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ELLAS V HD",
+          "yeni": "M+ VAMOS 3 HD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30902",
+      "kanal_adi": "M+ HITS HD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+.HITS HD",
+          "yeni": "M+ HITS HD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30903",
+      "kanal_adi": "M+ GOLF HD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ Golf HD",
+          "yeni": "M+ GOLF HD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30904",
+      "kanal_adi": "CAZAyPESCA HD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "CAZAyPESCA HD",
+          "yeni": "CAZAyPESCA HD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30910",
+      "kanal_adi": "M+Documentales HD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+DOCUMENTALES HD",
+          "yeni": "M+Documentales HD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30911",
+      "kanal_adi": "M+ CLS̀ICOS HD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+. CLASICOS HD",
+          "yeni": "M+ CLS̀ICOS HD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11259:V:22000|sid:30912",
+      "kanal_adi": "M+DEPORTESHD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+DEPORTES HD",
+          "yeni": "M+DEPORTESHD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29800",
+      "kanal_adi": "M+ VAMOS 3.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ Ellas V",
+          "yeni": "M+ VAMOS 3."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29801",
+      "kanal_adi": "NOVA.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nova España",
+          "yeni": "NOVA."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29802",
+      "kanal_adi": "IBERALIA TV.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Iberalia Original",
+          "yeni": "IBERALIA TV."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29803",
+      "kanal_adi": "Disney Channel.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Disney Junior España",
+          "yeni": "Disney Channel."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29804",
+      "kanal_adi": "M+ ACCIÓN.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+.ACCION",
+          "yeni": "M+ ACCIÓN."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29805",
+      "kanal_adi": "M+ COMEDIA.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+.COMEDIA",
+          "yeni": "M+ COMEDIA."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29806",
+      "kanal_adi": "M+ DRAMA.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+. Drama",
+          "yeni": "M+ DRAMA."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29807",
+      "kanal_adi": "STAR Channel.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Star Channel España",
+          "yeni": "STAR Channel."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29809",
+      "kanal_adi": "M+ Documentales.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ Documentales",
+          "yeni": "M+ Documentales."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29810",
+      "kanal_adi": "NAT GEO WILD.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nat Geo Wild España",
+          "yeni": "NAT GEO WILD."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29811",
+      "kanal_adi": "ARAGON TV INT.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "ARAGON TV INT",
+          "yeni": "ARAGON TV INT."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29812",
+      "kanal_adi": "LA 2.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "TVE La 2",
+          "yeni": "LA 2."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29815",
+      "kanal_adi": "AXN.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "AXN Španielsko",
+          "yeni": "AXN."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11318:V:22000|sid:29816",
+      "kanal_adi": "M+ Originales.",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ Origináles",
+          "yeni": "M+ Originales."
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30201",
+      "kanal_adi": "NOVA",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "NOVA.",
+          "yeni": "NOVA"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30202",
+      "kanal_adi": "M+ VAMOS 3",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ VAMOS 3.",
+          "yeni": "M+ VAMOS 3"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30206",
+      "kanal_adi": "M+ Originales",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ Originales.",
+          "yeni": "M+ Originales"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30207",
+      "kanal_adi": "AXN",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "AXN.",
+          "yeni": "AXN"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30208",
+      "kanal_adi": "ARAGON TV INT",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "ARAGON TV INT.",
+          "yeni": "ARAGON TV INT"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30209",
+      "kanal_adi": "LA 2",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "LA 2.",
+          "yeni": "LA 2"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30210",
+      "kanal_adi": "STAR Channel",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "STAR Channel.",
+          "yeni": "STAR Channel"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30212",
+      "kanal_adi": "M+ DRAMA",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ DRAMA.",
+          "yeni": "M+ DRAMA"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30214",
+      "kanal_adi": "Disney Channel",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Disney Channel.",
+          "yeni": "Disney Channel"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30215",
+      "kanal_adi": "M+ ACCIÓN",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ ACCIÓN.",
+          "yeni": "M+ ACCIÓN"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30216",
+      "kanal_adi": "NAT GEO WILD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "NAT GEO WILD.",
+          "yeni": "NAT GEO WILD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30218",
+      "kanal_adi": "IBERALIA TV",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "IBERALIA TV.",
+          "yeni": "IBERALIA TV"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30219",
+      "kanal_adi": "M+ COMEDIA",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ COMEDIA.",
+          "yeni": "M+ COMEDIA"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11406:V:22000|sid:30222",
+      "kanal_adi": "M+ Documentales",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ Documentales.",
+          "yeni": "M+ Documentales"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30803",
+      "kanal_adi": "M+ GOLF HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ GOLF HD.",
+          "yeni": "M+ GOLF HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30804",
+      "kanal_adi": "CAZAyPESCA HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "CAZAyPESCA HD.",
+          "yeni": "CAZAyPESCA HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30805",
+      "kanal_adi": "M+DEPORTESHD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+DEPORTESHD.",
+          "yeni": "M+DEPORTESHD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30806",
+      "kanal_adi": "M+LCAMPEONES",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+LCAMPEONES.",
+          "yeni": "M+LCAMPEONES"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30807",
+      "kanal_adi": "M+ VAMOS 3 HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ VAMOS 3 HD.",
+          "yeni": "M+ VAMOS 3 HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30809",
+      "kanal_adi": "M+ HITS HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ HITS HD.",
+          "yeni": "M+ HITS HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30814",
+      "kanal_adi": "M+ CLS̀ICOS HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+ CLÁSICOS HD.",
+          "yeni": "M+ CLS̀ICOS HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11436:V:22000|sid:30815",
+      "kanal_adi": "M+Documentales HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "M+Documentales HD.",
+          "yeni": "M+Documentales HD"
         }
       }
     },
@@ -78,8 +569,18 @@
       "kanal_adi": "Sky Nature",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "515 / deu / 516 / eng",
-          "yeni": "515 / deu"
+          "onceki": "515 / deu",
+          "yeni": "515 / deu / 516 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:13",
+      "kanal_adi": "Sky Crime",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1539 / deu",
+          "yeni": "1539 / deu / 1540 / eng"
         }
       }
     },
@@ -88,18 +589,8 @@
       "kanal_adi": "Sky Cinema Blockbuster",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "259 / deu / 260 / eng",
-          "yeni": "259 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
-      "kanal_adi": "Sky Documentaries",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "515 / deu / 516 / eng",
-          "yeni": "515 / deu"
+          "onceki": "259 / deu",
+          "yeni": "259 / deu / 260 / eng"
         }
       }
     },
@@ -108,8 +599,8 @@
       "kanal_adi": "Sky Sport Tennis",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "1026 / 1028",
-          "yeni": "1026"
+          "onceki": "1026",
+          "yeni": "1026 / 1028"
         }
       }
     },
@@ -118,8 +609,8 @@
       "kanal_adi": "Sky Sport Premier League",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "3842",
-          "yeni": "3842 / 3844"
+          "onceki": "3842 / 3844",
+          "yeni": "3842"
         }
       }
     },
@@ -128,27 +619,13 @@
       "kanal_adi": "Sky Sport Bundesliga",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "258",
-          "yeni": "258 / 260"
+          "onceki": "258 / 260",
+          "yeni": "258"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "astra_19_2:12071:H:31423",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 2,
-          "yeni": 1
-        },
-        "tv_sayisi": {
-          "onceki": 2,
-          "yeni": 1
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

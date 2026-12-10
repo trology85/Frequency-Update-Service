@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-09T16:01:14.006753+00:00",
+  "guncelleme_tarihi": "2026-12-10T17:47:59.656029+00:00",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "toplam_kanal": 665,
+  "toplam_kanal": 664,
   "toplam_tp": 34,
   "transponderler": [
     {
@@ -321,8 +321,8 @@
       "fec": "3/4",
       "uydu": "Astra 3B",
       "kapsama": "PanEuropean",
-      "kanal_sayisi": 47,
-      "tv_sayisi": 7,
+      "kanal_sayisi": 46,
+      "tv_sayisi": 6,
       "radyo_sayisi": 40,
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E"
@@ -819,7 +819,7 @@
       "kalite": "SD",
       "tur": "TV",
       "sid": "20143",
-      "paket": "Telekom Srbija",
+      "paket": "MTS (Telekom Srbija)",
       "tp_id": "astra_23_5:12402:V:30000",
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
@@ -4270,7 +4270,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "2241",
-      "ses_pid": "2011 / hun",
+      "ses_pid": "2242 / hun",
       "uydu": "Astra 3B",
       "kalite": "SD",
       "tur": "TV",
@@ -11642,24 +11642,6 @@
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
       "kapsama": "European"
-    },
-    {
-      "kanal_adi": "TV Rain",
-      "frekans": 12363,
-      "polarizasyon": "V",
-      "sembol_orani": 29500,
-      "fec": "3/4",
-      "video_pid": "221",
-      "ses_pid": "4097 / eng",
-      "uydu": "Astra 3B",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "5190",
-      "paket": "SkyLink",
-      "tp_id": "astra_23_5:12363:V:29500",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "PanEuropean"
     },
     {
       "kanal_adi": "TV Vijesti",

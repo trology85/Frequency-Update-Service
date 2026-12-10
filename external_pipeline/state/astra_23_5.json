@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-09T16:01:14.006753+00:00",
+  "generated_utc": "2026-12-10T17:47:59.656029+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=23E",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   "satellite": {
     "id": "astra_23_5",
@@ -13,11 +13,11 @@
   },
   "counts": {
     "transponders": 34,
-    "channels": 665,
-    "tv": 548,
+    "channels": 664,
+    "tv": 547,
     "radio": 117,
     "sd": 361,
-    "hd": 187,
+    "hd": 186,
     "uhd_4k": 0,
     "unknown_quality": 0
   },
@@ -500,8 +500,8 @@
       "network": "SkyLink",
       "nid": 3,
       "tid": 3234,
-      "channel_count": 47,
-      "tv_count": 7,
+      "channel_count": 46,
+      "tv_count": 6,
       "radio_count": 40,
       "source_transponder_id": 10691
     },
@@ -8361,7 +8361,7 @@
       "tid": 3224,
       "source_channel_id": 168487,
       "source_transponder_id": 1264,
-      "updated": "2026-11-24",
+      "updated": "2026-12-10",
       "tp_id": "astra_23_5:12168:V:27500"
     },
     {
@@ -15185,37 +15185,6 @@
       "tp_id": "astra_23_5:12363:V:29500"
     },
     {
-      "name": "TV Rain",
-      "type": "TV",
-      "quality": "HD",
-      "satellite_group": "Astra 3B/3C 23.5°E",
-      "spacecraft": "Astra 3B",
-      "position": "23.5E",
-      "frequency": 12363,
-      "polarization": "V",
-      "symbol_rate": 29500,
-      "fec": "3/4",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 5190,
-      "country": "",
-      "country_code": "",
-      "beam": "PanEuropean",
-      "provider": "SkyLink",
-      "package": "",
-      "encryption": "Viaccess",
-      "free_to_air": false,
-      "compression": "MPEG-4",
-      "vpid": 221,
-      "audio": "4097 / eng",
-      "nid": 3,
-      "tid": 3234,
-      "source_channel_id": 161879,
-      "source_transponder_id": 10691,
-      "updated": "2026-12-03",
-      "tp_id": "astra_23_5:12363:V:29500"
-    },
-    {
       "name": "RTS Nauka",
       "type": "TV",
       "quality": "SD",
@@ -15884,7 +15853,7 @@
       "country_code": "",
       "beam": "PanEuropean",
       "provider": "Telekom Srbija",
-      "package": "",
+      "package": "MTS (Telekom Srbija)",
       "encryption": "Conax / Nagravision",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
@@ -15894,7 +15863,7 @@
       "tid": 3236,
       "source_channel_id": 138298,
       "source_transponder_id": 12839,
-      "updated": "2026-11-24",
+      "updated": "2026-12-10",
       "tp_id": "astra_23_5:12402:V:30000"
     },
     {
@@ -16974,12 +16943,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 2241,
-      "audio": "2011 / hun",
+      "audio": "2242 / hun",
       "nid": 3,
       "tid": 3237,
       "source_channel_id": 128603,
       "source_transponder_id": 13031,
-      "updated": "2026-11-24",
+      "updated": "2026-12-09",
       "tp_id": "astra_23_5:12422:H:30000"
     },
     {
@@ -19108,7 +19077,7 @@
       "country_code": "",
       "beam": "European",
       "provider": "MTS (Telekom Srbija)",
-      "package": "",
+      "package": "MTS (Telekom Srbija)",
       "encryption": "Conax / Nagravision",
       "free_to_air": false,
       "compression": "MPEG-4",
@@ -19118,7 +19087,7 @@
       "tid": 3239,
       "source_channel_id": 154638,
       "source_transponder_id": 12825,
-      "updated": "2026-11-24",
+      "updated": "2026-12-10",
       "tp_id": "astra_23_5:12460:H:30000"
     },
     {

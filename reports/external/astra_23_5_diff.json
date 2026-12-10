@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_23_5",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "olusturma_zamani_utc": "2026-12-09T16:01:14.159792+00:00",
+  "olusturma_zamani_utc": "2026-12-10T17:47:59.778447+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 661,
-    "yeni_kanal": 659,
-    "eklenen_kanal": 3,
-    "silinen_kanal": 5,
-    "degisen_kanal": 0,
+    "onceki_kanal": 659,
+    "yeni_kanal": 658,
+    "eklenen_kanal": 0,
+    "silinen_kanal": 1,
+    "degisen_kanal": 2,
     "tur_degisen_kanal": 0,
     "onceki_tp": 34,
     "yeni_tp": 34,
@@ -17,168 +17,62 @@
     "silinen_tp": 0,
     "degisen_tp": 1
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "Test 1",
-      "frekans": 12148,
-      "polarizasyon": "H",
-      "sembol_orani": 29999,
-      "fec": "2/3",
-      "video_pid": "6331",
-      "ses_pid": "6371 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "6301",
-      "paket": "Zeonbud DVB-T",
-      "tp_id": "astra_23_5:12148:H:29999",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    },
-    {
-      "kanal_adi": "Test 10",
-      "frekans": 12148,
-      "polarizasyon": "H",
-      "sembol_orani": 29999,
-      "fec": "2/3",
-      "video_pid": "6340",
-      "ses_pid": "6380 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "6310",
-      "paket": "Zeonbud DVB-T",
-      "tp_id": "astra_23_5:12148:H:29999",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    },
-    {
-      "kanal_adi": "Test 11",
-      "frekans": 12148,
-      "polarizasyon": "H",
-      "sembol_orani": 29999,
-      "fec": "2/3",
-      "video_pid": "6341",
-      "ses_pid": "6381 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "6311",
-      "paket": "Zeonbud DVB-T",
-      "tp_id": "astra_23_5:12148:H:29999",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [
     {
-      "kanal_adi": "Armiya TV",
-      "frekans": 12285,
+      "kanal_adi": "TV Rain",
+      "frekans": 12363,
       "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "video_pid": "112",
-      "ses_pid": "113 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
+      "sembol_orani": 29500,
+      "fec": "3/4",
+      "video_pid": "221",
+      "ses_pid": "4097 / eng",
+      "uydu": "Astra 3B",
+      "kalite": "HD",
       "tur": "TV",
-      "sid": "1",
-      "paket": "",
-      "tp_id": "astra_23_5:12285:V:30000",
+      "sid": "5190",
+      "paket": "SkyLink",
+      "tp_id": "astra_23_5:12363:V:29500",
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    },
-    {
-      "kanal_adi": "Suspilne Kultura",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "video_pid": "202",
-      "ses_pid": "203 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "10",
-      "paket": "",
-      "tp_id": "astra_23_5:12285:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    },
-    {
-      "kanal_adi": "Rada",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "video_pid": "122",
-      "ses_pid": "123 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "2",
-      "paket": "",
-      "tp_id": "astra_23_5:12285:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    },
-    {
-      "kanal_adi": "Megogo Sport",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "video_pid": "132",
-      "ses_pid": "133 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "3",
-      "paket": "",
-      "tp_id": "astra_23_5:12285:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
-    },
-    {
-      "kanal_adi": "Pershiy",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "2/3",
-      "video_pid": "192",
-      "ses_pid": "193 / ukr",
-      "uydu": "Astra 3C",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "9",
-      "paket": "",
-      "tp_id": "astra_23_5:12285:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "East"
+      "kapsama": "PanEuropean"
     }
   ],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_23_5|astra_23_5:12402:V:30000|sid:20143",
+      "kanal_adi": "Arena Premium 1",
+      "degisiklikler": {
+        "paket": {
+          "onceki": "Telekom Srbija",
+          "yeni": "MTS (Telekom Srbija)"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_23_5|astra_23_5:12422:H:30000|sid:20224",
+      "kanal_adi": "Film + Hungary",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2011 / hun",
+          "yeni": "2242 / hun"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": [
     {
-      "anahtar": "astra_23_5:12148:H:29999",
+      "anahtar": "astra_23_5:12363:V:29500",
       "degisiklikler": {
         "kanal_sayisi": {
-          "onceki": 13,
-          "yeni": 16
+          "onceki": 47,
+          "yeni": 46
         },
         "tv_sayisi": {
-          "onceki": 13,
-          "yeni": 16
+          "onceki": 7,
+          "yeni": 6
         }
       }
     }
