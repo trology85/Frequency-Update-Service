@@ -1,7 +1,7 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-10T17:48:10.881423+00:00",
+  "olusturma_zamani_utc": "2026-12-11T19:06:16.015923+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
@@ -9,7 +9,7 @@
     "yeni_kanal": 867,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 2,
+    "degisen_kanal": 3,
     "tur_degisen_kanal": 0,
     "onceki_tp": 66,
     "yeni_tp": 66,
@@ -25,8 +25,18 @@
       "kanal_adi": "Yle Teema & Fem HD",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "4549 / fin / 4551 / dut",
-          "yeni": "4549 / fin / 4550 / dut"
+          "onceki": "4549 / fin / 4550 / dut",
+          "yeni": "4549 / fin"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7430",
+      "kanal_adi": "YLE TV 1",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3550 / fin",
+          "yeni": "3550 / fin / 3000 / dut"
         }
       }
     },
@@ -35,8 +45,8 @@
       "kanal_adi": "Yle Teema & Fem",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "3534 / fin / 4547 / dut",
-          "yeni": "3534 / fin / 4545 / dut"
+          "onceki": "3534 / fin / 4545 / dut",
+          "yeni": "3534 / fin"
         }
       }
     }

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-09T16:00:48.988465+00:00",
+  "generated_utc": "2026-12-11T19:05:51.750564+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-11"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -16,8 +16,8 @@
     "channels": 1327,
     "tv": 1090,
     "radio": 237,
-    "sd": 541,
-    "hd": 534,
+    "sd": 542,
+    "hd": 533,
     "uhd_4k": 8,
     "unknown_quality": 7
   },
@@ -11251,8 +11251,8 @@
       "beam": "Wide",
       "provider": "",
       "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 512,
       "audio": "4112 / 4128 / 4144 / 4160",
@@ -11260,7 +11260,7 @@
       "tid": 17185,
       "source_channel_id": 173907,
       "source_transponder_id": 15154,
-      "updated": "2026-11-14",
+      "updated": "2026-12-11",
       "tp_id": "hotbird_13:11068:H:7200"
     },
     {
@@ -14329,7 +14329,7 @@
       "tid": 900,
       "source_channel_id": 175775,
       "source_transponder_id": 9369,
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "tp_id": "hotbird_13:11373:H:27500"
     },
     {
@@ -33865,7 +33865,7 @@
     {
       "name": "Primaset",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -33890,7 +33890,7 @@
       "tid": 9300,
       "source_channel_id": 168954,
       "source_transponder_id": 13087,
-      "updated": "2026-12-02",
+      "updated": "2026-12-11",
       "tp_id": "hotbird_13:12577:H:27500"
     },
     {

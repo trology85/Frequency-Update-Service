@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-10T17:47:59.656029+00:00",
+  "guncelleme_tarihi": "2026-12-11T19:06:07.026750+00:00",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "toplam_kanal": 664,
+  "toplam_kanal": 665,
   "toplam_tp": 34,
   "transponderler": [
     {
@@ -363,8 +363,8 @@
       "fec": "3/4",
       "uydu": "Astra 3B",
       "kapsama": "European",
-      "kanal_sayisi": 41,
-      "tv_sayisi": 40,
+      "kanal_sayisi": 42,
+      "tv_sayisi": 41,
       "radyo_sayisi": 1,
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E"
@@ -4460,24 +4460,6 @@
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
       "kapsama": "PanEuropean"
-    },
-    {
-      "kanal_adi": "Filmbox Hits",
-      "frekans": 12304,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "1791",
-      "ses_pid": "1792 / eng",
-      "uydu": "Astra 3B",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "20179",
-      "paket": "m:SAT TV",
-      "tp_id": "astra_23_5:12304:H:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "European"
     },
     {
       "kanal_adi": "Filmbox+ Comedy",
@@ -11122,6 +11104,24 @@
       "kapsama": "European"
     },
     {
+      "kanal_adi": "Tring Comedy",
+      "frekans": 12441,
+      "polarizasyon": "V",
+      "sembol_orani": 30000,
+      "fec": "3/4",
+      "video_pid": "1381",
+      "ses_pid": "1382 / alb",
+      "uydu": "Astra 3B",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "20138",
+      "paket": "m:SAT TV",
+      "tp_id": "astra_23_5:12441:V:30000",
+      "konum_id": "astra_23_5",
+      "konum_adi": "Astra 3B/3C 23.5°E",
+      "kapsama": "European"
+    },
+    {
       "kanal_adi": "Tring Tring",
       "frekans": 12441,
       "polarizasyon": "V",
@@ -12056,6 +12056,24 @@
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
       "kapsama": "PanEuropean"
+    },
+    {
+      "kanal_adi": "Vision plus",
+      "frekans": 12304,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "3/4",
+      "video_pid": "1791",
+      "ses_pid": "1792 / eng",
+      "uydu": "Astra 3B",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "20179",
+      "paket": "m:SAT TV",
+      "tp_id": "astra_23_5:12304:H:30000",
+      "konum_id": "astra_23_5",
+      "konum_adi": "Astra 3B/3C 23.5°E",
+      "kapsama": "European"
     },
     {
       "kanal_adi": "Vixen HD",

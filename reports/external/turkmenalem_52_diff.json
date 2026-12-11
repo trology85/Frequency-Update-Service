@@ -1,7 +1,7 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-10T17:48:15.029478+00:00",
+  "olusturma_zamani_utc": "2026-12-11T19:06:19.119480+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
@@ -9,7 +9,7 @@
     "yeni_kanal": 471,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 5,
+    "degisen_kanal": 2,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
@@ -21,56 +21,30 @@
   "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "turkmenalem_52|turkmenalem_52:11420:V:27500|sid:15",
-      "kanal_adi": "ZED TV",
+      "anahtar": "turkmenalem_52|turkmenalem_52:12380:V:28000|sid:731",
+      "kanal_adi": "Mir (0h)",
       "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Zed TV",
-          "yeni": "ZED TV"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:11420:V:27500|sid:19",
-      "kanal_adi": "Mohabat TV HD",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:11420:V:27500|sid:3",
-      "kanal_adi": "Shabakeh 7",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:11420:V:27500|sid:5",
-      "kanal_adi": "Iran International HD",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:11420:V:27500|sid:9",
-      "kanal_adi": "Nour TV",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Nour TV (UAE)",
-          "yeni": "Nour TV"
+        "video_pid": {
+          "onceki": "1313",
+          "yeni": "1220"
         },
         "ses_pid": {
-          "onceki": "1902 / per",
-          "yeni": "1902"
+          "onceki": "1314 / rus",
+          "yeni": "2220 / rus"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:12380:V:28000|sid:732",
+      "kanal_adi": "Mir 24",
+      "degisiklikler": {
+        "video_pid": {
+          "onceki": "1331",
+          "yeni": "1708"
+        },
+        "ses_pid": {
+          "onceki": "1332 / rus",
+          "yeni": "2780 / rus"
         }
       }
     }

@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-10T17:48:04.800901+00:00",
+  "olusturma_zamani_utc": "2026-12-11T19:06:11.111014+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
     "onceki_kanal": 776,
     "yeni_kanal": 776,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 3,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
     "yeni_tp": 57,
@@ -19,38 +19,7 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "astra_28_2|astra_28_2:12110:H:27500|sid:3835",
-      "kanal_adi": "SkySp DartsHD",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Sky Sports F1",
-          "yeni": "SkySp DartsHD"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_28_2|astra_28_2:12148:H:27500|sid:1307",
-      "kanal_adi": "SkySp Darts",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Sky Sports F1",
-          "yeni": "SkySp Darts"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_28_2|astra_28_2:12324:V:27500|sid:9802",
-      "kanal_adi": "SkySpDartsUHD",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Sky Sports F1 (UK) (6)",
-          "yeni": "SkySpDartsUHD"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

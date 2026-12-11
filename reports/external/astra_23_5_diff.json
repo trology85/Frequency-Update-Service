@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_23_5",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "olusturma_zamani_utc": "2026-12-10T17:47:59.778447+00:00",
+  "olusturma_zamani_utc": "2026-12-11T19:06:07.120693+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 659,
-    "yeni_kanal": 658,
-    "eklenen_kanal": 0,
-    "silinen_kanal": 1,
-    "degisen_kanal": 2,
+    "onceki_kanal": 658,
+    "yeni_kanal": 659,
+    "eklenen_kanal": 1,
+    "silinen_kanal": 0,
+    "degisen_kanal": 1,
     "tur_degisen_kanal": 0,
     "onceki_tp": 34,
     "yeni_tp": 34,
@@ -17,45 +17,35 @@
     "silinen_tp": 0,
     "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
-  "silinen_kanallar": [
+  "eklenen_kanallar": [
     {
-      "kanal_adi": "TV Rain",
-      "frekans": 12363,
+      "kanal_adi": "Tring Comedy",
+      "frekans": 12441,
       "polarizasyon": "V",
-      "sembol_orani": 29500,
+      "sembol_orani": 30000,
       "fec": "3/4",
-      "video_pid": "221",
-      "ses_pid": "4097 / eng",
+      "video_pid": "1381",
+      "ses_pid": "1382 / alb",
       "uydu": "Astra 3B",
-      "kalite": "HD",
+      "kalite": "SD",
       "tur": "TV",
-      "sid": "5190",
-      "paket": "SkyLink",
-      "tp_id": "astra_23_5:12363:V:29500",
+      "sid": "20138",
+      "paket": "m:SAT TV",
+      "tp_id": "astra_23_5:12441:V:30000",
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "PanEuropean"
+      "kapsama": "European"
     }
   ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "astra_23_5|astra_23_5:12402:V:30000|sid:20143",
-      "kanal_adi": "Arena Premium 1",
+      "anahtar": "astra_23_5|astra_23_5:12304:H:30000|sid:20179",
+      "kanal_adi": "Vision plus",
       "degisiklikler": {
-        "paket": {
-          "onceki": "Telekom Srbija",
-          "yeni": "MTS (Telekom Srbija)"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_23_5|astra_23_5:12422:H:30000|sid:20224",
-      "kanal_adi": "Film + Hungary",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "2011 / hun",
-          "yeni": "2242 / hun"
+        "kanal_adi": {
+          "onceki": "Filmbox Hits",
+          "yeni": "Vision plus"
         }
       }
     }
@@ -64,15 +54,15 @@
   "silinen_transponderler": [],
   "degisen_transponderler": [
     {
-      "anahtar": "astra_23_5:12363:V:29500",
+      "anahtar": "astra_23_5:12441:V:30000",
       "degisiklikler": {
         "kanal_sayisi": {
-          "onceki": 47,
-          "yeni": 46
+          "onceki": 41,
+          "yeni": 42
         },
         "tv_sayisi": {
-          "onceki": 7,
-          "yeni": 6
+          "onceki": 40,
+          "yeni": 41
         }
       }
     }
