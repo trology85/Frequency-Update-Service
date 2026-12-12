@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-11T19:06:11.181342+00:00",
+  "run_utc": "2026-12-12T17:48:23.478532+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 99,
-      "channels": 910,
-      "raw_channel_rows": 910,
+      "channels": 909,
+      "raw_channel_rows": 909,
       "raw_file": "raw/satbeams/thor_1w.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-11T19:06:12.554189+00:00",
+  "run_utc": "2026-12-12T17:48:25.016228+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1368785,
+      "bytes": 1330116,
       "frequency_rows": 155,
       "channel_rows": 1028,
       "advertised_records": 1122,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-11T19:06:14.723797+00:00",
+  "generated_utc": "2026-12-12T17:48:28.298125+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,12 +67,12 @@
     {
       "id": "thor_1w",
       "ok": true,
-      "transponders": 66,
-      "channels": 867,
-      "tv": 763,
+      "transponders": 65,
+      "channels": 866,
+      "tv": 762,
       "radio": 104,
       "sd": 391,
-      "hd": 369,
+      "hd": 368,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "candidate": "candidate/satbeams/thor_1w.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-11T19:06:15.976407+00:00",
+  "run_utc": "2026-12-12T17:48:30.558674+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -113,23 +113,23 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 66,
-      "channels": 867,
-      "tv": 763,
+      "transponders": 65,
+      "channels": 866,
+      "tv": 762,
       "radio": 104,
       "sd": 391,
-      "hd": 369,
+      "hd": 368,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "26bc142488638bff53123e62a79327857732f647d4e7dfcd92a2df011968f3dd",
-      "current_hash": "5076a51c74e627c7805fbc3845e5e5cf178a59d1fd7e5be76e81211d0358f699",
+      "candidate_hash": "c98937b3ae2322e3ecc28208738a6d05d21057a2912b32dbf680e5f81dcbb83a",
+      "current_hash": "26bc142488638bff53123e62a79327857732f647d4e7dfcd92a2df011968f3dd",
       "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 3
+      "removed": 1,
+      "updated": 6
     }
   ]
 }

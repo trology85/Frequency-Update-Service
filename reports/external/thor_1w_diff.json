@@ -1,32 +1,51 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-11T19:06:16.015923+00:00",
+  "olusturma_zamani_utc": "2026-12-12T17:48:30.619472+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 867,
-    "yeni_kanal": 867,
+    "yeni_kanal": 866,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
-    "degisen_kanal": 3,
+    "silinen_kanal": 1,
+    "degisen_kanal": 4,
     "tur_degisen_kanal": 0,
     "onceki_tp": 66,
-    "yeni_tp": 66,
+    "yeni_tp": 65,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
+    "silinen_tp": 1,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "BTS Taiwan",
+      "frekans": 11477,
+      "polarizasyon": "V",
+      "sembol_orani": 16962,
+      "fec": "3/5",
+      "video_pid": "308",
+      "ses_pid": "256",
+      "uydu": "Thor 6",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "thor_1w:11477:V:16962",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "K2"
+    }
+  ],
   "degisen_kanallar": [
     {
       "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:17052",
       "kanal_adi": "Yle Teema & Fem HD",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "4549 / fin / 4550 / dut",
-          "yeni": "4549 / fin"
+          "onceki": "4549 / fin",
+          "yeni": "4549 / fin / 4551 / dut"
         }
       }
     },
@@ -35,8 +54,18 @@
       "kanal_adi": "YLE TV 1",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "3550 / fin",
-          "yeni": "3550 / fin / 3000 / dut"
+          "onceki": "3550 / fin / 3000 / dut",
+          "yeni": "3550 / fin"
+        }
+      }
+    },
+    {
+      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7499",
+      "kanal_adi": "YLE TV 2",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "3028 / fin",
+          "yeni": "3028 / fin / 4265 / eng"
         }
       }
     },
@@ -45,13 +74,28 @@
       "kanal_adi": "Yle Teema & Fem",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "3534 / fin / 4545 / dut",
-          "yeni": "3534 / fin"
+          "onceki": "3534 / fin",
+          "yeni": "3534 / fin / 4547 / dut"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
+  "silinen_transponderler": [
+    {
+      "tp_id": "thor_1w:11477:V:16962",
+      "frekans": 11477,
+      "polarizasyon": "V",
+      "sembol_orani": 16962,
+      "fec": "3/5",
+      "uydu": "Thor 6",
+      "kapsama": "K2",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 0,
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
+    }
+  ],
   "degisen_transponderler": []
 }

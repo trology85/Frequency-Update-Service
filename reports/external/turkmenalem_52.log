@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-11T19:06:16.099692+00:00",
+  "run_utc": "2026-12-12T17:48:30.744263+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 24,
-      "channels": 475,
-      "raw_channel_rows": 475,
+      "transponders": 25,
+      "channels": 476,
+      "raw_channel_rows": 476,
       "raw_file": "raw/satbeams/turkmenalem_52.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-11T19:06:17.520496+00:00",
+  "run_utc": "2026-12-12T17:48:32.167997+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 481975,
+      "bytes": 482900,
       "frequency_rows": 63,
-      "channel_rows": 370,
-      "advertised_records": 415,
+      "channel_rows": 371,
+      "advertised_records": 416,
       "block_markers": [],
       "raw_file": "raw/kingofsat/turkmenalem_52.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-11T19:06:18.668389+00:00",
+  "generated_utc": "2026-12-12T17:48:33.787115+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-11"
+      "source_updated": "2026-12-12"
     }
   ]
 }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-11T19:06:19.099622+00:00",
+  "run_utc": "2026-12-12T17:48:34.523929+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,8 +124,8 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "3eefb448e83a6dfbb6adb15abbe779da8392959f27b650e64f1024b8020cd74e",
-      "current_hash": "6b9af70761b67201412167ee6107c61cfad103239a33cc137f2bb3164d137f8e",
+      "candidate_hash": "735d4e423c7bd251b392a26c13b416ad09a0e4f092013105cc16f7074fa3b8fb",
+      "current_hash": "3eefb448e83a6dfbb6adb15abbe779da8392959f27b650e64f1024b8020cd74e",
       "changed": true,
       "added": 0,
       "removed": 0,

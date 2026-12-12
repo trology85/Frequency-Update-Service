@@ -1,9 +1,9 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-02T12:54:44.497450+00:00",
+  "guncelleme_tarihi": "2026-12-07T12:46:21.151622+00:00",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "toplam_kanal": 151,
-  "toplam_tp": 24,
+  "toplam_kanal": 152,
+  "toplam_tp": 25,
   "transponderler": [
     {
       "tp_id": "azerspace_46:3817:H:3333",
@@ -293,6 +293,20 @@
       "fec": "3/4",
       "uydu": "Azerspace",
       "kapsama": "AfricaEurope",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 0,
+      "konum_id": "azerspace_46",
+      "konum_adi": "Azerspace-1 46.0°E"
+    },
+    {
+      "tp_id": "azerspace_46:11060:H:10000",
+      "frekans": 11060,
+      "polarizasyon": "H",
+      "sembol_orani": 10000,
+      "fec": "5/6",
+      "uydu": "Azerspace",
+      "kapsama": "CAsia",
       "kanal_sayisi": 1,
       "tv_sayisi": 1,
       "radyo_sayisi": 0,
@@ -1023,6 +1037,24 @@
       "sid": "7",
       "paket": "",
       "tp_id": "azerspace_46:11174:H:30000",
+      "konum_id": "azerspace_46",
+      "konum_adi": "Azerspace-1 46.0°E",
+      "kapsama": "CAsia"
+    },
+    {
+      "kanal_adi": "CBC-01",
+      "frekans": 11060,
+      "polarizasyon": "H",
+      "sembol_orani": 10000,
+      "fec": "5/6",
+      "video_pid": "512",
+      "ses_pid": "4112 / 4128 / 4144 / eng",
+      "uydu": "Azerspace",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "azerspace_46:11060:H:10000",
       "konum_id": "azerspace_46",
       "konum_adi": "Azerspace-1 46.0°E",
       "kapsama": "CAsia"

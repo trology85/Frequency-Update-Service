@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-11T19:05:44.988872+00:00",
+  "run_utc": "2026-12-12T17:47:47.912993+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 3,
-      "transponders": 111,
-      "channels": 1367,
-      "raw_channel_rows": 1367,
+      "transponders": 110,
+      "channels": 1368,
+      "raw_channel_rows": 1368,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-11T19:05:46.877927+00:00",
+  "run_utc": "2026-12-12T17:47:49.966512+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1824762,
+      "bytes": 1812828,
       "frequency_rows": 183,
-      "channel_rows": 1476,
-      "advertised_records": 1581,
+      "channel_rows": 1483,
+      "advertised_records": 1588,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hotbird_13.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-11T19:05:49.904364+00:00",
+  "generated_utc": "2026-12-12T17:47:54.643032+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-03"
+      "source_updated": "2026-12-12"
     }
   ]
 }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-11T19:05:51.843961+00:00",
+  "run_utc": "2026-12-12T17:47:58.492192+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,12 +124,12 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "17e70407329a7fb28c27882c6d0ea7a85232517624d685c757f5f908d39d3c79",
-      "current_hash": "9423725b9bd2992be2c98e95861233c0d528dadc979dfcc36253ef12d399cd9a",
+      "candidate_hash": "019a40fbb81f0c2b902e48e646c5136175c03062d2f4b571796f766db616deef",
+      "current_hash": "17e70407329a7fb28c27882c6d0ea7a85232517624d685c757f5f908d39d3c79",
       "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 3
+      "updated": 8
     }
   ]
 }

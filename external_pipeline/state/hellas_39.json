@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-06T11:27:57.277908+00:00",
+  "generated_utc": "2026-12-12T17:48:03.476770+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-12"
   },
   "satellite": {
     "id": "hellas_39",
@@ -13,11 +13,11 @@
   },
   "counts": {
     "transponders": 35,
-    "channels": 611,
-    "tv": 574,
+    "channels": 610,
+    "tv": 573,
     "radio": 37,
     "sd": 423,
-    "hd": 145,
+    "hd": 144,
     "uhd_4k": 6,
     "unknown_quality": 0
   },
@@ -248,8 +248,8 @@
       "network": "A1 Bulgaria",
       "nid": 926,
       "tid": 178,
-      "channel_count": 49,
-      "tv_count": 49,
+      "channel_count": 48,
+      "tv_count": 48,
       "radio_count": 0,
       "source_transponder_id": 3524
     },
@@ -4228,7 +4228,7 @@
       "tid": 1002,
       "source_channel_id": 177748,
       "source_transponder_id": 12124,
-      "updated": "2026-11-30",
+      "updated": "2026-12-12",
       "tp_id": "hellas_39:11778:H:16515"
     },
     {
@@ -5996,37 +5996,6 @@
       "source_channel_id": 172041,
       "source_transponder_id": 3524,
       "updated": "2026-11-06",
-      "tp_id": "hellas_39:12137:V:30000"
-    },
-    {
-      "name": "7/8 TV",
-      "type": "TV",
-      "quality": "HD",
-      "satellite_group": "Hellas Sat 39.0°E",
-      "spacecraft": "HellasSat 3",
-      "position": "39.0E",
-      "frequency": 12137,
-      "polarization": "V",
-      "symbol_rate": 30000,
-      "fec": "3/4",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 208,
-      "country": "",
-      "country_code": "",
-      "beam": "EuropeBSS",
-      "provider": "A1 Bulgaria",
-      "package": "A1 Bulgaria",
-      "encryption": "Conax",
-      "free_to_air": false,
-      "compression": "HEVC (H.265)",
-      "vpid": 1801,
-      "audio": "1802 / bul",
-      "nid": 926,
-      "tid": 178,
-      "source_channel_id": 121233,
-      "source_transponder_id": 3524,
-      "updated": "2026-12-01",
       "tp_id": "hellas_39:12137:V:30000"
     },
     {
@@ -16557,8 +16526,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 3110,
       "audio": "3112 / gre,ell / 3113 / gre,ell",
@@ -16566,7 +16535,7 @@
       "tid": 105,
       "source_channel_id": 114373,
       "source_transponder_id": 12687,
-      "updated": "2026-11-21",
+      "updated": "2026-12-12",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {
@@ -16650,8 +16619,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 3410,
       "audio": "3412 / gre,ell",
@@ -16659,7 +16628,7 @@
       "tid": 105,
       "source_channel_id": 114376,
       "source_transponder_id": 12687,
-      "updated": "2026-11-21",
+      "updated": "2026-12-12",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {

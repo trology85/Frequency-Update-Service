@@ -1,7 +1,7 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-11T19:06:19.119480+00:00",
+  "olusturma_zamani_utc": "2026-12-12T17:48:34.552769+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
@@ -25,12 +25,12 @@
       "kanal_adi": "Mir (0h)",
       "degisiklikler": {
         "video_pid": {
-          "onceki": "1313",
-          "yeni": "1220"
+          "onceki": "1220",
+          "yeni": "1313"
         },
         "ses_pid": {
-          "onceki": "1314 / rus",
-          "yeni": "2220 / rus"
+          "onceki": "2220 / rus",
+          "yeni": "1314 / rus"
         }
       }
     },
@@ -39,12 +39,12 @@
       "kanal_adi": "Mir 24",
       "degisiklikler": {
         "video_pid": {
-          "onceki": "1331",
-          "yeni": "1708"
+          "onceki": "1708",
+          "yeni": "1331"
         },
         "ses_pid": {
-          "onceki": "1332 / rus",
-          "yeni": "2780 / rus"
+          "onceki": "2780 / rus",
+          "yeni": "1332 / rus"
         }
       }
     }

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-11T19:06:07.026750+00:00",
+  "generated_utc": "2026-12-12T17:48:18.088177+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=23E",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "satellite": {
     "id": "astra_23_5",
@@ -12,11 +12,11 @@
     "position": "23.5E"
   },
   "counts": {
-    "transponders": 34,
-    "channels": 665,
-    "tv": 548,
+    "transponders": 35,
+    "channels": 666,
+    "tv": 549,
     "radio": 117,
-    "sd": 362,
+    "sd": 363,
     "hd": 186,
     "uhd_4k": 0,
     "unknown_quality": 0
@@ -420,6 +420,27 @@
       "tv_count": 15,
       "radio_count": 0,
       "source_transponder_id": 1266
+    },
+    {
+      "tp_id": "astra_23_5:12285:V:30000",
+      "satellite_group": "Astra 3B/3C 23.5°E",
+      "spacecraft": "Astra 3C",
+      "position": "23.5E",
+      "frequency": 12285,
+      "polarization": "V",
+      "transponder": "15360",
+      "beam": "East",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "symbol_rate": 30000,
+      "fec": "2/3",
+      "network": "",
+      "nid": 44,
+      "tid": 12,
+      "channel_count": 1,
+      "tv_count": 1,
+      "radio_count": 0,
+      "source_transponder_id": 15360
     },
     {
       "tp_id": "astra_23_5:12285:V:30000",
@@ -11000,6 +11021,37 @@
       "tp_id": "astra_23_5:12266:H:29900"
     },
     {
+      "name": "DSNS Informed",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Astra 3B/3C 23.5°E",
+      "spacecraft": "Astra 3C",
+      "position": "23.5E",
+      "frequency": 12285,
+      "polarization": "V",
+      "symbol_rate": 30000,
+      "fec": "2/3",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 1,
+      "country": "",
+      "country_code": "",
+      "beam": "East",
+      "provider": "",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 112,
+      "audio": "113",
+      "nid": 44,
+      "tid": 12,
+      "source_channel_id": 179329,
+      "source_transponder_id": 15360,
+      "updated": "2026-12-12",
+      "tp_id": "astra_23_5:12285:V:30000"
+    },
+    {
       "name": "Ukrayinske Radio",
       "type": "RADIO",
       "quality": "RADIO",
@@ -15575,8 +15627,8 @@
       "beam": "PanEuropean",
       "provider": "Telekom Srbija",
       "package": "",
-      "encryption": "Conax",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1261,
       "audio": "1262 / eng / 1263 / hun",
@@ -15584,7 +15636,7 @@
       "tid": 3236,
       "source_channel_id": 116412,
       "source_transponder_id": 12839,
-      "updated": "2026-12-02",
+      "updated": "2026-12-12",
       "tp_id": "astra_23_5:12402:V:30000"
     },
     {
@@ -19388,8 +19440,8 @@
       "beam": "European",
       "provider": "MTS (Telekom Srbija)",
       "package": "MTS (Telekom Srbija)",
-      "encryption": "Conax / Nagravision 3",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 2401,
       "audio": "2402 / eng / 2403 / hun",
@@ -19397,7 +19449,7 @@
       "tid": 3239,
       "source_channel_id": 168146,
       "source_transponder_id": 12825,
-      "updated": "2026-11-24",
+      "updated": "2026-12-12",
       "tp_id": "astra_23_5:12460:H:30000"
     },
     {

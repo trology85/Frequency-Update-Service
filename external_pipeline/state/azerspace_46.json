@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-07T12:46:21.151622+00:00",
+  "generated_utc": "2026-12-12T17:48:06.837174+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=46E",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-12"
   },
   "satellite": {
     "id": "azerspace_46",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 25,
-    "channels": 152,
-    "tv": 120,
+    "channels": 151,
+    "tv": 119,
     "radio": 32,
-    "sd": 74,
+    "sd": 73,
     "hd": 46,
     "uhd_4k": 0,
     "unknown_quality": 0
@@ -500,8 +500,8 @@
       "network": "Vector A.G",
       "nid": null,
       "tid": null,
-      "channel_count": 23,
-      "tv_count": 18,
+      "channel_count": 22,
+      "tv_count": 17,
       "radio_count": 5,
       "source_transponder_id": 11895
     },
@@ -3017,8 +3017,8 @@
       "beam": "Europe",
       "provider": "Vector A.G",
       "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1010,
       "audio": "1011 / geo",
@@ -3026,7 +3026,7 @@
       "tid": null,
       "source_channel_id": 103504,
       "source_transponder_id": 11895,
-      "updated": "2026-12-02",
+      "updated": "2026-12-12",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {
@@ -3647,37 +3647,6 @@
       "source_channel_id": 137002,
       "source_transponder_id": 11895,
       "updated": "2026-12-02",
-      "tp_id": "azerspace_46:11094:H:30000"
-    },
-    {
-      "name": "Equalympic TV",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Azerspace-1 46.0°E",
-      "spacecraft": "Azerspace",
-      "position": "46.0E",
-      "frequency": 11094,
-      "polarization": "H",
-      "symbol_rate": 30000,
-      "fec": "5/6",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 38,
-      "country": "",
-      "country_code": "",
-      "beam": "Europe",
-      "provider": "Vector A.G",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-4",
-      "vpid": 1380,
-      "audio": "1381 / ukr",
-      "nid": null,
-      "tid": null,
-      "source_channel_id": 152549,
-      "source_transponder_id": 11895,
-      "updated": "2026-11-21",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {

@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-06T11:27:57.277908+00:00",
+  "guncelleme_tarihi": "2026-12-12T17:48:03.476770+00:00",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "toplam_kanal": 611,
+  "toplam_kanal": 610,
   "toplam_tp": 35,
   "transponderler": [
     {
@@ -153,8 +153,8 @@
       "fec": "3/4",
       "uydu": "HellasSat 3",
       "kapsama": "EuropeBSS",
-      "kanal_sayisi": 49,
-      "tv_sayisi": 49,
+      "kanal_sayisi": 48,
+      "tv_sayisi": 48,
       "radyo_sayisi": 0,
       "konum_id": "hellas_39",
       "konum_adi": "Hellas Sat 39.0°E"
@@ -568,24 +568,6 @@
       "konum_id": "hellas_39",
       "konum_adi": "Hellas Sat 39.0°E",
       "kapsama": "EuropeFSS"
-    },
-    {
-      "kanal_adi": "7/8 TV",
-      "frekans": 12137,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "1801",
-      "ses_pid": "1802 / bul",
-      "uydu": "HellasSat 3",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "208",
-      "paket": "A1 Bulgaria",
-      "tp_id": "hellas_39:12137:V:30000",
-      "konum_id": "hellas_39",
-      "konum_adi": "Hellas Sat 39.0°E",
-      "kapsama": "EuropeBSS"
     },
     {
       "kanal_adi": "7/8 TV",

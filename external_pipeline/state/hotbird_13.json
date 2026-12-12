@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-11T19:05:51.750564+00:00",
+  "generated_utc": "2026-12-12T17:47:58.354102+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -7624,8 +7624,8 @@
       "beam": "Wide",
       "provider": "SRG SSR",
       "package": "",
-      "encryption": "Viaccess / Panaccess",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 522,
       "audio": "523 / ger / 524 / ger / 525 / ger",
@@ -7633,7 +7633,7 @@
       "tid": 12300,
       "source_channel_id": 132736,
       "source_transponder_id": 3420,
-      "updated": "2026-11-19",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:10971:H:29700"
     },
     {
@@ -7655,8 +7655,8 @@
       "beam": "Wide",
       "provider": "SRG SSR",
       "package": "",
-      "encryption": "Viaccess / Panaccess",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 522,
       "audio": "523 / deu / 524 / eng / 525 / nar",
@@ -7664,7 +7664,7 @@
       "tid": 12300,
       "source_channel_id": 175715,
       "source_transponder_id": 3420,
-      "updated": "2026-11-19",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:10971:H:29700"
     },
     {
@@ -11251,8 +11251,8 @@
       "beam": "Wide",
       "provider": "",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "BISS",
+      "free_to_air": false,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 512,
       "audio": "4112 / 4128 / 4144 / 4160",
@@ -11260,7 +11260,7 @@
       "tid": 17185,
       "source_channel_id": 173907,
       "source_transponder_id": 15154,
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:11068:H:7200"
     },
     {
@@ -14329,7 +14329,7 @@
       "tid": 900,
       "source_channel_id": 175775,
       "source_transponder_id": 9369,
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:11373:H:27500"
     },
     {
@@ -19745,8 +19745,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "RAI",
-      "encryption": "Nagravision 3",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 501,
       "audio": "601 / ita / 611 / 631",
@@ -19754,7 +19754,7 @@
       "tid": 5200,
       "source_channel_id": 42763,
       "source_transponder_id": 3480,
-      "updated": "2026-11-19",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:11766:V:29900"
     },
     {
@@ -19807,8 +19807,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "RAI",
-      "encryption": "Nagravision 3",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 503,
       "audio": "603 / ita / 613 / ita / 623",
@@ -19816,7 +19816,7 @@
       "tid": 5200,
       "source_channel_id": 26146,
       "source_transponder_id": 3480,
-      "updated": "2026-11-19",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:11766:V:29900"
     },
     {
@@ -38717,8 +38717,8 @@
       "beam": "SouthEast",
       "provider": "Vivacom",
       "package": "Vivacom",
-      "encryption": "Videoguard / Cryptoworks / Irdeto / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 2217,
       "audio": "2317 / bul",
@@ -38726,7 +38726,7 @@
       "tid": 9700,
       "source_channel_id": 163676,
       "source_transponder_id": 14607,
-      "updated": "2026-12-01",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:12654:H:30000"
     },
     {
@@ -39709,8 +39709,8 @@
       "beam": "SouthEast",
       "provider": "Vivacom",
       "package": "Vivacom",
-      "encryption": "Videoguard / Cryptoworks / Irdeto / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 2271,
       "audio": "2371 / bul",
@@ -39718,7 +39718,7 @@
       "tid": 9700,
       "source_channel_id": 163708,
       "source_transponder_id": 14607,
-      "updated": "2026-11-19",
+      "updated": "2026-12-12",
       "tp_id": "hotbird_13:12654:H:30000"
     },
     {

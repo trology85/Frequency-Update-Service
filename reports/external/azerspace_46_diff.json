@@ -1,26 +1,59 @@
 {
   "uydu_id": "azerspace_46",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "olusturma_zamani_utc": "2026-12-11T19:05:58.660925+00:00",
+  "olusturma_zamani_utc": "2026-12-12T17:48:06.921195+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 145,
-    "yeni_kanal": 145,
+    "yeni_kanal": 144,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
+    "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 25,
     "yeni_tp": 25,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "Equalympic TV",
+      "frekans": 11094,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "5/6",
+      "video_pid": "1380",
+      "ses_pid": "1381 / ukr",
+      "uydu": "Azerspace",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "38",
+      "paket": "Vector A.G",
+      "tp_id": "azerspace_46:11094:H:30000",
+      "konum_id": "azerspace_46",
+      "konum_adi": "Azerspace-1 46.0°E",
+      "kapsama": "Europe"
+    }
+  ],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "azerspace_46:11094:H:30000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 23,
+          "yeni": 22
+        },
+        "tv_sayisi": {
+          "onceki": 18,
+          "yeni": 17
+        }
+      }
+    }
+  ]
 }

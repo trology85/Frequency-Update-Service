@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-10T17:48:04.669311+00:00",
+  "generated_utc": "2026-12-12T17:48:23.210567+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-12"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -13,13 +13,13 @@
   },
   "counts": {
     "transponders": 57,
-    "channels": 788,
-    "tv": 744,
+    "channels": 790,
+    "tv": 746,
     "radio": 44,
-    "sd": 523,
-    "hd": 216,
+    "sd": 524,
+    "hd": 215,
     "uhd_4k": 5,
-    "unknown_quality": 0
+    "unknown_quality": 2
   },
   "transponders": [
     {
@@ -1025,8 +1025,8 @@
       "network": "",
       "nid": 2,
       "tid": 2028,
-      "channel_count": 2,
-      "tv_count": 2,
+      "channel_count": 4,
+      "tv_count": 4,
       "radio_count": 0,
       "source_transponder_id": 15284
     },
@@ -5254,7 +5254,7 @@
     {
       "name": "Kanshi TV",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
       "spacecraft": "Astra 2E",
       "position": "28.2E",
@@ -5279,7 +5279,7 @@
       "tid": 2106,
       "source_channel_id": 162793,
       "source_transponder_id": 11415,
-      "updated": "2026-12-02",
+      "updated": "2026-12-12",
       "tp_id": "astra_28_2:11225:V:23000"
     },
     {
@@ -20008,6 +20008,37 @@
       "tp_id": "astra_28_2:12226:H:27500"
     },
     {
+      "name": "Ultra HD",
+      "type": "TV",
+      "quality": "UNKNOWN",
+      "satellite_group": "Astra 2E/2F/2G 28.2°E",
+      "spacecraft": "Astra 2G",
+      "position": "28.2E",
+      "frequency": 12246,
+      "polarization": "V",
+      "symbol_rate": 27500,
+      "fec": "2/3",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 9002,
+      "country": "",
+      "country_code": "",
+      "beam": "Europe",
+      "provider": "",
+      "package": "",
+      "encryption": "Videoguard",
+      "free_to_air": false,
+      "compression": "HEVC (H.265)",
+      "vpid": 513,
+      "audio": "643 / nar / 642 / eng / 682 / eng",
+      "nid": 2,
+      "tid": 2028,
+      "source_channel_id": 179323,
+      "source_transponder_id": 15284,
+      "updated": "2026-12-12",
+      "tp_id": "astra_28_2:12246:V:27500"
+    },
+    {
       "name": "U2MON",
       "type": "TV",
       "quality": "4K",
@@ -20067,6 +20098,37 @@
       "source_channel_id": 178546,
       "source_transponder_id": 15284,
       "updated": "2026-11-30",
+      "tp_id": "astra_28_2:12246:V:27500"
+    },
+    {
+      "name": "Ultra HD",
+      "type": "TV",
+      "quality": "UNKNOWN",
+      "satellite_group": "Astra 2E/2F/2G 28.2°E",
+      "spacecraft": "Astra 2G",
+      "position": "28.2E",
+      "frequency": 12246,
+      "polarization": "V",
+      "symbol_rate": 27500,
+      "fec": "2/3",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 9821,
+      "country": "",
+      "country_code": "",
+      "beam": "Europe",
+      "provider": "",
+      "package": "",
+      "encryption": "Videoguard",
+      "free_to_air": false,
+      "compression": "HEVC (H.265)",
+      "vpid": 512,
+      "audio": "640 / nar / 641 / eng / 681 / eng",
+      "nid": 2,
+      "tid": 2028,
+      "source_channel_id": 179324,
+      "source_transponder_id": 15284,
+      "updated": "2026-12-12",
       "tp_id": "astra_28_2:12246:V:27500"
     },
     {
@@ -20566,7 +20628,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Cinema Family",
+      "name": "SkyJumanjiHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20593,7 +20655,7 @@
       "tid": 2030,
       "source_channel_id": 134645,
       "source_transponder_id": 11724,
-      "updated": "2026-11-17",
+      "updated": "2026-12-12",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {

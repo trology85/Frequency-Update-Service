@@ -1,36 +1,231 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-11T19:05:44.897834+00:00",
+  "olusturma_zamani_utc": "2026-12-12T17:47:47.785071+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 974,
-    "yeni_kanal": 974,
+    "yeni_kanal": 964,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
+    "silinen_kanal": 10,
     "degisen_kanal": 8,
     "tur_degisen_kanal": 0,
     "onceki_tp": 93,
     "yeni_tp": 93,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "RIRE ET CHANSONS",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1913 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9168",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "TSF JAZZ",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1916 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9175",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "JAZZ RADIO",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1978 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9177",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NOVA",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1966 / eng",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9178",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "RADIO FG",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1967 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9179",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NOSTALGIE",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1970 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9181",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "NRJ",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1960 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9182",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "CHERIE FM",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1973 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9185",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "RADIO NOTRE DAME",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1942 / fra",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9194",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    },
+    {
+      "kanal_adi": "BEUR FM",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 29700,
+      "fec": "2/3",
+      "video_pid": "0",
+      "ses_pid": "1945 / fre",
+      "uydu": "Astra 1N",
+      "kalite": "",
+      "tur": "RADYO",
+      "sid": "9198",
+      "paket": "CanalSat France",
+      "tp_id": "astra_19_2:12285:V:29700",
+      "konum_id": "astra_19_2",
+      "konum_adi": "Astra 19.2°E",
+      "kapsama": "PE"
+    }
+  ],
   "degisen_kanallar": [
     {
       "anahtar": "astra_19_2|astra_19_2:11053:H:22000|sid:10390",
       "kanal_adi": "ARD-Test-R",
       "degisiklikler": {
         "video_pid": {
-          "onceki": "5401",
-          "yeni": "5411"
+          "onceki": "5411",
+          "yeni": "5401"
         },
         "ses_pid": {
-          "onceki": "5402 / deu",
-          "yeni": "5412 / deu"
+          "onceki": "5412 / deu",
+          "yeni": "5402 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11494:H:22000|sid:10304",
+      "kanal_adi": "Sudwest Fernsehen Rheinland-Pfalz",
+      "degisiklikler": {
+        "video_pid": {
+          "onceki": "5131",
+          "yeni": "5121"
+        },
+        "ses_pid": {
+          "onceki": "5132 / deu / 5133 / mis / 5137 / 5136 / deu",
+          "yeni": "5122 / deu / 5123 / mis / 5127 / 5126 / deu"
         }
       }
     },
@@ -39,8 +234,8 @@
       "kanal_adi": "Sky Nature",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "515 / deu / 516 / eng",
-          "yeni": "515 / deu"
+          "onceki": "515 / deu",
+          "yeni": "515 / deu / 516 / eng"
         }
       }
     },
@@ -49,8 +244,8 @@
       "kanal_adi": "Sky Sport Top Event",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "770 / 772",
-          "yeni": "770"
+          "onceki": "770",
+          "yeni": "770 / 772"
         }
       }
     },
@@ -59,18 +254,8 @@
       "kanal_adi": "Sky Atlantic",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "1283 / deu / 1284 / eng",
-          "yeni": "1283 / deu"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:112",
-      "kanal_adi": "Sky Documentaries",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "515 / deu",
-          "yeni": "515 / deu / 516 / eng"
+          "onceki": "1283 / deu",
+          "yeni": "1283 / deu / 1284 / eng"
         }
       }
     },
@@ -79,18 +264,8 @@
       "kanal_adi": "Sky Sport Golf",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "2050 / 2052",
-          "yeni": "2050"
-        }
-      }
-    },
-    {
-      "anahtar": "astra_19_2|astra_19_2:12032:H:27500|sid:143",
-      "kanal_adi": "Sky Sport Austria 1",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "3330 / 3332",
-          "yeni": "3330"
+          "onceki": "2050",
+          "yeni": "2050 / 2052"
         }
       }
     },
@@ -99,13 +274,37 @@
       "kanal_adi": "Sky Sport Bundesliga",
       "degisiklikler": {
         "ses_pid": {
-          "onceki": "258",
-          "yeni": "258 / 260"
+          "onceki": "258 / 260",
+          "yeni": "258"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12383:H:27500|sid:2028",
+      "kanal_adi": "AXN White",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2307 / deu / 2308 / eng",
+          "yeni": "2307 / deu"
         }
       }
     }
   ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "astra_19_2:12285:V:29700",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 34,
+          "yeni": 24
+        },
+        "radyo_sayisi": {
+          "onceki": 13,
+          "yeni": 3
+        }
+      }
+    }
+  ]
 }

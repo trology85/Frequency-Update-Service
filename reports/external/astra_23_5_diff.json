@@ -1,70 +1,45 @@
 {
   "uydu_id": "astra_23_5",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "olusturma_zamani_utc": "2026-12-11T19:06:07.120693+00:00",
+  "olusturma_zamani_utc": "2026-12-12T17:48:18.226333+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 658,
-    "yeni_kanal": 659,
+    "onceki_kanal": 659,
+    "yeni_kanal": 660,
     "eklenen_kanal": 1,
     "silinen_kanal": 0,
-    "degisen_kanal": 1,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 34,
     "yeni_tp": 34,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
   "eklenen_kanallar": [
     {
-      "kanal_adi": "Tring Comedy",
-      "frekans": 12441,
+      "kanal_adi": "DSNS Informed",
+      "frekans": 12285,
       "polarizasyon": "V",
       "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "1381",
-      "ses_pid": "1382 / alb",
-      "uydu": "Astra 3B",
+      "fec": "2/3",
+      "video_pid": "112",
+      "ses_pid": "113",
+      "uydu": "Astra 3C",
       "kalite": "SD",
       "tur": "TV",
-      "sid": "20138",
-      "paket": "m:SAT TV",
-      "tp_id": "astra_23_5:12441:V:30000",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "astra_23_5:12285:V:30000",
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "European"
+      "kapsama": "East"
     }
   ],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "astra_23_5|astra_23_5:12304:H:30000|sid:20179",
-      "kanal_adi": "Vision plus",
-      "degisiklikler": {
-        "kanal_adi": {
-          "onceki": "Filmbox Hits",
-          "yeni": "Vision plus"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "astra_23_5:12441:V:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 41,
-          "yeni": 42
-        },
-        "tv_sayisi": {
-          "onceki": 40,
-          "yeni": 41
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

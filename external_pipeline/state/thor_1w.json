@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-11T19:06:15.899846+00:00",
+  "generated_utc": "2026-12-12T17:48:30.444651+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "satellite": {
     "id": "thor_1w",
@@ -12,12 +12,12 @@
     "position": "0.8W"
   },
   "counts": {
-    "transponders": 66,
-    "channels": 867,
-    "tv": 763,
+    "transponders": 65,
+    "channels": 866,
+    "tv": 762,
     "radio": 104,
     "sd": 391,
-    "hd": 369,
+    "hd": 368,
     "uhd_4k": 0,
     "unknown_quality": 3
   },
@@ -567,27 +567,6 @@
       "tv_count": 7,
       "radio_count": 0,
       "source_transponder_id": 12252
-    },
-    {
-      "tp_id": "thor_1w:11477:V:16962",
-      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "spacecraft": "Thor 6",
-      "position": "0.8W",
-      "frequency": 11477,
-      "polarization": "V",
-      "transponder": "15105",
-      "beam": "K2",
-      "system": "DVB-S2",
-      "modulation": "16APSK",
-      "symbol_rate": 16962,
-      "fec": "3/5",
-      "network": "",
-      "nid": null,
-      "tid": 1,
-      "channel_count": 1,
-      "tv_count": 1,
-      "radio_count": 0,
-      "source_transponder_id": 15105
     },
     {
       "tp_id": "thor_1w:11688:H:1480",
@@ -9595,37 +9574,6 @@
       "tp_id": "thor_1w:11372:V:25000"
     },
     {
-      "name": "BTS Taiwan",
-      "type": "TV",
-      "quality": "HD",
-      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "spacecraft": "Thor 6",
-      "position": "0.8W",
-      "frequency": 11477,
-      "polarization": "V",
-      "symbol_rate": 16962,
-      "fec": "3/5",
-      "system": "DVB-S2",
-      "modulation": "16APSK",
-      "sid": 1,
-      "country": "",
-      "country_code": "",
-      "beam": "K2",
-      "provider": "",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 308,
-      "audio": "256",
-      "nid": null,
-      "tid": 1,
-      "source_channel_id": 172587,
-      "source_transponder_id": 15105,
-      "updated": "2026-11-12",
-      "tp_id": "thor_1w:11477:V:16962"
-    },
-    {
       "name": "Hona Baghdad",
       "type": "TV",
       "quality": "SD",
@@ -11659,8 +11607,8 @@
       "beam": "K1",
       "provider": "Digi TV",
       "package": "DIGI RO",
-      "encryption": "Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 5201,
       "audio": "5202 / rum,ron",
@@ -11668,7 +11616,7 @@
       "tid": 13,
       "source_channel_id": 151366,
       "source_transponder_id": 9523,
-      "updated": "2026-11-12",
+      "updated": "2026-12-12",
       "tp_id": "thor_1w:11824:H:30000"
     },
     {
@@ -11690,8 +11638,8 @@
       "beam": "K1",
       "provider": "Digi TV",
       "package": "DIGI RO",
-      "encryption": "Conax / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 5211,
       "audio": "5212 / rum,ron",
@@ -11699,7 +11647,7 @@
       "tid": 13,
       "source_channel_id": 151367,
       "source_transponder_id": 9523,
-      "updated": "2026-11-12",
+      "updated": "2026-12-12",
       "tp_id": "thor_1w:11824:H:30000"
     },
     {
@@ -26543,12 +26491,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1450,
-      "audio": "3550 / fin / 3000 / dut",
+      "audio": "3550 / fin",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153479,
       "source_transponder_id": 4014,
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26605,12 +26553,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1108,
-      "audio": "3028 / fin",
+      "audio": "3028 / fin / 4265 / eng",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153480,
       "source_transponder_id": 4014,
-      "updated": "2026-12-09",
+      "updated": "2026-12-12",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26636,12 +26584,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin",
+      "audio": "3534 / fin / 4547 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -26791,12 +26739,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin",
+      "audio": "4549 / fin / 4551 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {

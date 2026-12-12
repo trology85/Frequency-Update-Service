@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-07T12:46:21.151622+00:00",
+  "guncelleme_tarihi": "2026-12-12T17:48:06.837174+00:00",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "toplam_kanal": 152,
+  "toplam_kanal": 151,
   "toplam_tp": 25,
   "transponderler": [
     {
@@ -321,8 +321,8 @@
       "fec": "5/6",
       "uydu": "Azerspace",
       "kapsama": "Europe",
-      "kanal_sayisi": 23,
-      "tv_sayisi": 18,
+      "kanal_sayisi": 22,
+      "tv_sayisi": 17,
       "radyo_sayisi": 5,
       "konum_id": "azerspace_46",
       "konum_adi": "Azerspace-1 46.0°E"
@@ -1346,24 +1346,6 @@
       "konum_id": "azerspace_46",
       "konum_adi": "Azerspace-1 46.0°E",
       "kapsama": "CAsia"
-    },
-    {
-      "kanal_adi": "Equalympic TV",
-      "frekans": 11094,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "5/6",
-      "video_pid": "1380",
-      "ses_pid": "1381 / ukr",
-      "uydu": "Azerspace",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "38",
-      "paket": "Vector A.G",
-      "tp_id": "azerspace_46:11094:H:30000",
-      "konum_id": "azerspace_46",
-      "konum_adi": "Azerspace-1 46.0°E",
-      "kapsama": "Europe"
     },
     {
       "kanal_adi": "ESPN",

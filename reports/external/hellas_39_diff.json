@@ -1,26 +1,59 @@
 {
   "uydu_id": "hellas_39",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "olusturma_zamani_utc": "2026-12-11T19:05:55.866558+00:00",
+  "olusturma_zamani_utc": "2026-12-12T17:48:03.608625+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 597,
-    "yeni_kanal": 597,
+    "yeni_kanal": 596,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
+    "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 35,
     "yeni_tp": 35,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "7/8 TV",
+      "frekans": 12137,
+      "polarizasyon": "V",
+      "sembol_orani": 30000,
+      "fec": "3/4",
+      "video_pid": "1801",
+      "ses_pid": "1802 / bul",
+      "uydu": "HellasSat 3",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "208",
+      "paket": "A1 Bulgaria",
+      "tp_id": "hellas_39:12137:V:30000",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    }
+  ],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "hellas_39:12137:V:30000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 49,
+          "yeni": 48
+        },
+        "tv_sayisi": {
+          "onceki": 49,
+          "yeni": 48
+        }
+      }
+    }
+  ]
 }
