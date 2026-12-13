@@ -1,15 +1,15 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-12T17:48:34.552769+00:00",
+  "olusturma_zamani_utc": "2026-12-13T17:05:21.702437+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
     "onceki_kanal": 471,
     "yeni_kanal": 471,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 2,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
@@ -19,36 +19,7 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:12380:V:28000|sid:731",
-      "kanal_adi": "Mir (0h)",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "1220",
-          "yeni": "1313"
-        },
-        "ses_pid": {
-          "onceki": "2220 / rus",
-          "yeni": "1314 / rus"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:12380:V:28000|sid:732",
-      "kanal_adi": "Mir 24",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "1708",
-          "yeni": "1331"
-        },
-        "ses_pid": {
-          "onceki": "2780 / rus",
-          "yeni": "1332 / rus"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

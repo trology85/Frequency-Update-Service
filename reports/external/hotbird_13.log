@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-12T17:47:47.912993+00:00",
+  "run_utc": "2026-12-13T17:04:41.956831+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-12T17:47:49.966512+00:00",
+  "run_utc": "2026-12-13T17:04:43.862072+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1812828,
-      "frequency_rows": 183,
-      "channel_rows": 1483,
-      "advertised_records": 1588,
+      "bytes": 1785859,
+      "frequency_rows": 170,
+      "channel_rows": 1473,
+      "advertised_records": 1565,
       "block_markers": [],
       "raw_file": "raw/kingofsat/hotbird_13.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-12T17:47:54.643032+00:00",
+  "generated_utc": "2026-12-13T17:04:47.570197+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-12"
+      "source_updated": "2026-12-13"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-12T17:47:58.492192+00:00",
+  "run_utc": "2026-12-13T17:04:50.223852+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "019a40fbb81f0c2b902e48e646c5136175c03062d2f4b571796f766db616deef",
-      "current_hash": "17e70407329a7fb28c27882c6d0ea7a85232517624d685c757f5f908d39d3c79",
-      "changed": true,
+      "current_hash": "019a40fbb81f0c2b902e48e646c5136175c03062d2f4b571796f766db616deef",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 8
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false
