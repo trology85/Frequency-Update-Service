@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-12T17:48:34.436311+00:00",
+  "guncelleme_tarihi": "2026-12-14T18:38:58.114795+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "toplam_kanal": 475,
+  "toplam_kanal": 476,
   "toplam_tp": 24,
   "transponderler": [
     {
@@ -13,8 +13,8 @@
       "fec": "3/4",
       "uydu": "TurkmenAlem",
       "kapsama": "East",
-      "kanal_sayisi": 18,
-      "tv_sayisi": 18,
+      "kanal_sayisi": 19,
+      "tv_sayisi": 19,
       "radyo_sayisi": 0,
       "konum_id": "turkmenalem_52",
       "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E"
@@ -6066,6 +6066,24 @@
       "konum_id": "turkmenalem_52",
       "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
       "kapsama": "West"
+    },
+    {
+      "kanal_adi": "QC Test",
+      "frekans": 10762,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "3/4",
+      "video_pid": "201",
+      "ses_pid": "202 / eng",
+      "uydu": "TurkmenAlem",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "2",
+      "paket": "Wide Network Solutions",
+      "tp_id": "turkmenalem_52:10762:H:30000",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "East"
     },
     {
       "kanal_adi": "Radio Farda TV",

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-12T17:48:34.436311+00:00",
+  "generated_utc": "2026-12-14T18:38:58.114795+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -13,11 +13,11 @@
   },
   "counts": {
     "transponders": 24,
-    "channels": 475,
-    "tv": 469,
+    "channels": 476,
+    "tv": 470,
     "radio": 6,
     "sd": 218,
-    "hd": 249,
+    "hd": 250,
     "uhd_4k": 2,
     "unknown_quality": 0
   },
@@ -38,8 +38,8 @@
       "network": "Wide Network Solutions",
       "nid": 4478,
       "tid": 4478,
-      "channel_count": 18,
-      "tv_count": 18,
+      "channel_count": 19,
+      "tv_count": 19,
       "radio_count": 0,
       "source_transponder_id": 14052
     },
@@ -557,6 +557,37 @@
       "source_channel_id": 157773,
       "source_transponder_id": 14052,
       "updated": "2026-11-19",
+      "tp_id": "turkmenalem_52:10762:H:30000"
+    },
+    {
+      "name": "QC Test",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
+      "spacecraft": "TurkmenAlem",
+      "position": "52.0E",
+      "frequency": 10762,
+      "polarization": "H",
+      "symbol_rate": 30000,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "QPSK",
+      "sid": 2,
+      "country": "",
+      "country_code": "",
+      "beam": "East",
+      "provider": "Wide Network Solutions",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 201,
+      "audio": "202 / eng",
+      "nid": 4478,
+      "tid": 4478,
+      "source_channel_id": 179356,
+      "source_transponder_id": 14052,
+      "updated": "2026-12-13",
       "tp_id": "turkmenalem_52:10762:H:30000"
     },
     {

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-13T17:05:12.192096+00:00",
+  "run_utc": "2026-12-14T18:38:49.623755+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 99,
-      "channels": 909,
-      "raw_channel_rows": 909,
+      "channels": 910,
+      "raw_channel_rows": 910,
       "raw_file": "raw/satbeams/thor_1w.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-13T17:05:13.574370+00:00",
+  "run_utc": "2026-12-14T18:38:50.937476+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1325905,
+      "bytes": 1296762,
       "frequency_rows": 155,
-      "channel_rows": 1024,
-      "advertised_records": 1118,
+      "channel_rows": 999,
+      "advertised_records": 1097,
       "block_markers": [],
       "raw_file": "raw/kingofsat/thor_1w.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-13T17:05:16.277184+00:00",
+  "generated_utc": "2026-12-14T18:38:53.427218+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-12"
+      "source_updated": "2026-12-13"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-13T17:05:17.992448+00:00",
+  "run_utc": "2026-12-14T18:38:54.892494+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "c98937b3ae2322e3ecc28208738a6d05d21057a2912b32dbf680e5f81dcbb83a",
+      "candidate_hash": "d5d2044747b4819097cc133c3f6eab2ec44977f7351ea0c2d19eb7c6f5bb1450",
       "current_hash": "c98937b3ae2322e3ecc28208738a6d05d21057a2912b32dbf680e5f81dcbb83a",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 4
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

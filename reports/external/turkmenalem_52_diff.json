@@ -1,13 +1,13 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-13T17:05:21.702437+00:00",
+  "olusturma_zamani_utc": "2026-12-14T18:38:58.219034+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 471,
-    "yeni_kanal": 471,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 472,
+    "eklenen_kanal": 1,
     "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
@@ -15,12 +15,45 @@
     "yeni_tp": 24,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "QC Test",
+      "frekans": 10762,
+      "polarizasyon": "H",
+      "sembol_orani": 30000,
+      "fec": "3/4",
+      "video_pid": "201",
+      "ses_pid": "202 / eng",
+      "uydu": "TurkmenAlem",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "2",
+      "paket": "Wide Network Solutions",
+      "tp_id": "turkmenalem_52:10762:H:30000",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "East"
+    }
+  ],
   "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "turkmenalem_52:10762:H:30000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 18,
+          "yeni": 19
+        },
+        "tv_sayisi": {
+          "onceki": 18,
+          "yeni": 19
+        }
+      }
+    }
+  ]
 }
