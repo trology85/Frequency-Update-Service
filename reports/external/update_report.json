@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-14T18:38:15.132059+00:00",
+  "run_utc": "2026-12-15T22:42:54.975714+00:00",
   "ok": true,
   "successful": 9,
   "failed": 0,
@@ -89,7 +89,7 @@
       "errors": [],
       "channels": 790,
       "transponders": 57,
-      "changed": false,
+      "changed": true,
       "diff": "reports/external/astra_28_2_diff.json",
       "previous": "data/astra_28_2_previous.json",
       "output": "data/astra_28_2.json",

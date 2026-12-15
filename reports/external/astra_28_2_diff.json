@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-14T18:38:49.538559+00:00",
+  "olusturma_zamani_utc": "2026-12-15T22:43:46.326949+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 778,
     "yeni_kanal": 778,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 2,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
     "yeni_tp": 57,
@@ -19,7 +19,28 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6014",
+      "kanal_adi": "Sky Action HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sky Fast HD",
+          "yeni": "Sky Action HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6018",
+      "kanal_adi": "Sky Family HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "SkyJumanjiHD",
+          "yeni": "Sky Family HD"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

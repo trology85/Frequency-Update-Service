@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-14T18:38:58.114795+00:00",
+  "generated_utc": "2026-12-15T22:43:59.040808+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -4115,13 +4115,13 @@
       "encryption": "Conax",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 2850,
-      "audio": "2950 / tur",
+      "vpid": 1502,
+      "audio": "1503 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 166869,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
@@ -4146,13 +4146,13 @@
       "encryption": "Conax",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 3050,
-      "audio": "3150 / tur",
+      "vpid": 1504,
+      "audio": "1506 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 138627,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
@@ -4177,13 +4177,13 @@
       "encryption": "Conax",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 1801,
-      "audio": "1901 / tur",
+      "vpid": 1507,
+      "audio": "1508 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 138630,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
@@ -4208,13 +4208,13 @@
       "encryption": "Conax",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 1710,
-      "audio": "1810 / tur",
+      "vpid": 1509,
+      "audio": "1510 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 138632,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
@@ -4394,13 +4394,13 @@
       "encryption": "Panaccess",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 3054,
-      "audio": "3154 / tur",
+      "vpid": 1511,
+      "audio": "1512 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 178341,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
@@ -4456,13 +4456,13 @@
       "encryption": "Conax",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 108,
-      "audio": "205 / tur",
+      "vpid": 1516,
+      "audio": "1517 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 140640,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
@@ -4518,13 +4518,13 @@
       "encryption": "Conax",
       "free_to_air": false,
       "compression": "HEVC (H.265)",
-      "vpid": 4301,
-      "audio": "4401 / tur",
+      "vpid": 1514,
+      "audio": "1515 / tur",
       "nid": 115,
       "tid": 525,
       "source_channel_id": 140642,
       "source_transponder_id": 14080,
-      "updated": "2026-11-28",
+      "updated": "2026-12-14",
       "tp_id": "turkmenalem_52:10887:H:30000"
     },
     {
