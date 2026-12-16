@@ -1,13 +1,13 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-16T14:00:26.573097+00:00",
+  "olusturma_zamani_utc": "2026-12-16T22:31:38.892714+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 778,
-    "yeni_kanal": 778,
-    "eklenen_kanal": 1,
+    "yeni_kanal": 777,
+    "eklenen_kanal": 0,
     "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
@@ -15,43 +15,24 @@
     "yeni_tp": 57,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "Cúla4",
-      "frekans": 12362,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "615",
-      "ses_pid": "646 / eng",
-      "uydu": "Astra 2E",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "615",
-      "paket": "Sky Italia",
-      "tp_id": "astra_28_2:12362:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [
     {
-      "kanal_adi": "Cúla4 HD",
-      "frekans": 12362,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
+      "kanal_adi": "Crime+Inv+1",
+      "frekans": 11082,
+      "polarizasyon": "H",
+      "sembol_orani": 23000,
       "fec": "2/3",
-      "video_pid": "516",
-      "ses_pid": "646 / eng",
-      "uydu": "Astra 2E",
-      "kalite": "HD",
+      "video_pid": "2288",
+      "ses_pid": "2291 / nar / 2289 / eng",
+      "uydu": "Astra 2G",
+      "kalite": "SD",
       "tur": "TV",
-      "sid": "6861",
+      "sid": "50380",
       "paket": "Sky UK",
-      "tp_id": "astra_28_2:12362:V:27500",
+      "tp_id": "astra_28_2:11082:H:23000",
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "Europe"
@@ -60,5 +41,19 @@
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "astra_28_2:11082:H:23000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 24,
+          "yeni": 23
+        },
+        "tv_sayisi": {
+          "onceki": 24,
+          "yeni": 23
+        }
+      }
+    }
+  ]
 }

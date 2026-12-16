@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_23_5",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "olusturma_zamani_utc": "2026-12-16T14:00:21.289457+00:00",
+  "olusturma_zamani_utc": "2026-12-16T22:31:34.083744+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
     "onceki_kanal": 660,
     "yeni_kanal": 660,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 1,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 34,
     "yeni_tp": 34,
@@ -19,18 +19,7 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "astra_23_5|astra_23_5:12363:V:29500|sid:4938",
-      "kanal_adi": "Patria",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "5908 / slo,slk",
-          "yeni": "1727 / slo,slk"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

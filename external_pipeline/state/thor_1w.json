@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-16T14:00:33.857994+00:00",
+  "generated_utc": "2026-12-16T22:31:44.275275+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-16"
   },
   "satellite": {
     "id": "thor_1w",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 65,
-    "channels": 884,
-    "tv": 777,
+    "channels": 885,
+    "tv": 778,
     "radio": 107,
-    "sd": 406,
+    "sd": 407,
     "hd": 368,
     "uhd_4k": 0,
     "unknown_quality": 3
@@ -731,8 +731,8 @@
       "network": "M7 Group",
       "nid": 1536,
       "tid": 711,
-      "channel_count": 24,
-      "tv_count": 24,
+      "channel_count": 25,
+      "tv_count": 25,
       "radio_count": 0,
       "source_transponder_id": 11660
     },
@@ -12703,6 +12703,37 @@
       "source_transponder_id": 6502,
       "updated": "2026-11-10",
       "tp_id": "thor_1w:11900:H:28000"
+    },
+    {
+      "name": "Film4",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "spacecraft": "Thor 6",
+      "position": "0.8W",
+      "frequency": 11919,
+      "polarization": "V",
+      "symbol_rate": 28000,
+      "fec": "7/8",
+      "system": "DVB-S",
+      "modulation": "QPSK",
+      "sid": 31101,
+      "country": "",
+      "country_code": "",
+      "beam": "K2",
+      "provider": "M7 Group",
+      "package": "",
+      "encryption": "Conax / Cryptoworks / Irdeto / Nagravision",
+      "free_to_air": false,
+      "compression": "MPEG-2",
+      "vpid": 101,
+      "audio": "110 / hun",
+      "nid": 1536,
+      "tid": 711,
+      "source_channel_id": 179456,
+      "source_transponder_id": 11660,
+      "updated": "2026-12-16",
+      "tp_id": "thor_1w:11919:V:28000"
     },
     {
       "name": "Cartoon Network Central & Eastern Europe",
@@ -26832,12 +26863,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 2602,
-      "audio": "2603 / slo,slk",
+      "audio": "2603 / slo,slk / 2604",
       "nid": 187,
       "tid": 2809,
       "source_channel_id": 161596,
       "source_transponder_id": 13795,
-      "updated": "2026-11-10",
+      "updated": "2026-12-16",
       "tp_id": "thor_1w:12456:V:30000"
     },
     {

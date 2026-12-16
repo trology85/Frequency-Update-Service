@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-16T14:00:37.696371+00:00",
+  "generated_utc": "2026-12-16T22:31:47.724500+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -8837,7 +8837,7 @@
       "tp_id": "turkmenalem_52:11382:V:27500"
     },
     {
-      "name": "Balochistan TV",
+      "name": "Balochistan",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
@@ -8864,7 +8864,7 @@
       "tid": 12478,
       "source_channel_id": 171385,
       "source_transponder_id": 14973,
-      "updated": "2026-11-26",
+      "updated": "2026-12-16",
       "tp_id": "turkmenalem_52:11382:V:27500"
     },
     {

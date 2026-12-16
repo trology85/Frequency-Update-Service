@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-16T14:00:26.417620+00:00",
+  "guncelleme_tarihi": "2026-12-16T22:31:38.760324+00:00",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "toplam_kanal": 790,
+  "toplam_kanal": 789,
   "toplam_tp": 57,
   "transponderler": [
     {
@@ -97,8 +97,8 @@
       "fec": "2/3",
       "uydu": "Astra 2G",
       "kapsama": "Europe",
-      "kanal_sayisi": 24,
-      "tv_sayisi": 24,
+      "kanal_sayisi": 23,
+      "tv_sayisi": 23,
       "radyo_sayisi": 0,
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E"
@@ -4021,24 +4021,6 @@
       "kalite": "SD",
       "tur": "TV",
       "sid": "50377",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:11082:H:23000",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
-      "kanal_adi": "Crime+Inv+1",
-      "frekans": 11082,
-      "polarizasyon": "H",
-      "sembol_orani": 23000,
-      "fec": "2/3",
-      "video_pid": "2288",
-      "ses_pid": "2291 / nar / 2289 / eng",
-      "uydu": "Astra 2G",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "50380",
       "paket": "Sky UK",
       "tp_id": "astra_28_2:11082:H:23000",
       "konum_id": "astra_28_2",
