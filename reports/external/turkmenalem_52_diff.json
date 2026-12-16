@@ -1,15 +1,15 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-15T22:43:59.161357+00:00",
+  "olusturma_zamani_utc": "2026-12-16T14:00:37.819107+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
     "onceki_kanal": 472,
     "yeni_kanal": 472,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 7,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
@@ -19,106 +19,7 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:900",
-      "kanal_adi": "Zor TV",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "2850",
-          "yeni": "1502"
-        },
-        "ses_pid": {
-          "onceki": "2950 / tur",
-          "yeni": "1503 / tur"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:901",
-      "kanal_adi": "Milliy TV",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "3050",
-          "yeni": "1504"
-        },
-        "ses_pid": {
-          "onceki": "3150 / tur",
-          "yeni": "1506 / tur"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:902",
-      "kanal_adi": "Sevimli TV",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "1801",
-          "yeni": "1507"
-        },
-        "ses_pid": {
-          "onceki": "1901 / tur",
-          "yeni": "1508 / tur"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:903",
-      "kanal_adi": "Dasturxon TV",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "1710",
-          "yeni": "1509"
-        },
-        "ses_pid": {
-          "onceki": "1810 / tur",
-          "yeni": "1510 / tur"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:911",
-      "kanal_adi": "Service-911",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "3054",
-          "yeni": "1511"
-        },
-        "ses_pid": {
-          "onceki": "3154 / tur",
-          "yeni": "1512 / tur"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:913",
-      "kanal_adi": "Dream Türk",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "108",
-          "yeni": "1516"
-        },
-        "ses_pid": {
-          "onceki": "205 / tur",
-          "yeni": "1517 / tur"
-        }
-      }
-    },
-    {
-      "anahtar": "turkmenalem_52|turkmenalem_52:10887:H:30000|sid:915",
-      "kanal_adi": "TV8 Int Türkiye",
-      "degisiklikler": {
-        "video_pid": {
-          "onceki": "4301",
-          "yeni": "1514"
-        },
-        "ses_pid": {
-          "onceki": "4401 / tur",
-          "yeni": "1515 / tur"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

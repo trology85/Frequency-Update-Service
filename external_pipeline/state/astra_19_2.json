@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-15T22:43:04.088357+00:00",
+  "generated_utc": "2026-12-16T13:59:50.077565+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -359,7 +359,7 @@
       "source_transponder_id": 9875
     },
     {
-      "tp_id": "astra_19_2:11009:V:23500",
+      "tp_id": "astra_19_2:11009:V:22000",
       "satellite_group": "Astra 19.2°E",
       "spacecraft": "Astra 1P",
       "position": "19.2E",
@@ -369,7 +369,7 @@
       "beam": "PE2",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "network": "SES Astra",
       "nid": 1,
@@ -800,7 +800,7 @@
       "source_transponder_id": 1251
     },
     {
-      "tp_id": "astra_19_2:11406:V:22000",
+      "tp_id": "astra_19_2:11406:V:23500",
       "satellite_group": "Astra 19.2°E",
       "spacecraft": "Astra 1P",
       "position": "19.2E",
@@ -810,7 +810,7 @@
       "beam": "PE2",
       "system": "DVB-S",
       "modulation": "QPSK",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "network": "MoviStar+",
       "nid": 1,
@@ -1619,7 +1619,7 @@
       "source_transponder_id": 11613
     },
     {
-      "tp_id": "astra_19_2:12344:H:27500",
+      "tp_id": "astra_19_2:12344:H:30000",
       "satellite_group": "Astra 19.2°E",
       "spacecraft": "Astra 1P",
       "position": "19.2E",
@@ -1629,7 +1629,7 @@
       "beam": "PE2",
       "system": "DVB-S2",
       "modulation": "QPSK",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "network": "Sky Germany",
       "nid": 1,
@@ -2430,8 +2430,8 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 164,
       "audio": "96 / spa / 97 / 98 / 99 / 123 / 126",
@@ -2439,7 +2439,7 @@
       "tid": 1052,
       "source_channel_id": 163558,
       "source_transponder_id": 14602,
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:10758:V:22000"
     },
     {
@@ -2461,8 +2461,8 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 165,
       "audio": "100 / spa / 101 / 102 / 103 / 106 / 107",
@@ -2470,7 +2470,7 @@
       "tid": 1052,
       "source_channel_id": 168498,
       "source_transponder_id": 14602,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:10758:V:22000"
     },
     {
@@ -7163,7 +7163,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7183,7 +7183,7 @@
       "source_channel_id": 160156,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Neox",
@@ -7194,7 +7194,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7214,7 +7214,7 @@
       "source_channel_id": 162441,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Nova España",
@@ -7225,7 +7225,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7245,7 +7245,7 @@
       "source_channel_id": 162450,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Atreseries",
@@ -7256,7 +7256,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7276,7 +7276,7 @@
       "source_channel_id": 162445,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "La Sexta",
@@ -7287,7 +7287,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7307,7 +7307,7 @@
       "source_channel_id": 162447,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Mega España",
@@ -7318,7 +7318,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7338,7 +7338,7 @@
       "source_channel_id": 162444,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Telecinco",
@@ -7349,7 +7349,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7369,7 +7369,7 @@
       "source_channel_id": 176150,
       "source_transponder_id": 14495,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "FDF (Factoría de Ficción)",
@@ -7380,7 +7380,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7400,7 +7400,7 @@
       "source_channel_id": 162442,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Boing Spain",
@@ -7411,7 +7411,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7431,7 +7431,7 @@
       "source_channel_id": 162448,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Cuatro",
@@ -7442,7 +7442,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7462,7 +7462,7 @@
       "source_channel_id": 162446,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Divinity",
@@ -7473,7 +7473,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7493,7 +7493,7 @@
       "source_channel_id": 162449,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Energy España",
@@ -7504,7 +7504,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7524,7 +7524,7 @@
       "source_channel_id": 162443,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Be Mad",
@@ -7535,7 +7535,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7555,7 +7555,7 @@
       "source_channel_id": 162451,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "Real Madrid TV Español",
@@ -7566,7 +7566,7 @@
       "position": "19.2E",
       "frequency": 11009,
       "polarization": "V",
-      "symbol_rate": 23500,
+      "symbol_rate": 22000,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -7586,7 +7586,7 @@
       "source_channel_id": 162452,
       "source_transponder_id": 14495,
       "updated": "2026-12-01",
-      "tp_id": "astra_19_2:11009:V:23500"
+      "tp_id": "astra_19_2:11009:V:22000"
     },
     {
       "name": "M+ESTRENOS",
@@ -8199,13 +8199,13 @@
       "encryption": "",
       "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 5441,
-      "audio": "5442 / deu",
+      "vpid": 5401,
+      "audio": "5402 / deu",
       "nid": 1,
       "tid": 1039,
       "source_channel_id": 176113,
       "source_transponder_id": 1330,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11053:H:22000"
     },
     {
@@ -8230,13 +8230,13 @@
       "encryption": "",
       "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 5431,
-      "audio": "5432 / deu / 5436 / deu / 5437 / 5442 / mis",
+      "vpid": 5401,
+      "audio": "5402 / deu / 5406 / deu / 5407 / 5412 / mis",
       "nid": 1,
       "tid": 1039,
       "source_channel_id": 176114,
       "source_transponder_id": 1330,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11053:H:22000"
     },
     {
@@ -10069,7 +10069,7 @@
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
-      "name": "TEST TP 42",
+      "name": "TEST STAR",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10091,12 +10091,12 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 164,
-      "audio": "96 / spa",
+      "audio": "96 / spa / 97 / eng",
       "nid": 1,
       "tid": 1042,
       "source_channel_id": 159325,
       "source_transponder_id": 1316,
-      "updated": "2026-12-10",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
@@ -10286,7 +10286,7 @@
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
-      "name": "M+ VAMOS 2",
+      "name": "TEST DISNEY CH",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10308,16 +10308,16 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 4050,
-      "audio": "4051 / spa / 4052 / 4053 / 4054 / 4055 / 4056",
+      "audio": "4051 / spa / 4052 / eng",
       "nid": 1,
       "tid": 1042,
       "source_channel_id": 158293,
       "source_transponder_id": 1316,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
-      "name": "Movistar Liga de Campeones",
+      "name": "TEST M+ORIG",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10339,12 +10339,12 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 4090,
-      "audio": "4091 / spa / 4092 / 000,qaa,qad / 4193 / 4194 / und / 4195 / 4196",
+      "audio": "4091 / spa / 4092 / 000,qaa,qad",
       "nid": 1,
       "tid": 1042,
       "source_channel_id": 114263,
       "source_transponder_id": 1316,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
@@ -10472,7 +10472,7 @@
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
-      "name": "Movistar Plus",
+      "name": "TEST AXN",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -10494,12 +10494,12 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 173,
-      "audio": "130 / spa / 131 / 133 / 134 / 135 / 138",
+      "audio": "130 / spa / 131",
       "nid": 1,
       "tid": 1042,
       "source_channel_id": 158295,
       "source_transponder_id": 1316,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11097:V:22000"
     },
     {
@@ -11061,7 +11061,7 @@
       "tp_id": "astra_19_2:11127:V:22000"
     },
     {
-      "name": "OLD CANAL SUR A.",
+      "name": "TEST M+ACC",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -11079,16 +11079,16 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 166,
-      "audio": "104 / spa",
+      "audio": "104 / spa / 105",
       "nid": 1,
       "tid": 1046,
       "source_channel_id": 158301,
       "source_transponder_id": 1317,
-      "updated": "2026-12-03",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
@@ -11371,7 +11371,7 @@
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
-      "name": "#Vamos",
+      "name": "TEST M+ DRAMA",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -11393,16 +11393,16 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 168,
-      "audio": "112 / spa / 113 / 114 / 115 / 118 / 119",
+      "audio": "112 / spa / 113",
       "nid": 1,
       "tid": 1046,
       "source_channel_id": 126715,
       "source_transponder_id": 1317,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
-      "name": "M+VAMOS",
+      "name": "TEST M+ DRAMA DUPLIC",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -11424,12 +11424,12 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 168,
-      "audio": "112 / spa / 113 / 114 / 115 / 118 / 119",
+      "audio": "112 / spa / 113",
       "nid": 1,
       "tid": 1046,
       "source_channel_id": 158410,
       "source_transponder_id": 1317,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
@@ -11464,7 +11464,7 @@
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
-      "name": "OLD 24 HORAS",
+      "name": "TEST LA 2",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -11482,20 +11482,20 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 173,
-      "audio": "132 / spa",
+      "audio": "132 / spa / 133",
       "nid": 1,
       "tid": 1046,
       "source_channel_id": 15426,
       "source_transponder_id": 1317,
-      "updated": "2026-12-10",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
-      "name": "M+DEPORTES 2",
+      "name": "TEST M+COMED",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -11517,12 +11517,12 @@
       "free_to_air": false,
       "compression": "MPEG-2",
       "vpid": 172,
-      "audio": "128 / spa / 129 / 130 / 131",
+      "audio": "128 / spa / 129",
       "nid": 1,
       "tid": 1046,
       "source_channel_id": 158299,
       "source_transponder_id": 1317,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11156:V:22000"
     },
     {
@@ -14944,7 +14944,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -14964,7 +14964,7 @@
       "source_channel_id": 177490,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ VAMOS 3",
@@ -14975,7 +14975,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -14995,7 +14995,7 @@
       "source_channel_id": 177491,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ Originales",
@@ -15006,7 +15006,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15026,7 +15026,7 @@
       "source_channel_id": 177492,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "AXN",
@@ -15037,7 +15037,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15057,7 +15057,7 @@
       "source_channel_id": 177493,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "ARAGON TV INT",
@@ -15068,7 +15068,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15088,7 +15088,7 @@
       "source_channel_id": 177494,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "LA 2",
@@ -15099,7 +15099,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15119,7 +15119,7 @@
       "source_channel_id": 177495,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "STAR Channel",
@@ -15130,7 +15130,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15150,7 +15150,7 @@
       "source_channel_id": 177496,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ DRAMA",
@@ -15161,7 +15161,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15181,7 +15181,7 @@
       "source_channel_id": 177497,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "Disney Channel",
@@ -15192,7 +15192,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15212,7 +15212,7 @@
       "source_channel_id": 177498,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ ACCIÓN",
@@ -15223,7 +15223,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15243,7 +15243,7 @@
       "source_channel_id": 177488,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "NAT GEO WILD",
@@ -15254,7 +15254,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15274,7 +15274,7 @@
       "source_channel_id": 177499,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "IBERALIA TV",
@@ -15285,7 +15285,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15305,7 +15305,7 @@
       "source_channel_id": 177500,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ COMEDIA",
@@ -15316,7 +15316,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15336,7 +15336,7 @@
       "source_channel_id": 177502,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ Documentales",
@@ -15347,7 +15347,7 @@
       "position": "19.2E",
       "frequency": 11406,
       "polarization": "V",
-      "symbol_rate": 22000,
+      "symbol_rate": 23500,
       "fec": "5/6",
       "system": "DVB-S",
       "modulation": "QPSK",
@@ -15367,7 +15367,7 @@
       "source_channel_id": 177508,
       "source_transponder_id": 15225,
       "updated": "2026-12-10",
-      "tp_id": "astra_19_2:11406:V:22000"
+      "tp_id": "astra_19_2:11406:V:23500"
     },
     {
       "name": "M+ GOLF HD",
@@ -15574,8 +15574,8 @@
       "beam": "PE2",
       "provider": "MoviStar+",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 167,
       "audio": "108 / spa / 109 / 000,qaa,qad",
@@ -15583,7 +15583,7 @@
       "tid": 1016,
       "source_channel_id": 177510,
       "source_transponder_id": 15226,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11436:V:22000"
     },
     {
@@ -19515,12 +19515,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1535,
-      "audio": "1539 / deu",
+      "audio": "1539 / deu / 1540 / eng",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154044,
       "source_transponder_id": 1364,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -19577,12 +19577,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu / 516 / eng",
+      "audio": "515 / deu",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154045,
       "source_transponder_id": 1364,
-      "updated": "2026-12-12",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -21747,12 +21747,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3327,
-      "audio": "3330 / 3332",
+      "audio": "3330",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152418,
       "source_transponder_id": 1369,
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -21778,12 +21778,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3839,
-      "audio": "3842",
+      "audio": "3842 / 3844",
       "nid": 133,
       "tid": 4,
       "source_channel_id": 152417,
       "source_transponder_id": 1369,
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:12032:H:27500"
     },
     {
@@ -26910,7 +26910,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -26930,7 +26930,7 @@
       "source_channel_id": 161329,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "Eurosport 1 Austria",
@@ -26941,7 +26941,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -26961,7 +26961,7 @@
       "source_channel_id": 161369,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "DMAX",
@@ -26972,7 +26972,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -26992,7 +26992,7 @@
       "source_channel_id": 161373,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "DMAX HD Austria",
@@ -27003,7 +27003,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27023,7 +27023,7 @@
       "source_channel_id": 161286,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "TELE 5",
@@ -27034,7 +27034,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27054,7 +27054,7 @@
       "source_channel_id": 161393,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "TELE 5 Austria",
@@ -27065,7 +27065,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27085,7 +27085,7 @@
       "source_channel_id": 161394,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "TLC",
@@ -27096,7 +27096,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27116,7 +27116,7 @@
       "source_channel_id": 161370,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "TLC AUSTRIA",
@@ -27127,7 +27127,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27147,7 +27147,7 @@
       "source_channel_id": 161371,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "HGTV",
@@ -27158,7 +27158,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27178,7 +27178,7 @@
       "source_channel_id": 161372,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "CNN International",
@@ -27189,7 +27189,7 @@
       "position": "19.2E",
       "frequency": 12344,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 30000,
       "fec": "9/10",
       "system": "DVB-S2",
       "modulation": "QPSK",
@@ -27209,7 +27209,7 @@
       "source_channel_id": 170250,
       "source_transponder_id": 14504,
       "updated": "2026-11-19",
-      "tp_id": "astra_19_2:12344:H:27500"
+      "tp_id": "astra_19_2:12344:H:30000"
     },
     {
       "name": "AUDIO PRIMO",
@@ -30901,7 +30901,7 @@
       "tp_id": "astra_19_2:12611:V:22000"
     },
     {
-      "name": "Telegold",
+      "name": "TELEGOLD ALT",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 19.2°E",
@@ -30928,7 +30928,7 @@
       "tid": 1113,
       "source_channel_id": 154666,
       "source_transponder_id": 1351,
-      "updated": "2026-11-19",
+      "updated": "2026-12-15",
       "tp_id": "astra_19_2:12633:H:22000"
     },
     {

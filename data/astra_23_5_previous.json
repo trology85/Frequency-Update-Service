@@ -1,9 +1,9 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-11T19:06:07.026750+00:00",
+  "guncelleme_tarihi": "2026-12-12T17:48:18.088177+00:00",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "toplam_kanal": 665,
-  "toplam_tp": 34,
+  "toplam_kanal": 666,
+  "toplam_tp": 35,
   "transponderler": [
     {
       "tp_id": "astra_23_5:11479:V:7200",
@@ -267,6 +267,20 @@
       "kapsama": "PanEuropean",
       "kanal_sayisi": 15,
       "tv_sayisi": 15,
+      "radyo_sayisi": 0,
+      "konum_id": "astra_23_5",
+      "konum_adi": "Astra 3B/3C 23.5°E"
+    },
+    {
+      "tp_id": "astra_23_5:12285:V:30000",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 30000,
+      "fec": "2/3",
+      "uydu": "Astra 3C",
+      "kapsama": "East",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
       "radyo_sayisi": 0,
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E"
@@ -3488,6 +3502,24 @@
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
       "kapsama": "European"
+    },
+    {
+      "kanal_adi": "DSNS Informed",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 30000,
+      "fec": "2/3",
+      "video_pid": "112",
+      "ses_pid": "113",
+      "uydu": "Astra 3C",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "astra_23_5:12285:V:30000",
+      "konum_id": "astra_23_5",
+      "konum_adi": "Astra 3B/3C 23.5°E",
+      "kapsama": "East"
     },
     {
       "kanal_adi": "DTV",

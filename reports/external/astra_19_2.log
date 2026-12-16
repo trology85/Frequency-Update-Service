@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-15T22:42:55.091201+00:00",
+  "run_utc": "2026-12-16T13:59:42.224427+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-15T22:42:57.318175+00:00",
+  "run_utc": "2026-12-16T13:59:43.611866+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1361030,
-      "frequency_rows": 138,
+      "bytes": 1362411,
+      "frequency_rows": 139,
       "channel_rows": 1072,
-      "advertised_records": 1117,
+      "advertised_records": 1118,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_19_2.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-15T22:43:01.678459+00:00",
+  "generated_utc": "2026-12-16T13:59:47.550804+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-15T22:43:04.209867+00:00",
+  "run_utc": "2026-12-16T13:59:50.204242+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,12 +124,12 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "f8ac4e435bf7585dceb6e902c8efbc2beb8cd000debc10a4fcd3516b9e28f289",
-      "current_hash": "f269376a96d7e10ca5a83e8f64b8409d3796fbe915e197b7406ea14eec82cf1c",
+      "candidate_hash": "55da58aa1c2db7dc8c9f362d336a9be57f2e3f329dcb3c26b95693c8bb5e7d4c",
+      "current_hash": "f8ac4e435bf7585dceb6e902c8efbc2beb8cd000debc10a4fcd3516b9e28f289",
       "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 59
+      "updated": 57
     }
   ]
 }
