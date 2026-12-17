@@ -1,14 +1,14 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-16T22:31:38.892714+00:00",
+  "olusturma_zamani_utc": "2026-12-17T09:20:47.894111+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 778,
-    "yeni_kanal": 777,
-    "eklenen_kanal": 0,
-    "silinen_kanal": 1,
+    "onceki_kanal": 777,
+    "yeni_kanal": 774,
+    "eklenen_kanal": 1,
+    "silinen_kanal": 4,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
@@ -17,22 +17,95 @@
     "silinen_tp": 0,
     "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "Cúla4",
+      "frekans": 12362,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "516",
+      "ses_pid": "646 / eng",
+      "uydu": "Astra 2E",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "6861",
+      "paket": "Sky Italia",
+      "tp_id": "astra_28_2:12362:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
+    }
+  ],
   "silinen_kanallar": [
     {
-      "kanal_adi": "Crime+Inv+1",
-      "frekans": 11082,
+      "kanal_adi": "Comedy Central UK +1",
+      "frekans": 11141,
       "polarizasyon": "H",
       "sembol_orani": 23000,
       "fec": "2/3",
-      "video_pid": "2288",
-      "ses_pid": "2291 / nar / 2289 / eng",
+      "video_pid": "2328",
+      "ses_pid": "2330 / nar / 2329 / eng",
       "uydu": "Astra 2G",
       "kalite": "SD",
       "tur": "TV",
-      "sid": "50380",
+      "sid": "51083",
       "paket": "Sky UK",
-      "tp_id": "astra_28_2:11082:H:23000",
+      "tp_id": "astra_28_2:11141:H:23000",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
+    },
+    {
+      "kanal_adi": "Nickelodeon+1",
+      "frekans": 11141,
+      "polarizasyon": "H",
+      "sembol_orani": 23000,
+      "fec": "2/3",
+      "video_pid": "2336",
+      "ses_pid": "2339 / nar / 2337 / eng",
+      "uydu": "Astra 2G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "51085",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:11141:H:23000",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
+    },
+    {
+      "kanal_adi": "Nick Jr+1",
+      "frekans": 11141,
+      "polarizasyon": "H",
+      "sembol_orani": 23000,
+      "fec": "2/3",
+      "video_pid": "2308",
+      "ses_pid": "2310 / nar / 2309 / eng",
+      "uydu": "Astra 2G",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "51090",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:11141:H:23000",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
+    },
+    {
+      "kanal_adi": "Cúla4",
+      "frekans": 12362,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "615",
+      "ses_pid": "646 / eng",
+      "uydu": "Astra 2E",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "615",
+      "paket": "Sky Italia",
+      "tp_id": "astra_28_2:12362:V:27500",
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "Europe"
@@ -43,15 +116,15 @@
   "silinen_transponderler": [],
   "degisen_transponderler": [
     {
-      "anahtar": "astra_28_2:11082:H:23000",
+      "anahtar": "astra_28_2:11141:H:23000",
       "degisiklikler": {
         "kanal_sayisi": {
-          "onceki": 24,
-          "yeni": 23
+          "onceki": 10,
+          "yeni": 7
         },
         "tv_sayisi": {
-          "onceki": 24,
-          "yeni": 23
+          "onceki": 10,
+          "yeni": 7
         }
       }
     }

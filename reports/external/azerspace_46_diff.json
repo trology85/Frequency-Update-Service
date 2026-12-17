@@ -1,13 +1,13 @@
 {
   "uydu_id": "azerspace_46",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "olusturma_zamani_utc": "2026-12-16T22:31:24.696699+00:00",
+  "olusturma_zamani_utc": "2026-12-17T09:20:32.661409+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 144,
+    "onceki_kanal": 145,
     "yeni_kanal": 145,
-    "eklenen_kanal": 1,
+    "eklenen_kanal": 0,
     "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
@@ -15,45 +15,12 @@
     "yeni_tp": 25,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "ATV Plus",
-      "frekans": 11094,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "5/6",
-      "video_pid": "1250",
-      "ses_pid": "1251",
-      "uydu": "Azerspace",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "25",
-      "paket": "Vector A.G",
-      "tp_id": "azerspace_46:11094:H:30000",
-      "konum_id": "azerspace_46",
-      "konum_adi": "Azerspace-1 46.0°E",
-      "kapsama": "Europe"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "azerspace_46:11094:H:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 22,
-          "yeni": 23
-        },
-        "tv_sayisi": {
-          "onceki": 17,
-          "yeni": 18
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

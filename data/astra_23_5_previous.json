@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-12T17:48:18.088177+00:00",
+  "guncelleme_tarihi": "2026-12-16T14:00:21.145407+00:00",
   "uydu_adi": "Astra 3B/3C 23.5°E",
   "toplam_kanal": 666,
   "toplam_tp": 35,
@@ -7542,7 +7542,7 @@
       "sembol_orani": 29500,
       "fec": "3/4",
       "video_pid": "0",
-      "ses_pid": "5908 / slo,slk",
+      "ses_pid": "1727 / slo,slk",
       "uydu": "Astra 3B",
       "kalite": "",
       "tur": "RADYO",

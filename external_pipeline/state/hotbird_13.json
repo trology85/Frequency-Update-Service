@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-16T22:31:16.872491+00:00",
+  "generated_utc": "2026-12-17T09:20:24.024690+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
@@ -35183,8 +35183,8 @@
       "beam": "SouthEast",
       "provider": "Vivacom",
       "package": "Vivacom",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-2",
       "vpid": 44,
       "audio": "45 / bul",
@@ -35192,7 +35192,7 @@
       "tid": 9600,
       "source_channel_id": 153730,
       "source_transponder_id": 14452,
-      "updated": "2026-11-14",
+      "updated": "2026-12-16",
       "tp_id": "hotbird_13:12635:V:30000"
     },
     {
