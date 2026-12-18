@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-16T22:31:44.275275+00:00",
+  "guncelleme_tarihi": "2026-12-18T09:13:39.718408+00:00",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "toplam_kanal": 885,
+  "toplam_kanal": 886,
   "toplam_tp": 65,
   "transponderler": [
     {
@@ -391,8 +391,8 @@
       "fec": "7/8",
       "uydu": "Thor 6",
       "kapsama": "K2",
-      "kanal_sayisi": 23,
-      "tv_sayisi": 23,
+      "kanal_sayisi": 24,
+      "tv_sayisi": 24,
       "radyo_sayisi": 0,
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
@@ -5002,6 +5002,24 @@
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "kapsama": "T1Nordic"
+    },
+    {
+      "kanal_adi": "Galaxy4",
+      "frekans": 11727,
+      "polarizasyon": "V",
+      "sembol_orani": 28000,
+      "fec": "7/8",
+      "video_pid": "101",
+      "ses_pid": "110 / hun",
+      "uydu": "Thor 6",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "30101",
+      "paket": "M7 Group",
+      "tp_id": "thor_1w:11727:V:28000",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "K2"
     },
     {
       "kanal_adi": "Galaxy4",
@@ -16692,7 +16710,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "1445",
-      "ses_pid": "3534 / fin / 4547 / dut",
+      "ses_pid": "3534 / fin / 4545 / dut",
       "uydu": "Thor 7",
       "kalite": "HD",
       "tur": "TV",
@@ -16710,7 +16728,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "1445",
-      "ses_pid": "4549 / fin / 4551 / dut",
+      "ses_pid": "4549 / fin / 4550 / dut",
       "uydu": "Thor 7",
       "kalite": "HD",
       "tur": "TV",

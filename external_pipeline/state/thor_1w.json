@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-16T22:31:44.275275+00:00",
+  "generated_utc": "2026-12-18T09:13:39.718408+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-17"
   },
   "satellite": {
     "id": "thor_1w",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 65,
-    "channels": 885,
-    "tv": 778,
+    "channels": 886,
+    "tv": 779,
     "radio": 107,
-    "sd": 407,
+    "sd": 408,
     "hd": 368,
     "uhd_4k": 0,
     "unknown_quality": 3
@@ -605,8 +605,8 @@
       "network": "M7 Group",
       "nid": 1536,
       "tid": 701,
-      "channel_count": 23,
-      "tv_count": 23,
+      "channel_count": 24,
+      "tv_count": 24,
       "radio_count": 0,
       "source_transponder_id": 7034
     },
@@ -9603,6 +9603,37 @@
       "source_transponder_id": 4033,
       "updated": "2022-12-15",
       "tp_id": "thor_1w:11688:H:1480"
+    },
+    {
+      "name": "Galaxy4",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "spacecraft": "Thor 6",
+      "position": "0.8W",
+      "frequency": 11727,
+      "polarization": "V",
+      "symbol_rate": 28000,
+      "fec": "7/8",
+      "system": "DVB-S",
+      "modulation": "QPSK",
+      "sid": 30101,
+      "country": "",
+      "country_code": "",
+      "beam": "K2",
+      "provider": "M7 Group",
+      "package": "",
+      "encryption": "Conax / Cryptoworks / Irdeto / Nagravision",
+      "free_to_air": false,
+      "compression": "MPEG-2",
+      "vpid": 101,
+      "audio": "110 / hun",
+      "nid": 1536,
+      "tid": 701,
+      "source_channel_id": 179499,
+      "source_transponder_id": 7034,
+      "updated": "2026-12-17",
+      "tp_id": "thor_1w:11727:V:28000"
     },
     {
       "name": "HirTV",
@@ -27173,12 +27204,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin / 4547 / dut",
+      "audio": "3534 / fin / 4545 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-14",
+      "updated": "2026-12-17",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -27328,12 +27359,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin / 4551 / dut",
+      "audio": "4549 / fin / 4550 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-14",
+      "updated": "2026-12-17",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {

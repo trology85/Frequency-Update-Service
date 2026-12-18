@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-16T14:00:33.857994+00:00",
+  "guncelleme_tarihi": "2026-12-16T22:31:44.275275+00:00",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "toplam_kanal": 884,
+  "toplam_kanal": 885,
   "toplam_tp": 65,
   "transponderler": [
     {
@@ -475,8 +475,8 @@
       "fec": "7/8",
       "uydu": "Thor 6",
       "kapsama": "K2",
-      "kanal_sayisi": 24,
-      "tv_sayisi": 24,
+      "kanal_sayisi": 25,
+      "tv_sayisi": 25,
       "radyo_sayisi": 0,
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
@@ -4660,6 +4660,24 @@
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "kapsama": "K1"
+    },
+    {
+      "kanal_adi": "Film4",
+      "frekans": 11919,
+      "polarizasyon": "V",
+      "sembol_orani": 28000,
+      "fec": "7/8",
+      "video_pid": "101",
+      "ses_pid": "110 / hun",
+      "uydu": "Thor 6",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "31101",
+      "paket": "M7 Group",
+      "tp_id": "thor_1w:11919:V:28000",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "K2"
     },
     {
       "kanal_adi": "FilmBox+ Comedy",
@@ -11580,7 +11598,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "2602",
-      "ses_pid": "2603 / slo,slk",
+      "ses_pid": "2603 / slo,slk / 2604",
       "uydu": "Thor 6",
       "kalite": "HD",
       "tur": "TV",

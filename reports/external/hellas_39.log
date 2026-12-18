@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-17T19:33:36.633149+00:00",
+  "run_utc": "2026-12-18T09:13:08.330995+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-17T19:33:38.519792+00:00",
+  "run_utc": "2026-12-18T09:13:09.747838+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 853758,
+      "bytes": 853896,
       "frequency_rows": 138,
       "channel_rows": 604,
       "advertised_records": 711,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-17T19:33:41.095816+00:00",
+  "generated_utc": "2026-12-18T09:13:11.855332+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-17T19:33:42.178779+00:00",
+  "run_utc": "2026-12-18T09:13:13.115809+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "4f7672ae572ca52cd8458a2c25ef7776308e1eefab0e0487d4e7b80b4e3881ef",
+      "candidate_hash": "44e7ceef8dc320682aa4418e7a1ba414bd1c9b5cda47c57758822a3367f07fe9",
       "current_hash": "4f7672ae572ca52cd8458a2c25ef7776308e1eefab0e0487d4e7b80b4e3881ef",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 2
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

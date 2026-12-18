@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-17T19:33:42.308203+00:00",
+  "run_utc": "2026-12-18T09:13:13.253988+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 34,
-      "channels": 162,
-      "raw_channel_rows": 162,
+      "transponders": 35,
+      "channels": 163,
+      "raw_channel_rows": 163,
       "raw_file": "raw/satbeams/azerspace_46.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-17T19:33:43.889492+00:00",
+  "run_utc": "2026-12-18T09:13:14.468678+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
       "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
-      "bytes": 341963,
+      "bytes": 341541,
       "frequency_rows": 108,
       "channel_rows": 180,
       "advertised_records": 254,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-17T19:33:45.759018+00:00",
+  "generated_utc": "2026-12-18T09:13:16.019963+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-17T19:33:46.262409+00:00",
+  "run_utc": "2026-12-18T09:13:16.575702+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "80bd83d142e6d8563001d9935e68c2a0a9250752dfae8b35836dd98d16647277",
+      "candidate_hash": "6af76f61c01d629196ff1306b8b0f069d0e35c8ba76edef0c3e773b4d4b7461c",
       "current_hash": "80bd83d142e6d8563001d9935e68c2a0a9250752dfae8b35836dd98d16647277",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 1
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

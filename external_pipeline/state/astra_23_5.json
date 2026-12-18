@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-17T09:20:42.835230+00:00",
+  "generated_utc": "2026-12-18T09:13:27.617586+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=23E",
@@ -12713,8 +12713,8 @@
       "beam": "European",
       "provider": "M7 Group",
       "package": "SkyLink",
-      "encryption": "Cryptoworks / Irdeto 2 / Viaccess 5.0",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1110,
       "audio": "1120 / cze / 1121 / 000,qaa,qad / 1122 / cze / 1123 / cze",
@@ -12722,7 +12722,7 @@
       "tid": 3233,
       "source_channel_id": 101516,
       "source_transponder_id": 11681,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12343:H:29900"
     },
     {
@@ -12744,8 +12744,8 @@
       "beam": "European",
       "provider": "M7 Group",
       "package": "SkyLink",
-      "encryption": "Cryptoworks / Irdeto 2 / Viaccess 5.0",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1210,
       "audio": "1220 / cze / 1221 / 000,qaa,qad / 1222 / cze / 1223 / cze",
@@ -12753,7 +12753,7 @@
       "tid": 3233,
       "source_channel_id": 101524,
       "source_transponder_id": 11681,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12343:H:29900"
     },
     {
@@ -12899,8 +12899,8 @@
       "beam": "European",
       "provider": "M7 Group",
       "package": "SkyLink",
-      "encryption": "Cryptoworks / Irdeto 2 / Viaccess 5.0",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1110,
       "audio": "1120 / cze / 1121 / 000,qaa,qad / 1122 / cze / 1123 / cze",
@@ -12908,7 +12908,7 @@
       "tid": 3233,
       "source_channel_id": 101520,
       "source_transponder_id": 11681,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12343:H:29900"
     },
     {
@@ -12930,8 +12930,8 @@
       "beam": "European",
       "provider": "M7 Group",
       "package": "SkyLink",
-      "encryption": "Cryptoworks / Irdeto 2 / Viaccess 5.0",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1110,
       "audio": "1120 / cze / 1121 / 000,qaa,qad / 1122 / cze / 1123 / cze",
@@ -12939,7 +12939,7 @@
       "tid": 3233,
       "source_channel_id": 101519,
       "source_transponder_id": 11681,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12343:H:29900"
     },
     {
@@ -12992,8 +12992,8 @@
       "beam": "European",
       "provider": "M7 Group",
       "package": "SkyLink",
-      "encryption": "Conax / Cryptoworks / Irdeto / Viaccess",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1110,
       "audio": "1120 / cze / 1121 / 000,qaa,qad / 1122 / cze / 1123 / cze",
@@ -13001,7 +13001,7 @@
       "tid": 3233,
       "source_channel_id": 168299,
       "source_transponder_id": 11681,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12343:H:29900"
     },
     {
@@ -13054,8 +13054,8 @@
       "beam": "European",
       "provider": "M7 Group",
       "package": "SkyLink",
-      "encryption": "Conax / Cryptoworks / Irdeto 2 / Viaccess",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1110,
       "audio": "1120 / cze / 1121 / 000,qaa,qad / 1122 / cze / 1123 / cze",
@@ -13063,7 +13063,7 @@
       "tid": 3233,
       "source_channel_id": 168300,
       "source_transponder_id": 11681,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12343:H:29900"
     },
     {
@@ -17084,8 +17084,8 @@
       "beam": "European",
       "provider": "m:SAT TV",
       "package": "MTS (Telekom Srbija)",
-      "encryption": "Conax / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 2281,
       "audio": "2282 / rum,ron",
@@ -17093,7 +17093,7 @@
       "tid": 3237,
       "source_channel_id": 148512,
       "source_transponder_id": 13031,
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "tp_id": "astra_23_5:12422:H:30000"
     },
     {
