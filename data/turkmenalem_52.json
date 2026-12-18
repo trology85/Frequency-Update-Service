@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-16T22:31:47.724500+00:00",
+  "guncelleme_tarihi": "2026-12-18T19:32:54.458496+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "toplam_kanal": 476,
+  "toplam_kanal": 477,
   "toplam_tp": 24,
   "transponderler": [
     {
@@ -97,8 +97,8 @@
       "fec": "2/3",
       "uydu": "TurkmenAlem",
       "kapsama": "East",
-      "kanal_sayisi": 22,
-      "tv_sayisi": 22,
+      "kanal_sayisi": 23,
+      "tv_sayisi": 23,
       "radyo_sayisi": 0,
       "konum_id": "turkmenalem_52",
       "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E"
@@ -6855,6 +6855,24 @@
       "sid": "140",
       "paket": "IRIB",
       "tp_id": "turkmenalem_52:11205:H:2500",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "East"
+    },
+    {
+      "kanal_adi": "Salam Radio Watandar",
+      "frekans": 10887,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "5601",
+      "ses_pid": "5602",
+      "uydu": "TurkmenAlem",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "56",
+      "paket": "Wide Network Solutions",
+      "tp_id": "turkmenalem_52:10887:V:27500",
       "konum_id": "turkmenalem_52",
       "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
       "kapsama": "East"

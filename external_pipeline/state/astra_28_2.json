@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-17T09:20:47.761832+00:00",
+  "generated_utc": "2026-12-18T19:32:44.513725+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-18"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -20628,7 +20628,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Cinema Thriller",
+      "name": "Sky Bourne HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20655,7 +20655,7 @@
       "tid": 2030,
       "source_channel_id": 134048,
       "source_transponder_id": 11724,
-      "updated": "2026-11-17",
+      "updated": "2026-12-18",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {

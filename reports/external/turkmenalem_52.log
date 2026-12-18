@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-18T09:13:40.026320+00:00",
+  "run_utc": "2026-12-18T19:32:50.461609+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 26,
-      "channels": 478,
-      "raw_channel_rows": 478,
+      "channels": 479,
+      "raw_channel_rows": 479,
       "raw_file": "raw/satbeams/turkmenalem_52.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-18T09:13:41.283822+00:00",
+  "run_utc": "2026-12-18T19:32:52.189708+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 488970,
+      "bytes": 488711,
       "frequency_rows": 65,
       "channel_rows": 371,
       "advertised_records": 418,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-18T09:13:42.775063+00:00",
+  "generated_utc": "2026-12-18T19:32:54.085860+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,10 +68,10 @@
       "id": "turkmenalem_52",
       "ok": true,
       "transponders": 24,
-      "channels": 476,
-      "tv": 470,
+      "channels": 477,
+      "tv": 471,
       "radio": 6,
-      "sd": 218,
+      "sd": 219,
       "hd": 250,
       "uhd_4k": 2,
       "unknown_quality": 0,
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-18T09:13:43.533092+00:00",
+  "run_utc": "2026-12-18T19:32:54.519824+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -114,23 +114,23 @@
       "errors": [],
       "warnings": [],
       "transponders": 24,
-      "channels": 476,
-      "tv": 470,
+      "channels": 477,
+      "tv": 471,
       "radio": 6,
-      "sd": 218,
+      "sd": 219,
       "hd": 250,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "370c34e167ab8c0b1d6d6d66e4c9a860133836423c5c1474443154330c2d02e7",
+      "candidate_hash": "96b4207454f73bab4f7b4b9f5ae0dcf8037564996973c452a5dec0aa5d095dc2",
       "current_hash": "370c34e167ab8c0b1d6d6d66e4c9a860133836423c5c1474443154330c2d02e7",
-      "changed": false,
-      "added": 0,
+      "changed": true,
+      "added": 1,
       "removed": 0,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

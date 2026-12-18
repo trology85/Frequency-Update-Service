@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-18T09:13:16.505011+00:00",
+  "generated_utc": "2026-12-18T19:32:29.157157+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=46E",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-18"
   },
   "satellite": {
     "id": "azerspace_46",
@@ -3484,14 +3484,14 @@
       "package": "",
       "encryption": "",
       "free_to_air": true,
-      "compression": "MPEG-4 AVC (H.264)",
+      "compression": "HEVC (H.265)",
       "vpid": 1250,
       "audio": "1251",
       "nid": null,
       "tid": null,
       "source_channel_id": 179443,
       "source_transponder_id": 11895,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tp_id": "azerspace_46:11094:H:30000"
     },
     {

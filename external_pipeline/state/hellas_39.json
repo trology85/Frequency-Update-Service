@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-18T09:13:13.016589+00:00",
+  "generated_utc": "2026-12-18T19:32:25.281276+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-18"
   },
   "satellite": {
     "id": "hellas_39",
@@ -16526,8 +16526,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "BISS",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3110,
       "audio": "3112 / gre,ell / 3113 / gre,ell",
@@ -16535,7 +16535,7 @@
       "tid": 105,
       "source_channel_id": 114373,
       "source_transponder_id": 12687,
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {
@@ -16557,8 +16557,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "BISS",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3210,
       "audio": "3212 / gre,ell",
@@ -16566,7 +16566,7 @@
       "tid": 105,
       "source_channel_id": 114374,
       "source_transponder_id": 12687,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {
@@ -16619,8 +16619,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "BISS",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 3410,
       "audio": "3412 / gre,ell",
@@ -16628,7 +16628,7 @@
       "tid": 105,
       "source_channel_id": 114376,
       "source_transponder_id": 12687,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {
