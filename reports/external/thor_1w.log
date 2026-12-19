@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:44.699032+00:00",
+  "run_utc": "2026-12-19T08:57:01.815451+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-18T19:32:46.393935+00:00",
+  "run_utc": "2026-12-19T08:57:03.223330+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1322639,
+      "bytes": 1324571,
       "frequency_rows": 155,
-      "channel_rows": 1020,
-      "advertised_records": 1117,
+      "channel_rows": 1021,
+      "advertised_records": 1118,
       "block_markers": [],
       "raw_file": "raw/kingofsat/thor_1w.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-18T19:32:49.166029+00:00",
+  "generated_utc": "2026-12-19T08:57:06.697963+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-16"
+      "source_updated": "2026-12-18"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:50.358363+00:00",
+  "run_utc": "2026-12-19T08:57:08.966902+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "ee118582bcad903508eaa1f2d23cc790c00004d0be56776aa9c56450ec79a9cf",
+      "candidate_hash": "67c43a9b70af35fdfc5812f6fb3a1abc503f195fb78befafcd1e8ea69c7e52d0",
       "current_hash": "ee118582bcad903508eaa1f2d23cc790c00004d0be56776aa9c56450ec79a9cf",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 2
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

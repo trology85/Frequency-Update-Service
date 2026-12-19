@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:25.637442+00:00",
+  "run_utc": "2026-12-19T08:56:41.654210+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-18T19:32:27.223500+00:00",
+  "run_utc": "2026-12-19T08:56:43.037445+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
       "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
-      "bytes": 342277,
+      "bytes": 343060,
       "frequency_rows": 108,
-      "channel_rows": 180,
-      "advertised_records": 254,
+      "channel_rows": 181,
+      "advertised_records": 255,
       "block_markers": [],
       "raw_file": "raw/kingofsat/azerspace_46.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-18T19:32:28.881356+00:00",
+  "generated_utc": "2026-12-19T08:56:44.700087+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-12"
+      "source_updated": "2026-12-18"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:29.206322+00:00",
+  "run_utc": "2026-12-19T08:56:45.258923+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "ca766f5d706602bd34687db86d8634de8a0ca0feb22c9d5a516997e4e1043011",
-      "current_hash": "6af76f61c01d629196ff1306b8b0f069d0e35c8ba76edef0c3e773b4d4b7461c",
-      "changed": true,
+      "current_hash": "ca766f5d706602bd34687db86d8634de8a0ca0feb22c9d5a516997e4e1043011",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 1
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

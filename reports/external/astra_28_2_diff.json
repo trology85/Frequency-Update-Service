@@ -1,7 +1,7 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-18T19:32:44.618239+00:00",
+  "olusturma_zamani_utc": "2026-12-19T08:57:01.693407+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
@@ -9,7 +9,7 @@
     "yeni_kanal": 774,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 1,
+    "degisen_kanal": 3,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
     "yeni_tp": 57,
@@ -21,12 +21,32 @@
   "silinen_kanallar": [],
   "degisen_kanallar": [
     {
-      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6062",
-      "kanal_adi": "Sky Bourne HD",
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:3816",
+      "kanal_adi": "SkyHallmark+HD",
       "degisiklikler": {
         "kanal_adi": {
-          "onceki": "Sky Cinema Thriller",
-          "yeni": "Sky Bourne HD"
+          "onceki": "Sky Cinema Drama & Romance HD",
+          "yeni": "SkyHallmark+HD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:3817",
+      "kanal_adi": "MockingjayHD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sky Cinema Sci-Fi & Horror HD",
+          "yeni": "MockingjayHD"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6018",
+      "kanal_adi": "Spider-Man HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sky Family HD",
+          "yeni": "Spider-Man HD"
         }
       }
     }

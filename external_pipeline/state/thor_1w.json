@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-18T09:13:39.718408+00:00",
+  "generated_utc": "2026-12-19T08:57:08.849276+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=359E",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-18"
   },
   "satellite": {
     "id": "thor_1w",
@@ -27204,12 +27204,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "3534 / fin / 4545 / dut",
+      "audio": "3534 / fin / 4547 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 153482,
       "source_transponder_id": 4014,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {
@@ -27359,12 +27359,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1445,
-      "audio": "4549 / fin / 4550 / dut",
+      "audio": "4549 / fin / 4551 / dut",
       "nid": 70,
       "tid": 80,
       "source_channel_id": 169506,
       "source_transponder_id": 4014,
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tp_id": "thor_1w:12476:H:30000"
     },
     {

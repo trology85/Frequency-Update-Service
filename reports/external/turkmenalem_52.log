@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:50.461609+00:00",
+  "run_utc": "2026-12-19T08:57:09.155486+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-18T19:32:52.189708+00:00",
+  "run_utc": "2026-12-19T08:57:10.529772+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 488711,
+      "bytes": 489555,
       "frequency_rows": 65,
-      "channel_rows": 371,
-      "advertised_records": 418,
+      "channel_rows": 372,
+      "advertised_records": 419,
       "block_markers": [],
       "raw_file": "raw/kingofsat/turkmenalem_52.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-18T19:32:54.085860+00:00",
+  "generated_utc": "2026-12-19T08:57:12.040078+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-16"
+      "source_updated": "2026-12-18"
     }
   ]
 }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:54.519824+00:00",
+  "run_utc": "2026-12-19T08:57:12.800376+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,12 +124,12 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "96b4207454f73bab4f7b4b9f5ae0dcf8037564996973c452a5dec0aa5d095dc2",
-      "current_hash": "370c34e167ab8c0b1d6d6d66e4c9a860133836423c5c1474443154330c2d02e7",
+      "candidate_hash": "89dc8cc2d333690ea7ae07a27e21648704461d10ac99c3a38ec08170946169c1",
+      "current_hash": "96b4207454f73bab4f7b4b9f5ae0dcf8037564996973c452a5dec0aa5d095dc2",
       "changed": true,
-      "added": 1,
+      "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 1
     }
   ]
 }

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:12.282913+00:00",
+  "run_utc": "2026-12-19T08:56:25.570924+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 3,
-      "transponders": 110,
-      "channels": 1374,
-      "raw_channel_rows": 1374,
+      "transponders": 111,
+      "channels": 1375,
+      "raw_channel_rows": 1375,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-18T19:32:14.691107+00:00",
+  "run_utc": "2026-12-19T08:56:27.614568+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1790930,
+      "bytes": 1789260,
       "frequency_rows": 171,
       "channel_rows": 1473,
       "advertised_records": 1566,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-18T19:32:18.614714+00:00",
+  "generated_utc": "2026-12-19T08:56:32.717354+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-18T19:32:20.681149+00:00",
+  "run_utc": "2026-12-19T08:56:36.387653+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -124,13 +124,13 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "cbf103689a068d2d0cede71074f46b3538467131eb5babd64a658462a0b085a2",
+      "candidate_hash": "937ca4caadede32400bdf8477384909a083909162c8a0d613e5b0bc15120b6c0",
       "current_hash": "cbf103689a068d2d0cede71074f46b3538467131eb5babd64a658462a0b085a2",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 42
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
