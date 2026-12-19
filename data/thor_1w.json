@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-19T08:57:08.849276+00:00",
+  "guncelleme_tarihi": "2026-12-19T19:01:54.284831+00:00",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "toplam_kanal": 886,
+  "toplam_kanal": 888,
   "toplam_tp": 65,
   "transponderler": [
     {
@@ -307,8 +307,8 @@
       "fec": "3/4",
       "uydu": "Thor 5",
       "kapsama": "T1Nordic",
-      "kanal_sayisi": 11,
-      "tv_sayisi": 11,
+      "kanal_sayisi": 12,
+      "tv_sayisi": 12,
       "radyo_sayisi": 0,
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
@@ -629,8 +629,8 @@
       "fec": "3/4",
       "uydu": "Thor 7",
       "kapsama": "CEE",
-      "kanal_sayisi": 24,
-      "tv_sayisi": 24,
+      "kanal_sayisi": 25,
+      "tv_sayisi": 25,
       "radyo_sayisi": 0,
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W"
@@ -4588,6 +4588,24 @@
       "konum_id": "thor_1w",
       "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
       "kapsama": "K2"
+    },
+    {
+      "kanal_adi": "Film+ CZE",
+      "frekans": 12149,
+      "polarizasyon": "V",
+      "sembol_orani": 30000,
+      "fec": "3/4",
+      "video_pid": "1501",
+      "ses_pid": "1511 / cze / 1512 / cze",
+      "uydu": "Thor 7",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "31406",
+      "paket": "M7 Group",
+      "tp_id": "thor_1w:12149:V:30000",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "CEE"
     },
     {
       "kanal_adi": "Film+ CZE SVT",
@@ -15588,6 +15606,24 @@
       "kapsama": "T1Nordic"
     },
     {
+      "kanal_adi": "V film premiere HD",
+      "frekans": 11309,
+      "polarizasyon": "V",
+      "sembol_orani": 25000,
+      "fec": "3/4",
+      "video_pid": "1227",
+      "ses_pid": "3223 / swe / 4052 / dan / 4053 / fin / 4111 / nor",
+      "uydu": "Thor 5",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "17053",
+      "paket": "Allente",
+      "tp_id": "thor_1w:11309:V:25000",
+      "konum_id": "thor_1w",
+      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
+      "kapsama": "T1Nordic"
+    },
+    {
       "kanal_adi": "V Series",
       "frekans": 11372,
       "polarizasyon": "V",
@@ -16746,7 +16782,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "1450",
-      "ses_pid": "3550 / fin / 3000 / dut",
+      "ses_pid": "3550 / fin",
       "uydu": "Thor 7",
       "kalite": "HD",
       "tur": "TV",

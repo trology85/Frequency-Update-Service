@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-19T08:56:56.622670+00:00",
+  "run_utc": "2026-12-19T19:01:41.463595+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-19T08:56:58.015294+00:00",
+  "run_utc": "2026-12-19T19:01:43.014254+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-28.2E",
       "title": "Astra 2E / Astra 2F / Astra 2G (28.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 844850,
+      "bytes": 889364,
       "frequency_rows": 142,
-      "channel_rows": 576,
-      "advertised_records": 672,
+      "channel_rows": 577,
+      "advertised_records": 673,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_28_2.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-19T08:57:00.347538+00:00",
+  "generated_utc": "2026-12-19T19:01:45.468776+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-19T08:57:01.649132+00:00",
+  "run_utc": "2026-12-19T19:01:46.492735+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "a27ff3ca54e7aa07b4410b0eb8368d48257d36ef95cf707c44eb52d4229c72cf",
-      "current_hash": "9ba46a7efce34658f0f2dc9726a788585d059bb3ef127862efe5ee4a6f2f02e9",
-      "changed": true,
+      "current_hash": "a27ff3ca54e7aa07b4410b0eb8368d48257d36ef95cf707c44eb52d4229c72cf",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 3
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

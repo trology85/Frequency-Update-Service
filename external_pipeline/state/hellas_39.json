@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-19T08:56:41.404193+00:00",
+  "generated_utc": "2026-12-19T19:01:25.266282+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
@@ -16526,8 +16526,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 3110,
       "audio": "3112 / gre,ell / 3113 / gre,ell",
@@ -16535,7 +16535,7 @@
       "tid": 105,
       "source_channel_id": 114373,
       "source_transponder_id": 12687,
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {

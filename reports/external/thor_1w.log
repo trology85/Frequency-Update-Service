@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-19T08:57:01.815451+00:00",
+  "run_utc": "2026-12-19T19:01:46.638820+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 99,
-      "channels": 929,
-      "raw_channel_rows": 929,
+      "channels": 931,
+      "raw_channel_rows": 931,
       "raw_file": "raw/satbeams/thor_1w.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-19T08:57:03.223330+00:00",
+  "run_utc": "2026-12-19T19:01:48.215309+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-0.8W",
       "title": "Intelsat 10-02 / Thor 5 / Thor 6 / Thor 7 (0.8°W) -  - Frekanslar - KingOfSat",
-      "bytes": 1324571,
+      "bytes": 1326374,
       "frequency_rows": 155,
       "channel_rows": 1021,
       "advertised_records": 1118,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-19T08:57:06.697963+00:00",
+  "generated_utc": "2026-12-19T19:01:52.790381+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,11 +68,11 @@
       "id": "thor_1w",
       "ok": true,
       "transponders": 65,
-      "channels": 886,
-      "tv": 779,
+      "channels": 888,
+      "tv": 781,
       "radio": 107,
-      "sd": 408,
-      "hd": 368,
+      "sd": 409,
+      "hd": 369,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "candidate": "candidate/satbeams/thor_1w.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-19T08:57:08.966902+00:00",
+  "run_utc": "2026-12-19T19:01:54.410877+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,22 +114,22 @@
       "errors": [],
       "warnings": [],
       "transponders": 65,
-      "channels": 886,
-      "tv": 779,
+      "channels": 888,
+      "tv": 781,
       "radio": 107,
-      "sd": 408,
-      "hd": 368,
+      "sd": 409,
+      "hd": 369,
       "uhd_4k": 0,
       "unknown_quality": 3,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "67c43a9b70af35fdfc5812f6fb3a1abc503f195fb78befafcd1e8ea69c7e52d0",
-      "current_hash": "ee118582bcad903508eaa1f2d23cc790c00004d0be56776aa9c56450ec79a9cf",
+      "candidate_hash": "900ee231a6a7f454ce5a06f6f540116f8115fcb4b9cba3a8c4a1705d6e09d2d4",
+      "current_hash": "67c43a9b70af35fdfc5812f6fb3a1abc503f195fb78befafcd1e8ea69c7e52d0",
       "changed": true,
-      "added": 0,
+      "added": 2,
       "removed": 0,
-      "updated": 2
+      "updated": 1
     }
   ]
 }
