@@ -1,101 +1,26 @@
 {
   "uydu_id": "thor_1w",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-  "olusturma_zamani_utc": "2026-12-19T19:01:54.473739+00:00",
+  "olusturma_zamani_utc": "2026-12-20T09:07:13.272076+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 886,
+    "onceki_kanal": 888,
     "yeni_kanal": 888,
-    "eklenen_kanal": 2,
+    "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 1,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 65,
     "yeni_tp": 65,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 2
+    "degisen_tp": 0
   },
-  "eklenen_kanallar": [
-    {
-      "kanal_adi": "V film premiere HD",
-      "frekans": 11309,
-      "polarizasyon": "V",
-      "sembol_orani": 25000,
-      "fec": "3/4",
-      "video_pid": "1227",
-      "ses_pid": "3223 / swe / 4052 / dan / 4053 / fin / 4111 / nor",
-      "uydu": "Thor 5",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "17053",
-      "paket": "Allente",
-      "tp_id": "thor_1w:11309:V:25000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "T1Nordic"
-    },
-    {
-      "kanal_adi": "Film+ CZE",
-      "frekans": 12149,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "1501",
-      "ses_pid": "1511 / cze / 1512 / cze",
-      "uydu": "Thor 7",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "31406",
-      "paket": "M7 Group",
-      "tp_id": "thor_1w:12149:V:30000",
-      "konum_id": "thor_1w",
-      "konum_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "kapsama": "CEE"
-    }
-  ],
+  "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "thor_1w|thor_1w:12476:H:30000|sid:7430",
-      "kanal_adi": "YLE TV 1",
-      "degisiklikler": {
-        "ses_pid": {
-          "onceki": "3550 / fin / 3000 / dut",
-          "yeni": "3550 / fin"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "thor_1w:11309:V:25000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 11,
-          "yeni": 12
-        },
-        "tv_sayisi": {
-          "onceki": 11,
-          "yeni": 12
-        }
-      }
-    },
-    {
-      "anahtar": "thor_1w:12149:V:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 24,
-          "yeni": 25
-        },
-        "tv_sayisi": {
-          "onceki": 24,
-          "yeni": 25
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

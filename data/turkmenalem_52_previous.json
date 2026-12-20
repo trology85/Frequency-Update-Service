@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-18T19:32:54.458496+00:00",
+  "guncelleme_tarihi": "2026-12-19T08:57:12.712791+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
   "toplam_kanal": 477,
   "toplam_tp": 24,
@@ -6860,7 +6860,7 @@
       "kapsama": "East"
     },
     {
-      "kanal_adi": "Salam Radio Watandar",
+      "kanal_adi": "Salam Watandar Radio",
       "frekans": 10887,
       "polarizasyon": "V",
       "sembol_orani": 27500,

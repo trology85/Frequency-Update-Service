@@ -1,15 +1,15 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-19T19:02:00.933495+00:00",
+  "olusturma_zamani_utc": "2026-12-20T09:07:44.814206+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 473,
     "yeni_kanal": 473,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 1,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
@@ -19,7 +19,18 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:11382:V:27500|sid:11",
+      "kanal_adi": "Balochistan TV",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Balochistan",
+          "yeni": "Balochistan TV"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []
