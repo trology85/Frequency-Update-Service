@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-20T09:05:06.064214+00:00",
+  "run_utc": "2026-12-20T19:06:19.995451+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 92,
-      "channels": 1053,
-      "raw_channel_rows": 1053,
+      "transponders": 93,
+      "channels": 1067,
+      "raw_channel_rows": 1067,
       "raw_file": "raw/satbeams/eutelsat_16.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-20T09:05:07.748548+00:00",
+  "run_utc": "2026-12-20T19:06:21.932975+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-16E",
       "title": "Eutelsat 16D (16°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1131308,
+      "bytes": 1139514,
       "frequency_rows": 209,
       "channel_rows": 835,
       "advertised_records": 994,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-20T09:05:46.468924+00:00",
+  "generated_utc": "2026-12-20T19:06:24.676092+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,11 +68,11 @@
       "id": "eutelsat_16",
       "ok": true,
       "transponders": 62,
-      "channels": 999,
-      "tv": 836,
-      "radio": 163,
-      "sd": 563,
-      "hd": 256,
+      "channels": 1012,
+      "tv": 841,
+      "radio": 171,
+      "sd": 566,
+      "hd": 258,
       "uhd_4k": 17,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/eutelsat_16.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-20T09:05:47.292655+00:00",
+  "run_utc": "2026-12-20T19:06:25.578372+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -114,23 +114,23 @@
       "errors": [],
       "warnings": [],
       "transponders": 62,
-      "channels": 999,
-      "tv": 836,
-      "radio": 163,
-      "sd": 563,
-      "hd": 256,
+      "channels": 1012,
+      "tv": 841,
+      "radio": 171,
+      "sd": 566,
+      "hd": 258,
       "uhd_4k": 17,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "bfa1ff86af35b7bf6b6a9fdafca2b44b5a4e0e89dfd25c5dda4584b29ef72697",
+      "candidate_hash": "56c860dcb07f3bd13bbe8edc55e0ab8b8b10b9848c263db6ba250926b5868cc5",
       "current_hash": "bfa1ff86af35b7bf6b6a9fdafca2b44b5a4e0e89dfd25c5dda4584b29ef72697",
-      "changed": false,
-      "added": 0,
-      "removed": 0,
-      "updated": 0
+      "changed": true,
+      "added": 14,
+      "removed": 1,
+      "updated": 32
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
