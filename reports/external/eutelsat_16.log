@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-21T10:11:44.845625+00:00",
+  "run_utc": "2026-12-21T22:26:04.968723+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 93,
-      "channels": 1067,
-      "raw_channel_rows": 1067,
+      "channels": 1060,
+      "raw_channel_rows": 1060,
       "raw_file": "raw/satbeams/eutelsat_16.json"
     }
   ]
@@ -21,116 +21,28 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-21T10:11:46.228793+00:00",
+  "run_utc": "2026-12-21T22:26:06.841150+00:00",
   "source": "KingOfSat",
-  "ok": true,
+  "ok": false,
   "satellites": [
     {
       "id": "eutelsat_16",
       "url": "https://tr.kingofsat.net/pos-16E",
-      "ok": true,
+      "ok": false,
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-16E",
-      "title": "Eutelsat 16D (16°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1139612,
-      "frequency_rows": 209,
-      "channel_rows": 835,
-      "advertised_records": 994,
+      "title": "",
+      "bytes": 26,
+      "frequency_rows": 0,
+      "channel_rows": 0,
+      "advertised_records": null,
       "block_markers": [],
       "raw_file": "raw/kingofsat/eutelsat_16.html",
-      "errors": []
+      "errors": [
+        "Frekans satırı çok az: 0",
+        "Servis satırı çok az: 0"
+      ]
     }
   ]
 }
-
-===== parse_kingofsat.py =====
-{
-  "generated_utc": "2026-12-21T10:12:17.638528+00:00",
-  "source": "KingOfSat",
-  "satellites": [
-    {
-      "id": "eutelsat_16",
-      "transponders": 0,
-      "channels": 0,
-      "tv": 0,
-      "radio": 0,
-      "source_updated": "2026-12-13"
-    }
-  ]
-}
-
-===== parse_satbeams.py =====
-{
-  "ok": true,
-  "source": "Satbeams API",
-  "satellites": [
-    {
-      "id": "eutelsat_16",
-      "ok": true,
-      "transponders": 62,
-      "channels": 1012,
-      "tv": 841,
-      "radio": 171,
-      "sd": 566,
-      "hd": 258,
-      "uhd_4k": 17,
-      "unknown_quality": 0,
-      "candidate": "candidate/satbeams/eutelsat_16.json"
-    }
-  ]
-}
-
-===== enrich_satbeams_quality.py =====
-{
-  "ok": true,
-  "satellites": [
-    {
-      "id": "eutelsat_16",
-      "unknown_before": 0,
-      "filled": 0,
-      "filled_sd": 0,
-      "filled_hd": 0,
-      "filled_uhd": 0,
-      "filled_3d": 0,
-      "ambiguous": 0,
-      "name_mismatch": 0,
-      "not_found": 0,
-      "unknown_after": 0,
-      "ok": true
-    }
-  ]
-}
-
-===== validate_satbeams.py =====
-{
-  "run_utc": "2026-12-21T10:12:18.958878+00:00",
-  "ok": true,
-  "should_publish": true,
-  "source": "Satbeams API",
-  "satellites": [
-    {
-      "id": "eutelsat_16",
-      "ok": true,
-      "errors": [],
-      "warnings": [],
-      "transponders": 62,
-      "channels": 1012,
-      "tv": 841,
-      "radio": 171,
-      "sd": 566,
-      "hd": 258,
-      "uhd_4k": 17,
-      "unknown_quality": 0,
-      "forbidden_records": 0,
-      "missing_core_fields": 0,
-      "duplicate_identities": 0,
-      "candidate_hash": "e25e25e324ee4019cd054b91bac3e0ea6c72aab4a90db4e4e8547a0aa29715d3",
-      "current_hash": "56c860dcb07f3bd13bbe8edc55e0ab8b8b10b9848c263db6ba250926b5868cc5",
-      "changed": true,
-      "added": 0,
-      "removed": 0,
-      "updated": 10
-    }
-  ]
-}
-SHOULD_PUBLISH=true
+KingOfSat indirme başarısız. Rapor: /tmp/sat-eutelsat_16-07i_trns/reports/kingofsat_fetch_report.json

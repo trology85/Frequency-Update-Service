@@ -1,15 +1,15 @@
 {
-  "run_utc": "2026-12-21T10:09:36.485137+00:00",
-  "ok": true,
-  "successful": 9,
-  "failed": 0,
+  "run_utc": "2026-12-21T22:25:44.186624+00:00",
+  "ok": false,
+  "successful": 4,
+  "failed": 5,
   "satellites": [
     {
       "id": "astra_19_2",
       "name": "Astra 19.2°E",
       "ok": true,
       "errors": [],
-      "channels": 953,
+      "channels": 946,
       "transponders": 89,
       "changed": true,
       "diff": "reports/external/astra_19_2_diff.json",
@@ -20,15 +20,10 @@
     {
       "id": "hotbird_13",
       "name": "Hot Bird 13.0°E",
-      "ok": true,
-      "errors": [],
-      "channels": 1333,
-      "transponders": 82,
-      "changed": false,
-      "diff": "reports/external/hotbird_13_diff.json",
-      "previous": "data/hotbird_13_previous.json",
-      "output": "data/hotbird_13.json",
-      "state": "external_pipeline/state/hotbird_13.json"
+      "ok": false,
+      "errors": [
+        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
+      ]
     },
     {
       "id": "hellas_39",
@@ -46,41 +41,26 @@
     {
       "id": "azerspace_46",
       "name": "Azerspace-1 46.0°E",
-      "ok": true,
-      "errors": [],
-      "channels": 152,
-      "transponders": 25,
-      "changed": false,
-      "diff": "reports/external/azerspace_46_diff.json",
-      "previous": "data/azerspace_46_previous.json",
-      "output": "data/azerspace_46.json",
-      "state": "external_pipeline/state/azerspace_46.json"
+      "ok": false,
+      "errors": [
+        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
+      ]
     },
     {
       "id": "eutelsat_16",
       "name": "Eutelsat 16A 16.0°E",
-      "ok": true,
-      "errors": [],
-      "channels": 1012,
-      "transponders": 62,
-      "changed": true,
-      "diff": "reports/external/eutelsat_16_diff.json",
-      "previous": "data/eutelsat_16_previous.json",
-      "output": "data/eutelsat_16.json",
-      "state": "external_pipeline/state/eutelsat_16.json"
+      "ok": false,
+      "errors": [
+        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
+      ]
     },
     {
       "id": "astra_23_5",
       "name": "Astra 3B/3C 23.5°E",
-      "ok": true,
-      "errors": [],
-      "channels": 666,
-      "transponders": 35,
-      "changed": false,
-      "diff": "reports/external/astra_23_5_diff.json",
-      "previous": "data/astra_23_5_previous.json",
-      "output": "data/astra_23_5.json",
-      "state": "external_pipeline/state/astra_23_5.json"
+      "ok": false,
+      "errors": [
+        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
+      ]
     },
     {
       "id": "astra_28_2",
@@ -89,7 +69,7 @@
       "errors": [],
       "channels": 786,
       "transponders": 57,
-      "changed": true,
+      "changed": false,
       "diff": "reports/external/astra_28_2_diff.json",
       "previous": "data/astra_28_2_previous.json",
       "output": "data/astra_28_2.json",
@@ -98,15 +78,10 @@
     {
       "id": "thor_1w",
       "name": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "ok": true,
-      "errors": [],
-      "channels": 888,
-      "transponders": 65,
-      "changed": false,
-      "diff": "reports/external/thor_1w_diff.json",
-      "previous": "data/thor_1w_previous.json",
-      "output": "data/thor_1w.json",
-      "state": "external_pipeline/state/thor_1w.json"
+      "ok": false,
+      "errors": [
+        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
+      ]
     },
     {
       "id": "turkmenalem_52",
@@ -115,7 +90,7 @@
       "errors": [],
       "channels": 477,
       "transponders": 24,
-      "changed": true,
+      "changed": false,
       "diff": "reports/external/turkmenalem_52_diff.json",
       "previous": "data/turkmenalem_52_previous.json",
       "output": "data/turkmenalem_52.json",
