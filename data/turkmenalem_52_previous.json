@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-19T08:57:12.712791+00:00",
+  "guncelleme_tarihi": "2026-12-20T09:07:44.729464+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
   "toplam_kanal": 477,
   "toplam_tp": 24,
@@ -1298,7 +1298,7 @@
       "kapsama": "MENA"
     },
     {
-      "kanal_adi": "Balochistan",
+      "kanal_adi": "Balochistan TV",
       "frekans": 11382,
       "polarizasyon": "V",
       "sembol_orani": 27500,

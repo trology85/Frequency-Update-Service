@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-20T19:05:59.857645+00:00",
+  "run_utc": "2026-12-21T10:10:08.156825+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-20T19:06:02.521937+00:00",
+  "run_utc": "2026-12-21T10:10:10.171805+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1814559,
+      "bytes": 1815437,
       "frequency_rows": 175,
       "channel_rows": 1473,
       "advertised_records": 1570,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-20T19:06:07.481457+00:00",
+  "generated_utc": "2026-12-21T10:10:39.184128+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-20T19:06:09.623863+00:00",
+  "run_utc": "2026-12-21T10:10:41.960377+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "af5a2a9a92af6aecc13584360d218d92e6548d97502d3c6c501cfda55e5ff504",
-      "current_hash": "892aecdf3443620163b4f4d230092f918b48a907831f43e3796f7cd62a49f358",
-      "changed": true,
+      "current_hash": "af5a2a9a92af6aecc13584360d218d92e6548d97502d3c6c501cfda55e5ff504",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 35
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false
