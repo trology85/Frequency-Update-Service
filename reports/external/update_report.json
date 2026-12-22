@@ -1,8 +1,8 @@
 {
-  "run_utc": "2026-12-22T09:53:23.547657+00:00",
-  "ok": false,
-  "successful": 7,
-  "failed": 2,
+  "run_utc": "2026-12-22T20:42:59.608197+00:00",
+  "ok": true,
+  "successful": 9,
+  "failed": 0,
   "satellites": [
     {
       "id": "astra_19_2",
@@ -11,7 +11,7 @@
       "errors": [],
       "channels": 953,
       "transponders": 89,
-      "changed": true,
+      "changed": false,
       "diff": "reports/external/astra_19_2_diff.json",
       "previous": "data/astra_19_2_previous.json",
       "output": "data/astra_19_2.json",
@@ -22,7 +22,7 @@
       "name": "Hot Bird 13.0°E",
       "ok": true,
       "errors": [],
-      "channels": 1333,
+      "channels": 1332,
       "transponders": 82,
       "changed": true,
       "diff": "reports/external/hotbird_13_diff.json",
@@ -50,7 +50,7 @@
       "errors": [],
       "channels": 151,
       "transponders": 25,
-      "changed": true,
+      "changed": false,
       "diff": "reports/external/azerspace_46_diff.json",
       "previous": "data/azerspace_46_previous.json",
       "output": "data/azerspace_46.json",
@@ -98,18 +98,28 @@
     {
       "id": "thor_1w",
       "name": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
-      "ok": false,
-      "errors": [
-        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
-      ]
+      "ok": true,
+      "errors": [],
+      "channels": 888,
+      "transponders": 65,
+      "changed": true,
+      "diff": "reports/external/thor_1w_diff.json",
+      "previous": "data/thor_1w_previous.json",
+      "output": "data/thor_1w.json",
+      "state": "external_pipeline/state/thor_1w.json"
     },
     {
       "id": "turkmenalem_52",
       "name": "TurkmenÄlem / MonacoSat 52.0°E",
-      "ok": false,
-      "errors": [
-        "RuntimeError: fetch_kingofsat.py başarısız, kod=1"
-      ]
+      "ok": true,
+      "errors": [],
+      "channels": 477,
+      "transponders": 24,
+      "changed": true,
+      "diff": "reports/external/turkmenalem_52_diff.json",
+      "previous": "data/turkmenalem_52_previous.json",
+      "output": "data/turkmenalem_52.json",
+      "state": "external_pipeline/state/turkmenalem_52.json"
     }
   ]
 }

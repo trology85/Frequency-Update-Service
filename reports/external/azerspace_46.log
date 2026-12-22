@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-22T09:55:43.857952+00:00",
+  "run_utc": "2026-12-22T20:44:37.301413+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-22T09:55:45.114171+00:00",
+  "run_utc": "2026-12-22T20:44:38.802401+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-22T09:56:23.832950+00:00",
+  "generated_utc": "2026-12-22T20:45:04.827200+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-22T09:56:24.310477+00:00",
+  "run_utc": "2026-12-22T20:45:05.139957+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "43d62269ef92376810fcc2cef96704c8a530df0ba9914c3c0972d39573c43895",
-      "current_hash": "ca766f5d706602bd34687db86d8634de8a0ca0feb22c9d5a516997e4e1043011",
-      "changed": true,
+      "current_hash": "43d62269ef92376810fcc2cef96704c8a530df0ba9914c3c0972d39573c43895",
+      "changed": false,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false
