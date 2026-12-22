@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "22.12.2026 09:53:00",
+  "guncelleme_tarihi": "22.12.2026 20:42:39",
   "uydu_adi": "Türksat 42.0°E",
   "toplam_kanal": 728,
   "toplam_tp": 49,
@@ -6399,7 +6399,7 @@
       "video_pid": "5550",
       "ses_pid": "5650",
       "uydu": "T6A",
-      "kalite": "SD",
+      "kalite": "HD",
       "tur": "TV",
       "tp_id": "12111_V_27500",
       "konum_id": "turksat_42",
