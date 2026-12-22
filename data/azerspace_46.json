@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-16T22:31:24.621385+00:00",
+  "guncelleme_tarihi": "2026-12-22T09:56:24.240106+00:00",
   "uydu_adi": "Azerspace-1 46.0°E",
-  "toplam_kanal": 152,
+  "toplam_kanal": 151,
   "toplam_tp": 25,
   "transponderler": [
     {
@@ -321,8 +321,8 @@
       "fec": "5/6",
       "uydu": "Azerspace",
       "kapsama": "Europe",
-      "kanal_sayisi": 23,
-      "tv_sayisi": 18,
+      "kanal_sayisi": 22,
+      "tv_sayisi": 17,
       "radyo_sayisi": 5,
       "konum_id": "azerspace_46",
       "konum_adi": "Azerspace-1 46.0°E"
@@ -608,24 +608,6 @@
       "konum_id": "azerspace_46",
       "konum_adi": "Azerspace-1 46.0°E",
       "kapsama": "AfricaEurope"
-    },
-    {
-      "kanal_adi": "ATV Plus",
-      "frekans": 11094,
-      "polarizasyon": "H",
-      "sembol_orani": 30000,
-      "fec": "5/6",
-      "video_pid": "1250",
-      "ses_pid": "1251",
-      "uydu": "Azerspace",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "25",
-      "paket": "Vector A.G",
-      "tp_id": "azerspace_46:11094:H:30000",
-      "konum_id": "azerspace_46",
-      "konum_adi": "Azerspace-1 46.0°E",
-      "kapsama": "Europe"
     },
     {
       "kanal_adi": "Avto_FM",

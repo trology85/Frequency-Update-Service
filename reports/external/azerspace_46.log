@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-21T22:26:02.741512+00:00",
+  "run_utc": "2026-12-22T09:55:43.857952+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 35,
-      "channels": 163,
-      "raw_channel_rows": 163,
+      "channels": 162,
+      "raw_channel_rows": 162,
       "raw_file": "raw/satbeams/azerspace_46.json"
     }
   ]
@@ -21,28 +21,116 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-21T22:26:04.376962+00:00",
+  "run_utc": "2026-12-22T09:55:45.114171+00:00",
   "source": "KingOfSat",
-  "ok": false,
+  "ok": true,
   "satellites": [
     {
       "id": "azerspace_46",
       "url": "https://tr.kingofsat.net/pos-46E",
-      "ok": false,
+      "ok": true,
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-46E",
-      "title": "",
-      "bytes": 26,
-      "frequency_rows": 0,
-      "channel_rows": 0,
-      "advertised_records": null,
+      "title": "Azerspace-1 (46°E) -  - Frekanslar - KingOfSat",
+      "bytes": 344977,
+      "frequency_rows": 108,
+      "channel_rows": 181,
+      "advertised_records": 255,
       "block_markers": [],
       "raw_file": "raw/kingofsat/azerspace_46.html",
-      "errors": [
-        "Frekans satırı çok az: 0",
-        "Servis satırı çok az: 0"
-      ]
+      "errors": []
     }
   ]
 }
-KingOfSat indirme başarısız. Rapor: /tmp/sat-azerspace_46-d4okm60x/reports/kingofsat_fetch_report.json
+
+===== parse_kingofsat.py =====
+{
+  "generated_utc": "2026-12-22T09:56:23.832950+00:00",
+  "source": "KingOfSat",
+  "satellites": [
+    {
+      "id": "azerspace_46",
+      "transponders": 0,
+      "channels": 0,
+      "tv": 0,
+      "radio": 0,
+      "source_updated": "2026-12-19"
+    }
+  ]
+}
+
+===== parse_satbeams.py =====
+{
+  "ok": true,
+  "source": "Satbeams API",
+  "satellites": [
+    {
+      "id": "azerspace_46",
+      "ok": true,
+      "transponders": 25,
+      "channels": 151,
+      "tv": 119,
+      "radio": 32,
+      "sd": 73,
+      "hd": 46,
+      "uhd_4k": 0,
+      "unknown_quality": 0,
+      "candidate": "candidate/satbeams/azerspace_46.json"
+    }
+  ]
+}
+
+===== enrich_satbeams_quality.py =====
+{
+  "ok": true,
+  "satellites": [
+    {
+      "id": "azerspace_46",
+      "unknown_before": 0,
+      "filled": 0,
+      "filled_sd": 0,
+      "filled_hd": 0,
+      "filled_uhd": 0,
+      "filled_3d": 0,
+      "ambiguous": 0,
+      "name_mismatch": 0,
+      "not_found": 0,
+      "unknown_after": 0,
+      "ok": true
+    }
+  ]
+}
+
+===== validate_satbeams.py =====
+{
+  "run_utc": "2026-12-22T09:56:24.310477+00:00",
+  "ok": true,
+  "should_publish": true,
+  "source": "Satbeams API",
+  "satellites": [
+    {
+      "id": "azerspace_46",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "transponders": 25,
+      "channels": 151,
+      "tv": 119,
+      "radio": 32,
+      "sd": 73,
+      "hd": 46,
+      "uhd_4k": 0,
+      "unknown_quality": 0,
+      "forbidden_records": 0,
+      "missing_core_fields": 0,
+      "duplicate_identities": 0,
+      "candidate_hash": "43d62269ef92376810fcc2cef96704c8a530df0ba9914c3c0972d39573c43895",
+      "current_hash": "ca766f5d706602bd34687db86d8634de8a0ca0feb22c9d5a516997e4e1043011",
+      "changed": true,
+      "added": 0,
+      "removed": 1,
+      "updated": 0
+    }
+  ]
+}
+SHOULD_PUBLISH=true

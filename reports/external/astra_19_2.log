@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-21T22:25:44.257722+00:00",
+  "run_utc": "2026-12-22T09:53:23.652647+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 99,
-      "channels": 979,
-      "raw_channel_rows": 979,
+      "channels": 986,
+      "raw_channel_rows": 986,
       "raw_file": "raw/satbeams/astra_19_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-21T22:25:46.182245+00:00",
+  "run_utc": "2026-12-22T09:53:25.170677+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-21T22:25:52.137524+00:00",
+  "generated_utc": "2026-12-22T09:54:03.000017+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,10 +68,10 @@
       "id": "astra_19_2",
       "ok": true,
       "transponders": 89,
-      "channels": 946,
-      "tv": 813,
+      "channels": 953,
+      "tv": 820,
       "radio": 133,
-      "sd": 355,
+      "sd": 362,
       "hd": 446,
       "uhd_4k": 12,
       "unknown_quality": 0,
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-21T22:25:53.496778+00:00",
+  "run_utc": "2026-12-22T09:54:05.359353+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,22 +114,22 @@
       "errors": [],
       "warnings": [],
       "transponders": 89,
-      "channels": 946,
-      "tv": 813,
+      "channels": 953,
+      "tv": 820,
       "radio": 133,
-      "sd": 355,
+      "sd": 362,
       "hd": 446,
       "uhd_4k": 12,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "82b9fdbb1c02065282e6be4a1851b8eeb250a8b6c5147a92b0c0ea2fac81d64d",
-      "current_hash": "a7bd74307e1f4a5ab856a4dc81dc98161bd60bf51da5317b4bed4270c5bcc770",
+      "candidate_hash": "424c45f8b93e5dca0391f55f9cf501ee6447ecfed3905880ea60e58a622701ba",
+      "current_hash": "82b9fdbb1c02065282e6be4a1851b8eeb250a8b6c5147a92b0c0ea2fac81d64d",
       "changed": true,
-      "added": 0,
-      "removed": 7,
-      "updated": 1
+      "added": 7,
+      "removed": 0,
+      "updated": 47
     }
   ]
 }

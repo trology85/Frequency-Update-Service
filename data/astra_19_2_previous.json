@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-21T10:10:07.847299+00:00",
+  "guncelleme_tarihi": "2026-12-21T22:25:53.412540+00:00",
   "uydu_adi": "Astra 19.2°E",
-  "toplam_kanal": 953,
+  "toplam_kanal": 946,
   "toplam_tp": 89,
   "transponderler": [
     {
@@ -1203,8 +1203,8 @@
       "fec": "5/6",
       "uydu": "Astra 1N",
       "kapsama": "PE",
-      "kanal_sayisi": 15,
-      "tv_sayisi": 13,
+      "kanal_sayisi": 8,
+      "tv_sayisi": 6,
       "radyo_sayisi": 2,
       "konum_id": "astra_19_2",
       "konum_adi": "Astra 19.2°E"
@@ -2280,24 +2280,6 @@
       "kapsama": "PE"
     },
     {
-      "kanal_adi": "Astra Demo",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "4096",
-      "ses_pid": "4097 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "28534",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    },
-    {
       "kanal_adi": "Atreseries",
       "frekans": 11009,
       "polarizasyon": "V",
@@ -2509,24 +2491,6 @@
       "sid": "2028",
       "paket": "Sky Germany",
       "tp_id": "astra_19_2:12383:H:27500",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    },
-    {
-      "kanal_adi": "Babestation24",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "239",
-      "ses_pid": "339 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "7304",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
       "konum_id": "astra_19_2",
       "konum_adi": "Astra 19.2°E",
       "kapsama": "PE"
@@ -10344,24 +10308,6 @@
       "kapsama": "PE"
     },
     {
-      "kanal_adi": "Mobile Sex",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "226",
-      "ses_pid": "326 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "7302",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    },
-    {
       "kanal_adi": "Mobile-Sex",
       "frekans": 12633,
       "polarizasyon": "H",
@@ -13998,24 +13944,6 @@
       "kapsama": "Europe"
     },
     {
-      "kanal_adi": "Sex-Kontakte",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "226",
-      "ses_pid": "326 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "7303",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    },
-    {
       "kanal_adi": "Sex-Kontakte_ALT",
       "frekans": 12633,
       "polarizasyon": "H",
@@ -14034,24 +13962,6 @@
       "kapsama": "PE"
     },
     {
-      "kanal_adi": "Sexy Girls TV",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "239",
-      "ses_pid": "339 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "28537",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    },
-    {
       "kanal_adi": "Sexy Girls TV_ALT",
       "frekans": 12633,
       "polarizasyon": "H",
@@ -14065,24 +13975,6 @@
       "sid": "12622",
       "paket": "Media Broadcast",
       "tp_id": "astra_19_2:12633:H:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
-    },
-    {
-      "kanal_adi": "Sexy Treff TV",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "226",
-      "ses_pid": "326 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "7306",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
       "konum_id": "astra_19_2",
       "konum_adi": "Astra 19.2°E",
       "kapsama": "PE"
@@ -16012,24 +15904,6 @@
       "konum_id": "astra_19_2",
       "konum_adi": "Astra 19.2°E",
       "kapsama": "PE2"
-    },
-    {
-      "kanal_adi": "TeleSex TV",
-      "frekans": 12604,
-      "polarizasyon": "H",
-      "sembol_orani": 22000,
-      "fec": "5/6",
-      "video_pid": "239",
-      "ses_pid": "339 / ger",
-      "uydu": "Astra 1N",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "7307",
-      "paket": "SES Astra",
-      "tp_id": "astra_19_2:12604:H:22000",
-      "konum_id": "astra_19_2",
-      "konum_adi": "Astra 19.2°E",
-      "kapsama": "PE"
     },
     {
       "kanal_adi": "TeleSex TV_ALT",

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-21T22:26:27.587849+00:00",
+  "run_utc": "2026-12-22T09:58:37.156554+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-21T22:26:29.427925+00:00",
+  "run_utc": "2026-12-22T09:58:38.528030+00:00",
   "source": "KingOfSat",
   "ok": false,
   "satellites": [
@@ -29,20 +29,10 @@
       "id": "thor_1w",
       "url": "https://tr.kingofsat.net/pos-0.8W",
       "ok": false,
-      "status": 200,
-      "final_url": "https://tr.kingofsat.net/pos-0.8W",
-      "title": "",
-      "bytes": 26,
-      "frequency_rows": 0,
-      "channel_rows": 0,
-      "advertised_records": null,
-      "block_markers": [],
-      "raw_file": "raw/kingofsat/thor_1w.html",
       "errors": [
-        "Frekans satırı çok az: 0",
-        "Servis satırı çok az: 0"
+        "HTTPError: HTTP Error 502: Bad Gateway"
       ]
     }
   ]
 }
-KingOfSat indirme başarısız. Rapor: /tmp/sat-thor_1w-yx_gnghy/reports/kingofsat_fetch_report.json
+KingOfSat indirme başarısız. Rapor: /tmp/sat-thor_1w-6kx31jf0/reports/kingofsat_fetch_report.json

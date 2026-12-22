@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-20T09:04:29.090264+00:00",
+  "generated_utc": "2026-12-22T09:55:43.619305+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-20"
+    "last_updated": "2026-12-22"
   },
   "satellite": {
     "id": "hellas_39",
@@ -3630,8 +3630,8 @@
       "beam": "EuropeFSS",
       "provider": "Tring Digital",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Conax",
+      "free_to_air": false,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 6801,
       "audio": "6802",
@@ -3639,7 +3639,7 @@
       "tid": 1020,
       "source_channel_id": 178694,
       "source_transponder_id": 14354,
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "tp_id": "hellas_39:10930:H:30000"
     },
     {
@@ -3661,8 +3661,8 @@
       "beam": "EuropeFSS",
       "provider": "Tring Digital",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Conax",
+      "free_to_air": false,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 6901,
       "audio": "6902",
@@ -3670,7 +3670,7 @@
       "tid": 1020,
       "source_channel_id": 178695,
       "source_transponder_id": 14354,
-      "updated": "2026-12-19",
+      "updated": "2026-12-22",
       "tp_id": "hellas_39:10930:H:30000"
     },
     {
