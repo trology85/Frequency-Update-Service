@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "22.12.2026 20:42:39",
+  "guncelleme_tarihi": "23.12.2026 09:38:04",
   "uydu_adi": "Türksat 42.0°E",
-  "toplam_kanal": 728,
+  "toplam_kanal": 725,
   "toplam_tp": 49,
   "transponderler": [
     {
@@ -111,8 +111,8 @@
       "fec": "3/4",
       "uydu": "T6A",
       "kapsama": "Batı",
-      "kanal_sayisi": 20,
-      "tv_sayisi": 20,
+      "kanal_sayisi": 17,
+      "tv_sayisi": 17,
       "radyo_sayisi": 0,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
@@ -2742,38 +2742,6 @@
       "konum_adi": "Türksat 42.0°E"
     },
     {
-      "kanal_adi": "NTV PRAVO",
-      "frekans": 11727,
-      "polarizasyon": "V",
-      "kapsama": "Batı",
-      "sembol_orani": 27500,
-      "fec": "3/4",
-      "video_pid": "1203",
-      "ses_pid": "1303",
-      "uydu": "T6A",
-      "kalite": "SD",
-      "tur": "TV",
-      "tp_id": "11727_V_27500",
-      "konum_id": "turksat_42",
-      "konum_adi": "Türksat 42.0°E"
-    },
-    {
-      "kanal_adi": "NTV SERIAL",
-      "frekans": 11727,
-      "polarizasyon": "V",
-      "kapsama": "Batı",
-      "sembol_orani": 27500,
-      "fec": "3/4",
-      "video_pid": "1204",
-      "ses_pid": "1304",
-      "uydu": "T6A",
-      "kalite": "SD",
-      "tur": "TV",
-      "tp_id": "11727_V_27500",
-      "konum_id": "turksat_42",
-      "konum_adi": "Türksat 42.0°E"
-    },
-    {
       "kanal_adi": "NTV STYLE",
       "frekans": 11727,
       "polarizasyon": "V",
@@ -2910,22 +2878,6 @@
       "fec": "3/4",
       "video_pid": "1217",
       "ses_pid": "1317",
-      "uydu": "T6A",
-      "kalite": "SD",
-      "tur": "TV",
-      "tp_id": "11727_V_27500",
-      "konum_id": "turksat_42",
-      "konum_adi": "Türksat 42.0°E"
-    },
-    {
-      "kanal_adi": "STS INTERNATIONAL",
-      "frekans": 11727,
-      "polarizasyon": "V",
-      "kapsama": "Batı",
-      "sembol_orani": 27500,
-      "fec": "3/4",
-      "video_pid": "1209",
-      "ses_pid": "1309",
       "uydu": "T6A",
       "kalite": "SD",
       "tur": "TV",
