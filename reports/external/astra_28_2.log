@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-23T09:38:58.580166+00:00",
+  "run_utc": "2026-12-23T20:29:12.556474+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 66,
-      "channels": 801,
-      "raw_channel_rows": 801,
+      "transponders": 67,
+      "channels": 802,
+      "raw_channel_rows": 802,
       "raw_file": "raw/satbeams/astra_28_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-23T09:39:00.201323+00:00",
+  "run_utc": "2026-12-23T20:29:13.847123+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-28.2E",
       "title": "Astra 2E / Astra 2F / Astra 2G (28.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 896545,
+      "bytes": 896180,
       "frequency_rows": 144,
       "channel_rows": 577,
       "advertised_records": 675,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-23T09:39:02.332992+00:00",
+  "generated_utc": "2026-12-23T20:29:15.573071+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-23T09:39:03.096735+00:00",
+  "run_utc": "2026-12-23T20:29:16.405883+00:00",
   "ok": true,
   "should_publish": false,
   "source": "Satbeams API",
