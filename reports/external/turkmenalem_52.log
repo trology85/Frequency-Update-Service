@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-22T20:47:43.907975+00:00",
+  "run_utc": "2026-12-23T09:39:09.107258+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-22T20:47:45.663549+00:00",
+  "run_utc": "2026-12-23T09:39:10.685287+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 490188,
-      "frequency_rows": 65,
-      "channel_rows": 372,
-      "advertised_records": 419,
+      "bytes": 489019,
+      "frequency_rows": 66,
+      "channel_rows": 370,
+      "advertised_records": 418,
       "block_markers": [],
       "raw_file": "raw/kingofsat/turkmenalem_52.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-22T20:48:23.865112+00:00",
+  "generated_utc": "2026-12-23T09:39:12.397024+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-18"
+      "source_updated": "2026-12-23"
     }
   ]
 }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-22T20:48:24.247867+00:00",
+  "run_utc": "2026-12-23T09:39:12.825011+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,8 +124,8 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "b92dbb9c317e9bb9846626f0d60c96546aebc3c91debbaa15d9bfa087c121edc",
-      "current_hash": "e4bdf3e605483e265f004a4170f1813072748bc0f2158dedc075dccd2d440f20",
+      "candidate_hash": "01fb0891af545d8dd34ca4d6ae2908aaf5a2f0834c646e32d8b4201a7634e6fe",
+      "current_hash": "b92dbb9c317e9bb9846626f0d60c96546aebc3c91debbaa15d9bfa087c121edc",
       "changed": true,
       "added": 0,
       "removed": 0,
