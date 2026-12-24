@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-21T10:13:36.705357+00:00",
+  "generated_utc": "2026-12-24T09:54:33.566031+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-24"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -20473,7 +20473,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Action HD",
+      "name": "IndianaJonesHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20500,11 +20500,11 @@
       "tid": 2030,
       "source_channel_id": 134047,
       "source_transponder_id": 11724,
-      "updated": "2026-12-14",
+      "updated": "2026-12-24",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Family HD",
+      "name": "SkyShaunHD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20531,7 +20531,7 @@
       "tid": 2030,
       "source_channel_id": 134645,
       "source_transponder_id": 11724,
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
@@ -20628,7 +20628,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Thriller HD",
+      "name": "Sky M:I HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20655,7 +20655,7 @@
       "tid": 2030,
       "source_channel_id": 134048,
       "source_transponder_id": 11724,
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-23T09:39:12.755827+00:00",
+  "generated_utc": "2026-12-24T09:54:41.967430+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-23"
+    "last_updated": "2026-12-24"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -675,12 +675,12 @@
       "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 801,
-      "audio": "802",
+      "audio": "802 / eng",
       "nid": 4478,
       "tid": 4478,
       "source_channel_id": 157776,
       "source_transponder_id": 14052,
-      "updated": "2026-11-19",
+      "updated": "2026-12-24",
       "tp_id": "turkmenalem_52:10762:H:30000"
     },
     {
@@ -10595,12 +10595,12 @@
       "free_to_air": false,
       "compression": "HEVC (H.265)",
       "vpid": 1030,
-      "audio": "1031 / rus",
+      "audio": "1031 / rus / 1032 / eng",
       "nid": 115,
       "tid": 521,
       "source_channel_id": 166630,
       "source_transponder_id": 13535,
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "tp_id": "turkmenalem_52:12226:V:28000"
     },
     {
@@ -10626,12 +10626,12 @@
       "free_to_air": false,
       "compression": "HEVC (H.265)",
       "vpid": 1033,
-      "audio": "1034 / rus",
+      "audio": "1034 / rus / 1035 / eng",
       "nid": 115,
       "tid": 521,
       "source_channel_id": 166617,
       "source_transponder_id": 13535,
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "tp_id": "turkmenalem_52:12226:V:28000"
     },
     {

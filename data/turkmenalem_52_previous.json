@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-22T20:48:24.183436+00:00",
+  "guncelleme_tarihi": "2026-12-23T09:39:12.755827+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
   "toplam_kanal": 477,
   "toplam_tp": 24,
@@ -2378,24 +2378,6 @@
       "kapsama": "East"
     },
     {
-      "kanal_adi": "Grand Cinema",
-      "frekans": 10762,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "3201",
-      "ses_pid": "3202",
-      "uydu": "TurkmenAlem",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "32",
-      "paket": "Wide Network Solutions",
-      "tp_id": "turkmenalem_52:10762:V:27500",
-      "konum_id": "turkmenalem_52",
-      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-      "kapsama": "East"
-    },
-    {
       "kanal_adi": "Gulli Bil Arabie",
       "frekans": 12437,
       "polarizasyon": "H",
@@ -2805,6 +2787,24 @@
       "sid": "12",
       "paket": "Wide Network Solutions",
       "tp_id": "turkmenalem_52:10887:V:27500",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "East"
+    },
+    {
+      "kanal_adi": "Iran Shahr",
+      "frekans": 10762,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "3201",
+      "ses_pid": "3202",
+      "uydu": "TurkmenAlem",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "32",
+      "paket": "Wide Network Solutions",
+      "tp_id": "turkmenalem_52:10762:V:27500",
       "konum_id": "turkmenalem_52",
       "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
       "kapsama": "East"

@@ -1,15 +1,15 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-23T20:29:24.595487+00:00",
+  "olusturma_zamani_utc": "2026-12-24T09:54:42.060216+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 473,
     "yeni_kanal": 473,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 3,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
@@ -19,7 +19,38 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:10762:H:30000|sid:8",
+      "kanal_adi": "Afghanistan International",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "802",
+          "yeni": "802 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:12226:V:28000|sid:515",
+      "kanal_adi": "Viju TV 1000",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1031 / rus",
+          "yeni": "1031 / rus / 1032 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52|turkmenalem_52:12226:V:28000|sid:516",
+      "kanal_adi": "Viju TV 1000 Action",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1034 / rus",
+          "yeni": "1034 / rus / 1035 / eng"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []
