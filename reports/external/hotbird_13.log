@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-25T09:56:43.431676+00:00",
+  "run_utc": "2026-12-25T20:25:51.424136+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 3,
-      "transponders": 112,
-      "channels": 1376,
-      "raw_channel_rows": 1376,
+      "transponders": 113,
+      "channels": 1377,
+      "raw_channel_rows": 1377,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-25T09:56:45.443849+00:00",
+  "run_utc": "2026-12-25T20:25:54.113329+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1818893,
+      "bytes": 1818889,
       "frequency_rows": 178,
       "channel_rows": 1472,
       "advertised_records": 1572,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-25T09:56:50.216373+00:00",
+  "generated_utc": "2026-12-25T20:25:57.811827+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-25T09:56:53.943656+00:00",
+  "run_utc": "2026-12-25T20:26:00.019606+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,12 +124,12 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "654f154a4b3bcd15875ec9d2f5b522edd276dc83c9ec004d18b5ed9067cfb764",
-      "current_hash": "cb22d624f1594b3a1c88480d2bd9d82098429db7187eb56c0ce92909496b2a82",
+      "candidate_hash": "9af7d45157ad4034ff8291b783fab7f0948ac4780753b31343c573e0c93722fa",
+      "current_hash": "654f154a4b3bcd15875ec9d2f5b522edd276dc83c9ec004d18b5ed9067cfb764",
       "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 13
+      "updated": 7
     }
   ]
 }

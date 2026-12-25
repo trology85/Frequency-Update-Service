@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-24T09:54:29.428439+00:00",
+  "generated_utc": "2026-12-25T20:26:19.244518+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=23E",
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-25"
   },
   "satellite": {
     "id": "astra_23_5",
@@ -17828,8 +17828,8 @@
       "beam": "European",
       "provider": "m:SAT TV",
       "package": "",
-      "encryption": "Conax / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1141,
       "audio": "1142 / srp",
@@ -17837,7 +17837,7 @@
       "tid": 5,
       "source_channel_id": 156175,
       "source_transponder_id": 14068,
-      "updated": "2026-11-24",
+      "updated": "2026-12-25",
       "tp_id": "astra_23_5:12441:V:30000"
     },
     {
@@ -19449,7 +19449,7 @@
       "tid": 3239,
       "source_channel_id": 168146,
       "source_transponder_id": 12825,
-      "updated": "2026-12-13",
+      "updated": "2026-12-25",
       "tp_id": "astra_23_5:12460:H:30000"
     },
     {

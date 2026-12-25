@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-25T09:56:54.163138+00:00",
+  "run_utc": "2026-12-25T20:26:00.191770+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 40,
-      "channels": 615,
-      "raw_channel_rows": 615,
+      "transponders": 41,
+      "channels": 616,
+      "raw_channel_rows": 616,
       "raw_file": "raw/satbeams/hellas_39.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-25T09:56:55.596912+00:00",
+  "run_utc": "2026-12-25T20:26:02.069507+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 907103,
+      "bytes": 907495,
       "frequency_rows": 138,
       "channel_rows": 604,
       "advertised_records": 711,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-25T09:56:57.638298+00:00",
+  "generated_utc": "2026-12-25T20:26:04.258441+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-25T09:56:58.886819+00:00",
+  "run_utc": "2026-12-25T20:26:05.032060+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "1912bef41c2dd8f92c3ed2bb7419734b890c12ec488cc829b5fbdbfd4b2a010f",
-      "current_hash": "ad0a7aa373d813d438841b96f5da6f9e5a4a0a2f4a4adb8066e0f0d5db3bfe14",
-      "changed": true,
+      "current_hash": "1912bef41c2dd8f92c3ed2bb7419734b890c12ec488cc829b5fbdbfd4b2a010f",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 1
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false
