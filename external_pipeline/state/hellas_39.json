@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-24T20:30:03.841296+00:00",
+  "generated_utc": "2026-12-25T09:56:58.786614+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-25"
   },
   "satellite": {
     "id": "hellas_39",
@@ -11411,8 +11411,8 @@
       "beam": "EuropeBSS",
       "provider": "Bulsatcom",
       "package": "Bulsatcom",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Conax / Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 800,
       "audio": "906 / eng",
@@ -11420,7 +11420,7 @@
       "tid": 1,
       "source_channel_id": 126061,
       "source_transponder_id": 12717,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "tp_id": "hellas_39:12271:H:30000"
     },
     {

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-24T09:54:41.967430+00:00",
+  "generated_utc": "2026-12-25T09:57:28.408535+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-25"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -16,8 +16,8 @@
     "channels": 477,
     "tv": 471,
     "radio": 6,
-    "sd": 219,
-    "hd": 250,
+    "sd": 218,
+    "hd": 251,
     "uhd_4k": 2,
     "unknown_quality": 0
   },
@@ -3693,7 +3693,7 @@
     {
       "name": "Pars TV (PTN)",
       "type": "TV",
-      "quality": "SD",
+      "quality": "HD",
       "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
       "spacecraft": "TurkmenAlem",
       "position": "52.0E",
@@ -3713,12 +3713,12 @@
       "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 4001,
-      "audio": "4002",
+      "audio": "4002 / eng",
       "nid": 6478,
       "tid": 6478,
       "source_channel_id": 141875,
       "source_transponder_id": 12120,
-      "updated": "2026-11-23",
+      "updated": "2026-12-25",
       "tp_id": "turkmenalem_52:10845:V:27500"
     },
     {

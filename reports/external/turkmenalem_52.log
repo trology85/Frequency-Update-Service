@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-24T20:30:29.086540+00:00",
+  "run_utc": "2026-12-25T09:57:25.024452+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-24T20:30:30.910101+00:00",
+  "run_utc": "2026-12-25T09:57:26.292157+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 490516,
+      "bytes": 491234,
       "frequency_rows": 66,
       "channel_rows": 372,
       "advertised_records": 420,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-24T20:30:32.610720+00:00",
+  "generated_utc": "2026-12-25T09:57:27.819401+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 477,
       "tv": 471,
       "radio": 6,
-      "sd": 219,
-      "hd": 250,
+      "sd": 218,
+      "hd": 251,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/turkmenalem_52.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-24T20:30:33.040969+00:00",
+  "run_utc": "2026-12-25T09:57:28.500633+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -117,20 +117,20 @@
       "channels": 477,
       "tv": 471,
       "radio": 6,
-      "sd": 219,
-      "hd": 250,
+      "sd": 218,
+      "hd": 251,
       "uhd_4k": 2,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "454d1b496fd5dac8619d7749b2df47982e3a466127815ba87b77a3ebe419cbbd",
+      "candidate_hash": "970a6c67e5bbb7b873aa28bcc79d2b5b25564c465e69ffaadf4c398c5641f968",
       "current_hash": "454d1b496fd5dac8619d7749b2df47982e3a466127815ba87b77a3ebe419cbbd",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 1
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
