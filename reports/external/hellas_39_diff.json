@@ -1,15 +1,15 @@
 {
   "uydu_id": "hellas_39",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "olusturma_zamani_utc": "2026-12-25T20:26:05.069524+00:00",
+  "olusturma_zamani_utc": "2026-12-26T09:29:49.216434+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 596,
     "yeni_kanal": 596,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 1,
     "tur_degisen_kanal": 0,
     "onceki_tp": 35,
     "yeni_tp": 35,
@@ -19,7 +19,18 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:2760",
+      "kanal_adi": "Tring World",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2752 / alb / 2754 / eng",
+          "yeni": "2752 / alb"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []
