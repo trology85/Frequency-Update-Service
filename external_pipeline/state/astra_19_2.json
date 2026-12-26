@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-25T20:25:51.176774+00:00",
+  "generated_utc": "2026-12-26T19:18:28.847573+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=19E",
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-26"
   },
   "satellite": {
     "id": "astra_19_2",
@@ -2346,8 +2346,8 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 164,
       "audio": "96 / spa / 97 / 98 / 99 / 123 / 126",
@@ -2355,7 +2355,7 @@
       "tid": 1052,
       "source_channel_id": 163558,
       "source_transponder_id": 14602,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:10758:V:22000"
     },
     {
@@ -2377,8 +2377,8 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 165,
       "audio": "100 / spa / 101 / 102 / 103 / 106 / 107",
@@ -2386,7 +2386,7 @@
       "tid": 1052,
       "source_channel_id": 168498,
       "source_transponder_id": 14602,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:10758:V:22000"
     },
     {
@@ -3710,8 +3710,8 @@
       "beam": "PE2",
       "provider": "Movistar+ Astra",
       "package": "Movistar+",
-      "encryption": "Nagravision 3",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 167,
       "audio": "120 / spa / 121 / 122 / 123 / 124 / 125",
@@ -3719,7 +3719,7 @@
       "tid": 1056,
       "source_channel_id": 158109,
       "source_transponder_id": 1304,
-      "updated": "2026-11-19",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:10818:V:22000"
     },
     {
@@ -17881,12 +17881,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 2047,
-      "audio": "2048 / deu / 2049 / eng",
+      "audio": "2048 / deu",
       "nid": 133,
       "tid": 2,
       "source_channel_id": 162277,
       "source_transponder_id": 1357,
-      "updated": "2026-11-26",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:11759:H:27500"
     },
     {
@@ -19524,12 +19524,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 511,
-      "audio": "515 / deu",
+      "audio": "515 / deu / 516 / eng",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154045,
       "source_transponder_id": 1364,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -19555,12 +19555,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "770",
+      "audio": "770 / 772",
       "nid": 133,
       "tid": 6,
       "source_channel_id": 154046,
       "source_transponder_id": 1364,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:11915:H:27500"
     },
     {
@@ -21074,12 +21074,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1023,
-      "audio": "1026",
+      "audio": "1026 / 1028",
       "nid": 133,
       "tid": 13,
       "source_channel_id": 159242,
       "source_transponder_id": 1367,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:11993:H:27500"
     },
     {
@@ -24108,8 +24108,8 @@
       "beam": "PE",
       "provider": "CanalSat France",
       "package": "Orange / Canal+ France",
-      "encryption": "Nagravision / Viaccess",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 410,
       "audio": "421 / fra / 422 / eng / 423 / 000,qaa,qad",
@@ -24117,7 +24117,7 @@
       "tid": 1090,
       "source_channel_id": 162469,
       "source_transponder_id": 1278,
-      "updated": "2026-12-21",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:12207:V:29700"
     },
     {
@@ -25538,12 +25538,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 767,
-      "audio": "771 / deu",
+      "audio": "771 / deu / 772 / eng",
       "nid": 133,
       "tid": 12,
       "source_channel_id": 162018,
       "source_transponder_id": 1372,
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tp_id": "astra_19_2:12305:H:27500"
     },
     {

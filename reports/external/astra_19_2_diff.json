@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_19_2",
   "uydu_adi": "Astra 19.2°E",
-  "olusturma_zamani_utc": "2026-12-26T09:29:36.416037+00:00",
+  "olusturma_zamani_utc": "2026-12-26T19:18:29.023816+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 944,
     "yeni_kanal": 944,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 5,
     "tur_degisen_kanal": 0,
     "onceki_tp": 89,
     "yeni_tp": 89,
@@ -19,7 +19,58 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_19_2|astra_19_2:11759:H:27500|sid:402",
+      "kanal_adi": "Crime + Investigation",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "2048 / deu / 2049 / eng",
+          "yeni": "2048 / deu"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:118",
+      "kanal_adi": "Sky Nature",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "515 / deu",
+          "yeni": "515 / deu / 516 / eng"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11915:H:27500|sid:129",
+      "kanal_adi": "Sky Sport Top Event",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "770",
+          "yeni": "770 / 772"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:11993:H:27500|sid:114",
+      "kanal_adi": "Sky Sport Tennis",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "1026",
+          "yeni": "1026 / 1028"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_19_2|astra_19_2:12305:H:27500|sid:107",
+      "kanal_adi": "Sky Cinema Classics",
+      "degisiklikler": {
+        "ses_pid": {
+          "onceki": "771 / deu",
+          "yeni": "771 / deu / 772 / eng"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []
