@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-25T20:26:30.142628+00:00",
+  "guncelleme_tarihi": "2026-12-26T19:20:27.352878+00:00",
   "uydu_adi": "Thor 5/6/7 / Intelsat 10-02 0.8°W",
   "toplam_kanal": 870,
   "toplam_tp": 64,
@@ -16462,7 +16462,7 @@
       "sembol_orani": 30000,
       "fec": "3/4",
       "video_pid": "1108",
-      "ses_pid": "3028 / fin / 4251 / dut",
+      "ses_pid": "3028 / fin",
       "uydu": "Thor 7",
       "kalite": "HD",
       "tur": "TV",

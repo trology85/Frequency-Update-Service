@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-27T09:52:41.512103+00:00",
+  "run_utc": "2026-12-27T19:28:25.246581+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 93,
-      "channels": 1066,
-      "raw_channel_rows": 1066,
+      "channels": 1060,
+      "raw_channel_rows": 1060,
       "raw_file": "raw/satbeams/eutelsat_16.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-27T09:52:43.204054+00:00",
+  "run_utc": "2026-12-27T19:28:27.070838+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-27T09:52:49.466547+00:00",
+  "generated_utc": "2026-12-27T19:28:29.193931+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,11 +68,11 @@
       "id": "eutelsat_16",
       "ok": true,
       "transponders": 61,
-      "channels": 1010,
-      "tv": 839,
+      "channels": 1004,
+      "tv": 833,
       "radio": 171,
-      "sd": 565,
-      "hd": 257,
+      "sd": 562,
+      "hd": 254,
       "uhd_4k": 17,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/eutelsat_16.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-27T09:52:50.466451+00:00",
+  "run_utc": "2026-12-27T19:28:30.242352+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -114,23 +114,23 @@
       "errors": [],
       "warnings": [],
       "transponders": 61,
-      "channels": 1010,
-      "tv": 839,
+      "channels": 1004,
+      "tv": 833,
       "radio": 171,
-      "sd": 565,
-      "hd": 257,
+      "sd": 562,
+      "hd": 254,
       "uhd_4k": 17,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "8960242762964758d14d0e2d045fb8112b5074f25a0d370fb59cbd5ff0e5e361",
+      "candidate_hash": "f9b54aef96e542e9cf1eaa3a435ffddb1990539993bfe314bfbc2d9cf7cff194",
       "current_hash": "8960242762964758d14d0e2d045fb8112b5074f25a0d370fb59cbd5ff0e5e361",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 0
+      "removed": 6,
+      "updated": 32
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

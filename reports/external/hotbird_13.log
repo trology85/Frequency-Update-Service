@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-27T09:52:20.645677+00:00",
+  "run_utc": "2026-12-27T19:28:08.855579+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,7 +11,7 @@
       "ok": true,
       "errors": [],
       "pages": 3,
-      "transponders": 113,
+      "transponders": 112,
       "channels": 1377,
       "raw_channel_rows": 1377,
       "raw_file": "raw/satbeams/hotbird_13.json"
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-27T09:52:23.044502+00:00",
+  "run_utc": "2026-12-27T19:28:11.205134+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1818276,
+      "bytes": 1819799,
       "frequency_rows": 178,
       "channel_rows": 1472,
       "advertised_records": 1572,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-27T09:52:29.242144+00:00",
+  "generated_utc": "2026-12-27T19:28:15.111381+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 1332,
       "tv": 1095,
       "radio": 237,
-      "sd": 547,
-      "hd": 533,
+      "sd": 546,
+      "hd": 534,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "candidate": "candidate/satbeams/hotbird_13.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-27T09:52:31.399659+00:00",
+  "run_utc": "2026-12-27T19:28:17.299499+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -117,20 +117,20 @@
       "channels": 1332,
       "tv": 1095,
       "radio": 237,
-      "sd": 547,
-      "hd": 533,
+      "sd": 546,
+      "hd": 534,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "22a648b4d3253b058bb2fd1850034881df941164090ba36573edfcdb87edaf5b",
+      "candidate_hash": "1a1b7e58d5a7d1db2cf0742fb9bbabc8fc9ebc496c1888e68f6123f16629231c",
       "current_hash": "22a648b4d3253b058bb2fd1850034881df941164090ba36573edfcdb87edaf5b",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 53
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
