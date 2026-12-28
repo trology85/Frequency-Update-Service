@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-27T19:28:30.139169+00:00",
+  "generated_utc": "2026-12-28T10:55:52.753782+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=16E",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-28"
   },
   "satellite": {
     "id": "eutelsat_16",
@@ -13,11 +13,11 @@
   },
   "counts": {
     "transponders": 61,
-    "channels": 1004,
-    "tv": 833,
+    "channels": 1010,
+    "tv": 839,
     "radio": 171,
-    "sd": 562,
-    "hd": 254,
+    "sd": 565,
+    "hd": 257,
     "uhd_4k": 17,
     "unknown_quality": 0
   },
@@ -155,27 +155,6 @@
       "position": "16.0E",
       "frequency": 10928,
       "polarization": "H",
-      "transponder": "2555",
-      "beam": "SEAfrica",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "symbol_rate": 30000,
-      "fec": "2/3",
-      "network": "Parabole OcÃ©an Indien",
-      "nid": 366,
-      "tid": 50200,
-      "channel_count": 6,
-      "tv_count": 0,
-      "radio_count": 6,
-      "source_transponder_id": 2555
-    },
-    {
-      "tp_id": "eutelsat_16:10928:H:30000",
-      "satellite_group": "Eutelsat 16A 16.0°E",
-      "spacecraft": "Eutelsat 16D",
-      "position": "16.0E",
-      "frequency": 10928,
-      "polarization": "H",
       "transponder": "6750",
       "beam": "EUROPEB",
       "system": "DVB-S2",
@@ -189,6 +168,27 @@
       "tv_count": 8,
       "radio_count": 0,
       "source_transponder_id": 6750
+    },
+    {
+      "tp_id": "eutelsat_16:10928:H:30000",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 10928,
+      "polarization": "H",
+      "transponder": "2555",
+      "beam": "SEAfrica",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "symbol_rate": 30000,
+      "fec": "2/3",
+      "network": "Parabole OcÃ©an Indien",
+      "nid": 366,
+      "tid": 50200,
+      "channel_count": 6,
+      "tv_count": 0,
+      "radio_count": 6,
+      "source_transponder_id": 2555
     },
     {
       "tp_id": "eutelsat_16:10956:H:355",
@@ -548,7 +548,7 @@
       "source_transponder_id": 9861
     },
     {
-      "tp_id": "eutelsat_16:11401:V:17500",
+      "tp_id": "eutelsat_16:11401:V:13845",
       "satellite_group": "Eutelsat 16A 16.0°E",
       "spacecraft": "Eutelsat 16D",
       "position": "16.0E",
@@ -558,13 +558,13 @@
       "beam": "EUROPEB",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 17500,
+      "symbol_rate": 13845,
       "fec": "3/4",
       "network": "Vidi TV",
       "nid": 2046,
       "tid": 400,
-      "channel_count": 1,
-      "tv_count": 1,
+      "channel_count": 7,
+      "tv_count": 7,
       "radio_count": 0,
       "source_transponder_id": 2567
     },
@@ -590,7 +590,7 @@
       "source_transponder_id": 13766
     },
     {
-      "tp_id": "eutelsat_16:11429:V:28330",
+      "tp_id": "eutelsat_16:11429:V:27500",
       "satellite_group": "Eutelsat 16A 16.0°E",
       "spacecraft": "Eutelsat 16D",
       "position": "16.0E",
@@ -600,7 +600,7 @@
       "beam": "EUROPEB",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "network": "m:SAT TV",
       "nid": 366,
@@ -14499,8 +14499,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 256,
       "audio": "3561 / slv",
@@ -14508,7 +14508,7 @@
       "tid": 40900,
       "source_channel_id": 102900,
       "source_transponder_id": 11849,
-      "updated": "2019-08-13",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11387:H:32000"
     },
     {
@@ -15481,7 +15481,7 @@
       "position": "16.0E",
       "frequency": 11401,
       "polarization": "V",
-      "symbol_rate": 17500,
+      "symbol_rate": 13845,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15501,7 +15501,193 @@
       "source_channel_id": 154538,
       "source_transponder_id": 2567,
       "updated": "2026-12-08",
-      "tp_id": "eutelsat_16:11401:V:17500"
+      "tp_id": "eutelsat_16:11401:V:13845"
+    },
+    {
+      "name": "ATV",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 11401,
+      "polarization": "V",
+      "symbol_rate": 13845,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 4002,
+      "country": "",
+      "country_code": "",
+      "beam": "EUROPEB",
+      "provider": "Vidi TV",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 4193,
+      "audio": "4195 / srp",
+      "nid": 2046,
+      "tid": 400,
+      "source_channel_id": 176299,
+      "source_transponder_id": 2567,
+      "updated": "2026-12-28",
+      "tp_id": "eutelsat_16:11401:V:13845"
+    },
+    {
+      "name": "Nova BH",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 11401,
+      "polarization": "V",
+      "symbol_rate": 13845,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 4003,
+      "country": "",
+      "country_code": "",
+      "beam": "EUROPEB",
+      "provider": "Vidi TV",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4",
+      "vpid": 4273,
+      "audio": "4275 / bos",
+      "nid": 2046,
+      "tid": 400,
+      "source_channel_id": 154549,
+      "source_transponder_id": 2567,
+      "updated": "2026-12-28",
+      "tp_id": "eutelsat_16:11401:V:13845"
+    },
+    {
+      "name": "BN TV",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 11401,
+      "polarization": "V",
+      "symbol_rate": 13845,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 4004,
+      "country": "",
+      "country_code": "",
+      "beam": "EUROPEB",
+      "provider": "Vidi TV",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 4145,
+      "audio": "4147 / srp",
+      "nid": 2046,
+      "tid": 400,
+      "source_channel_id": 176300,
+      "source_transponder_id": 2567,
+      "updated": "2026-12-28",
+      "tp_id": "eutelsat_16:11401:V:13845"
+    },
+    {
+      "name": "O Music",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 11401,
+      "polarization": "V",
+      "symbol_rate": 13845,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 4005,
+      "country": "",
+      "country_code": "",
+      "beam": "EUROPEB",
+      "provider": "Vidi TV",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 4257,
+      "audio": "4259 / bos",
+      "nid": 2046,
+      "tid": 400,
+      "source_channel_id": 176301,
+      "source_transponder_id": 2567,
+      "updated": "2026-12-28",
+      "tp_id": "eutelsat_16:11401:V:13845"
+    },
+    {
+      "name": "OBN",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 11401,
+      "polarization": "V",
+      "symbol_rate": 13845,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 4006,
+      "country": "",
+      "country_code": "",
+      "beam": "EUROPEB",
+      "provider": "Vidi TV",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 4209,
+      "audio": "4211 / bos",
+      "nid": 2046,
+      "tid": 400,
+      "source_channel_id": 176302,
+      "source_transponder_id": 2567,
+      "updated": "2026-12-28",
+      "tp_id": "eutelsat_16:11401:V:13845"
+    },
+    {
+      "name": "N1",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "Eutelsat 16A 16.0°E",
+      "spacecraft": "Eutelsat 16D",
+      "position": "16.0E",
+      "frequency": 11401,
+      "polarization": "V",
+      "symbol_rate": 13845,
+      "fec": "3/4",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 4007,
+      "country": "",
+      "country_code": "",
+      "beam": "EUROPEB",
+      "provider": "Vidi TV",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 4097,
+      "audio": "4099 / bos",
+      "nid": 2046,
+      "tid": 400,
+      "source_channel_id": 176303,
+      "source_transponder_id": 2567,
+      "updated": "2026-12-28",
+      "tp_id": "eutelsat_16:11401:V:13845"
     },
     {
       "name": "O Kanal",
@@ -15729,7 +15915,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15749,7 +15935,7 @@
       "source_channel_id": 174424,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Arena Premium 5 HD",
@@ -15760,7 +15946,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15780,7 +15966,7 @@
       "source_channel_id": 174912,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Arena Sport 2 HD",
@@ -15791,7 +15977,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15811,7 +15997,7 @@
       "source_channel_id": 174913,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Arena Sport 5 HD",
@@ -15822,7 +16008,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15842,7 +16028,7 @@
       "source_channel_id": 174914,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Arena Sport 8 HD",
@@ -15853,7 +16039,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15873,7 +16059,7 @@
       "source_channel_id": 174915,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Arena Sport Adrenalin HD",
@@ -15884,7 +16070,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15904,7 +16090,7 @@
       "source_channel_id": 174916,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Agro TV HD",
@@ -15915,7 +16101,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15935,7 +16121,7 @@
       "source_channel_id": 174917,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "BBC Earth",
@@ -15946,7 +16132,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15966,7 +16152,7 @@
       "source_channel_id": 174918,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Arena Esport SRB",
@@ -15977,7 +16163,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -15997,7 +16183,7 @@
       "source_channel_id": 174919,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Bloomberg Adria",
@@ -16008,7 +16194,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16028,7 +16214,7 @@
       "source_channel_id": 174920,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Newsmax Balkans",
@@ -16039,7 +16225,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16059,7 +16245,7 @@
       "source_channel_id": 174921,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Superstar 2 TV",
@@ -16070,7 +16256,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16090,7 +16276,7 @@
       "source_channel_id": 174922,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Hype TV",
@@ -16101,7 +16287,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16121,7 +16307,7 @@
       "source_channel_id": 174923,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Toxic Rap",
@@ -16132,7 +16318,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16152,7 +16338,7 @@
       "source_channel_id": 174924,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Studio B",
@@ -16163,7 +16349,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16183,7 +16369,7 @@
       "source_channel_id": 174925,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Turizam Plus",
@@ -16194,7 +16380,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16214,7 +16400,7 @@
       "source_channel_id": 174926,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Prva MAX SD",
@@ -16225,7 +16411,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16245,7 +16431,7 @@
       "source_channel_id": 174927,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "RTL 2 CRO",
@@ -16256,7 +16442,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16276,7 +16462,7 @@
       "source_channel_id": 174928,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "RTL Croatia World",
@@ -16287,7 +16473,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16307,7 +16493,7 @@
       "source_channel_id": 174929,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Radio AS FM",
@@ -16318,7 +16504,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16338,7 +16524,7 @@
       "source_channel_id": 174930,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Radio BG1",
@@ -16349,7 +16535,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16369,7 +16555,7 @@
       "source_channel_id": 174931,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Radio BG2",
@@ -16380,7 +16566,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16400,7 +16586,7 @@
       "source_channel_id": 174932,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Radio Beograd 202",
@@ -16411,7 +16597,7 @@
       "position": "16.0E",
       "frequency": 11429,
       "polarization": "V",
-      "symbol_rate": 28330,
+      "symbol_rate": 27500,
       "fec": "3/5",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -16431,7 +16617,7 @@
       "source_channel_id": 174933,
       "source_transponder_id": 2552,
       "updated": "2026-11-15",
-      "tp_id": "eutelsat_16:11429:V:28330"
+      "tp_id": "eutelsat_16:11429:V:27500"
     },
     {
       "name": "Prva Srpska",
@@ -16483,8 +16669,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Irdeto",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 252,
       "audio": "3521 / srp",
@@ -16492,7 +16678,7 @@
       "tid": 50100,
       "source_channel_id": 96889,
       "source_transponder_id": 11355,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
@@ -16545,8 +16731,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Irdeto",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 254,
       "audio": "3541 / srp",
@@ -16554,7 +16740,7 @@
       "tid": 50100,
       "source_channel_id": 96887,
       "source_transponder_id": 11355,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
@@ -16607,8 +16793,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Conax / Irdeto",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 256,
       "audio": "3561 / bos",
@@ -16616,7 +16802,7 @@
       "tid": 50100,
       "source_channel_id": 96885,
       "source_transponder_id": 11355,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
@@ -16731,8 +16917,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Irdeto",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1401,
       "audio": "3671 / eng",
@@ -16740,7 +16926,7 @@
       "tid": 50100,
       "source_channel_id": 96874,
       "source_transponder_id": 11355,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
@@ -16762,8 +16948,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Conax / Irdeto / Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 268,
       "audio": "3681 / eng",
@@ -16771,7 +16957,7 @@
       "tid": 50100,
       "source_channel_id": 96873,
       "source_transponder_id": 11355,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
@@ -16824,8 +17010,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Videoguard / Irdeto",
+      "free_to_air": false,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 272,
       "audio": "3721 / srp",
@@ -16833,7 +17019,7 @@
       "tid": 50100,
       "source_channel_id": 174466,
       "source_transponder_id": 11355,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
@@ -22404,8 +22590,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 258,
       "audio": "54 / mac,mkd / 651 / sqi",
@@ -22413,7 +22599,7 @@
       "tid": 30203,
       "source_channel_id": 154566,
       "source_transponder_id": 10279,
-      "updated": "2026-12-21",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22435,8 +22621,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 5041,
       "audio": "57 / mac,mkd",
@@ -22444,7 +22630,7 @@
       "tid": 30203,
       "source_channel_id": 154560,
       "source_transponder_id": 10279,
-      "updated": "2026-11-15",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22466,8 +22652,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 260,
       "audio": "3601 / srp / 3602 / hrv / 3603 / slo,slk / 3604 / eng",
@@ -22475,7 +22661,7 @@
       "tid": 30203,
       "source_channel_id": 154567,
       "source_transponder_id": 10279,
-      "updated": "2026-11-15",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22497,8 +22683,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 261,
       "audio": "3611 / hrv",
@@ -22506,7 +22692,7 @@
       "tid": 30203,
       "source_channel_id": 154565,
       "source_transponder_id": 10279,
-      "updated": "2026-12-25",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22528,8 +22714,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 262,
       "audio": "3621 / slv",
@@ -22537,7 +22723,7 @@
       "tid": 30203,
       "source_channel_id": 154558,
       "source_transponder_id": 10279,
-      "updated": "2026-11-15",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22590,8 +22776,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 264,
       "audio": "3641 / eng / 3642 / eng",
@@ -22599,7 +22785,7 @@
       "tid": 30203,
       "source_channel_id": 154557,
       "source_transponder_id": 10279,
-      "updated": "2026-11-15",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22683,8 +22869,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto / Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 267,
       "audio": "3671 / eng",
@@ -22692,7 +22878,7 @@
       "tid": 30203,
       "source_channel_id": 154556,
       "source_transponder_id": 10279,
-      "updated": "2026-12-12",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -22807,8 +22993,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 271,
       "audio": "3711 / srp",
@@ -22816,7 +23002,7 @@
       "tid": 30203,
       "source_channel_id": 33790,
       "source_transponder_id": 10279,
-      "updated": "2026-11-15",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11595:V:30000"
     },
     {
@@ -24326,8 +24512,8 @@
       "beam": "EUROPEA",
       "provider": "OiV",
       "package": "EON Sat",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Viaccess",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 111,
       "audio": "112 / hrv",
@@ -24335,7 +24521,7 @@
       "tid": 51000,
       "source_channel_id": 120823,
       "source_transponder_id": 13167,
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11637:V:30000"
     },
     {
@@ -25535,8 +25721,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 254,
       "audio": "3541 / srp / 3542 / hrv / 3543 / slo,slk / 3544 / eng / 3545 / mac,mkd",
@@ -25544,7 +25730,7 @@
       "tid": 30204,
       "source_channel_id": 154582,
       "source_transponder_id": 14456,
-      "updated": "2024-06-14",
+      "updated": "2026-12-28",
       "tp_id": "eutelsat_16:11678:V:30000"
     },
     {

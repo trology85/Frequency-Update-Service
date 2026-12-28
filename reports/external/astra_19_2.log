@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-27T19:28:02.739754+00:00",
+  "run_utc": "2026-12-28T10:55:22.434438+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -11,9 +11,9 @@
       "ok": true,
       "errors": [],
       "pages": 2,
-      "transponders": 99,
-      "channels": 986,
-      "raw_channel_rows": 986,
+      "transponders": 98,
+      "channels": 974,
+      "raw_channel_rows": 974,
       "raw_file": "raw/satbeams/astra_19_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-27T19:28:04.412825+00:00",
+  "run_utc": "2026-12-28T10:55:23.898619+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1348592,
+      "bytes": 1334050,
       "frequency_rows": 142,
-      "channel_rows": 1040,
-      "advertised_records": 1093,
+      "channel_rows": 1022,
+      "advertised_records": 1076,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_19_2.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-27T19:28:07.307956+00:00",
+  "generated_utc": "2026-12-28T10:55:27.161913+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-23"
+      "source_updated": "2026-12-28"
     }
   ]
 }
@@ -67,12 +67,12 @@
     {
       "id": "astra_19_2",
       "ok": true,
-      "transponders": 89,
-      "channels": 953,
-      "tv": 820,
+      "transponders": 88,
+      "channels": 941,
+      "tv": 808,
       "radio": 133,
-      "sd": 363,
-      "hd": 445,
+      "sd": 350,
+      "hd": 446,
       "uhd_4k": 12,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/astra_19_2.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-27T19:28:08.704289+00:00",
+  "run_utc": "2026-12-28T10:55:29.220414+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -113,23 +113,23 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 89,
-      "channels": 953,
-      "tv": 820,
+      "transponders": 88,
+      "channels": 941,
+      "tv": 808,
       "radio": 133,
-      "sd": 363,
-      "hd": 445,
+      "sd": 350,
+      "hd": 446,
       "uhd_4k": 12,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "0891cf75c5cf9d30256b2f0eba06f1b41456bbb8dc5aa3c5c70d6128d899ea21",
-      "current_hash": "c9adf081c1d8d0fdcce097efaad1d90b64c0e5741a91cc628e926ccd365f26c9",
+      "candidate_hash": "c3355eaeb24529adf5fb6a261b81be9268334907fc39e28e04c3993ae06bf60e",
+      "current_hash": "0891cf75c5cf9d30256b2f0eba06f1b41456bbb8dc5aa3c5c70d6128d899ea21",
       "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 49
+      "removed": 12,
+      "updated": 55
     }
   ]
 }
