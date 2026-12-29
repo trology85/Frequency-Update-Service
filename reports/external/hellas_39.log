@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-28T10:55:39.311140+00:00",
+  "run_utc": "2026-12-29T00:05:39.024590+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-28T10:55:41.108054+00:00",
+  "run_utc": "2026-12-29T00:05:40.746419+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-39E",
       "title": "Hellas Sat 3 / Hellas Sat 4 (39°E) -  - Frekanslar - KingOfSat",
-      "bytes": 904568,
+      "bytes": 906948,
       "frequency_rows": 138,
       "channel_rows": 604,
       "advertised_records": 711,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-28T10:55:43.210237+00:00",
+  "generated_utc": "2026-12-29T00:05:42.611213+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -67,11 +67,11 @@
     {
       "id": "hellas_39",
       "ok": true,
-      "transponders": 35,
-      "channels": 610,
-      "tv": 573,
+      "transponders": 34,
+      "channels": 609,
+      "tv": 572,
       "radio": 37,
-      "sd": 421,
+      "sd": 420,
       "hd": 146,
       "uhd_4k": 6,
       "unknown_quality": 0,
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-28T10:55:44.325613+00:00",
+  "run_utc": "2026-12-29T00:05:43.266880+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -113,24 +113,24 @@
       "ok": true,
       "errors": [],
       "warnings": [],
-      "transponders": 35,
-      "channels": 610,
-      "tv": 573,
+      "transponders": 34,
+      "channels": 609,
+      "tv": 572,
       "radio": 37,
-      "sd": 421,
+      "sd": 420,
       "hd": 146,
       "uhd_4k": 6,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "d7c9dd1d27e9c0a3b18e8fae05dc0a2e90ebfa6fddbc687393a86877ca878d9c",
+      "candidate_hash": "3b3162b94e5b0396fcf60a09710b791517a8bfcc636af51be772761766519bd9",
       "current_hash": "d7c9dd1d27e9c0a3b18e8fae05dc0a2e90ebfa6fddbc687393a86877ca878d9c",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 0
+      "removed": 1,
+      "updated": 1
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

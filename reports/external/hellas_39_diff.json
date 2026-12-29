@@ -1,26 +1,60 @@
 {
   "uydu_id": "hellas_39",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "olusturma_zamani_utc": "2026-12-28T10:55:44.361922+00:00",
+  "olusturma_zamani_utc": "2026-12-29T00:05:43.290603+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 596,
-    "yeni_kanal": 596,
+    "yeni_kanal": 595,
     "eklenen_kanal": 0,
-    "silinen_kanal": 0,
+    "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 35,
-    "yeni_tp": 35,
+    "yeni_tp": 34,
     "eklenen_tp": 0,
-    "silinen_tp": 0,
+    "silinen_tp": 1,
     "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "KUW-003M",
+      "frekans": 11468,
+      "polarizasyon": "H",
+      "sembol_orani": 4999,
+      "fec": "3/4",
+      "video_pid": "512",
+      "ses_pid": "4112 / eng / 4128 / eng",
+      "uydu": "HellasSat 3",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "1",
+      "paket": "",
+      "tp_id": "hellas_39:11468:H:4999",
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E",
+      "kapsama": "EuropeBSS"
+    }
+  ],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
-  "silinen_transponderler": [],
+  "silinen_transponderler": [
+    {
+      "tp_id": "hellas_39:11468:H:4999",
+      "frekans": 11468,
+      "polarizasyon": "H",
+      "sembol_orani": 4999,
+      "fec": "3/4",
+      "uydu": "HellasSat 3",
+      "kapsama": "EuropeBSS",
+      "kanal_sayisi": 1,
+      "tv_sayisi": 1,
+      "radyo_sayisi": 0,
+      "konum_id": "hellas_39",
+      "konum_adi": "Hellas Sat 39.0°E"
+    }
+  ],
   "degisen_transponderler": []
 }

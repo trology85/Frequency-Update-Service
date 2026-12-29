@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-26T09:29:49.099514+00:00",
+  "generated_utc": "2026-12-29T00:05:43.202558+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-28"
   },
   "satellite": {
     "id": "hellas_39",
@@ -12,11 +12,11 @@
     "position": "39.0E"
   },
   "counts": {
-    "transponders": 35,
-    "channels": 610,
-    "tv": 573,
+    "transponders": 34,
+    "channels": 609,
+    "tv": 572,
     "radio": 37,
-    "sd": 421,
+    "sd": 420,
     "hd": 146,
     "uhd_4k": 6,
     "unknown_quality": 0
@@ -147,27 +147,6 @@
       "tv_count": 1,
       "radio_count": 0,
       "source_transponder_id": 15199
-    },
-    {
-      "tp_id": "hellas_39:11468:H:4999",
-      "satellite_group": "Hellas Sat 39.0°E",
-      "spacecraft": "HellasSat 3",
-      "position": "39.0E",
-      "frequency": 11468,
-      "polarization": "H",
-      "transponder": "15200",
-      "beam": "EuropeBSS",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "symbol_rate": 4999,
-      "fec": "3/4",
-      "network": "",
-      "nid": 65535,
-      "tid": 1,
-      "channel_count": 1,
-      "tv_count": 1,
-      "radio_count": 0,
-      "source_transponder_id": 15200
     },
     {
       "tp_id": "hellas_39:11514:H:2142",
@@ -4044,37 +4023,6 @@
       "source_transponder_id": 15199,
       "updated": "2026-11-21",
       "tp_id": "hellas_39:11456:H:5000"
-    },
-    {
-      "name": "KUW-003M",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hellas Sat 39.0°E",
-      "spacecraft": "HellasSat 3",
-      "position": "39.0E",
-      "frequency": 11468,
-      "polarization": "H",
-      "symbol_rate": 4999,
-      "fec": "3/4",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 1,
-      "country": "",
-      "country_code": "",
-      "beam": "EuropeBSS",
-      "provider": "",
-      "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
-      "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 512,
-      "audio": "4112 / eng / 4128 / eng",
-      "nid": 65535,
-      "tid": 1,
-      "source_channel_id": 176326,
-      "source_transponder_id": 15200,
-      "updated": "2026-11-21",
-      "tp_id": "hellas_39:11468:H:4999"
     },
     {
       "name": "Alsumaria",
@@ -16526,8 +16474,8 @@
       "beam": "EuropeBSS",
       "provider": "Digea",
       "package": "",
-      "encryption": "BISS",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 3110,
       "audio": "3112 / gre,ell / 3113 / gre,ell",
@@ -16535,7 +16483,7 @@
       "tid": 105,
       "source_channel_id": 114373,
       "source_transponder_id": 12687,
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "tp_id": "hellas_39:12414:H:11570"
     },
     {
