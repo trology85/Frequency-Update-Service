@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-29T00:05:24.877563+00:00",
+  "run_utc": "2026-12-29T10:30:24.491853+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-29T00:05:26.663713+00:00",
+  "run_utc": "2026-12-29T10:30:26.224528+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1332680,
+      "bytes": 1333960,
       "frequency_rows": 142,
       "channel_rows": 1022,
       "advertised_records": 1076,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-29T00:05:29.802079+00:00",
+  "generated_utc": "2026-12-29T10:30:30.194424+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -71,8 +71,8 @@
       "channels": 941,
       "tv": 808,
       "radio": 133,
-      "sd": 350,
-      "hd": 446,
+      "sd": 351,
+      "hd": 445,
       "uhd_4k": 12,
       "unknown_quality": 0,
       "candidate": "candidate/satbeams/astra_19_2.json"
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-29T00:05:31.054780+00:00",
+  "run_utc": "2026-12-29T10:30:31.340747+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -117,20 +117,20 @@
       "channels": 941,
       "tv": 808,
       "radio": 133,
-      "sd": 350,
-      "hd": 446,
+      "sd": 351,
+      "hd": 445,
       "uhd_4k": 12,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "c3355eaeb24529adf5fb6a261b81be9268334907fc39e28e04c3993ae06bf60e",
+      "candidate_hash": "95efebd90fc93f1360a029b96e2bf0bce069fe319831d4b480c7518c6c2b01ef",
       "current_hash": "c3355eaeb24529adf5fb6a261b81be9268334907fc39e28e04c3993ae06bf60e",
-      "changed": false,
+      "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 0
+      "updated": 49
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

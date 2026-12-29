@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-28T10:55:38.959489+00:00",
+  "generated_utc": "2026-12-29T10:30:39.246551+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-12-28"
+    "last_updated": "2026-12-29"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -16,8 +16,8 @@
     "channels": 1332,
     "tv": 1095,
     "radio": 237,
-    "sd": 546,
-    "hd": 534,
+    "sd": 547,
+    "hd": 533,
     "uhd_4k": 8,
     "unknown_quality": 7
   },
@@ -884,7 +884,7 @@
       "source_transponder_id": 3480
     },
     {
-      "tp_id": "hotbird_13:11785:H:27500",
+      "tp_id": "hotbird_13:11785:H:29900",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -894,7 +894,7 @@
       "beam": "Wide",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "network": "",
       "nid": 318,
@@ -11220,8 +11220,8 @@
       "beam": "Wide",
       "provider": "",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "BISS",
+      "free_to_air": false,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 512,
       "audio": "4112 / eng / 4128 / eng / 4144 / eng / 4160 / eng",
@@ -11229,7 +11229,7 @@
       "tid": 17185,
       "source_channel_id": 173906,
       "source_transponder_id": 15153,
-      "updated": "2026-12-24",
+      "updated": "2026-12-29",
       "tp_id": "hotbird_13:11059:H:7200"
     },
     {
@@ -20014,7 +20014,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20034,7 +20034,7 @@
       "source_channel_id": 163158,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Cricket Gold",
@@ -20045,7 +20045,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20065,7 +20065,7 @@
       "source_channel_id": 163159,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Asian Le Mans Series",
@@ -20076,7 +20076,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20096,7 +20096,7 @@
       "source_channel_id": 163160,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Sports First",
@@ -20107,7 +20107,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20127,7 +20127,7 @@
       "source_channel_id": 163163,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "World Fishing Network",
@@ -20138,7 +20138,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20158,7 +20158,7 @@
       "source_channel_id": 163168,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Wedo Film al Femminile",
@@ -20169,7 +20169,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20189,7 +20189,7 @@
       "source_channel_id": 163169,
       "source_transponder_id": 14564,
       "updated": "2026-12-02",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "TV5Monde Info",
@@ -20200,7 +20200,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20220,7 +20220,7 @@
       "source_channel_id": 173791,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "MAD VIBES HD",
@@ -26450,7 +26450,7 @@
       "tid": 7000,
       "source_channel_id": 136267,
       "source_transponder_id": 3483,
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "tp_id": "hotbird_13:12111:V:27500"
     },
     {
@@ -34020,7 +34020,7 @@
     {
       "name": "Primaset",
       "type": "TV",
-      "quality": "HD",
+      "quality": "SD",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13G",
       "position": "13.0E",
@@ -34045,7 +34045,7 @@
       "tid": 9300,
       "source_channel_id": 168954,
       "source_transponder_id": 13087,
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "tp_id": "hotbird_13:12577:H:27500"
     },
     {
