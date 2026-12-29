@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-29T10:31:10.395065+00:00",
+  "run_utc": "2026-12-29T21:46:23.915587+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-29T10:31:11.852316+00:00",
+  "run_utc": "2026-12-29T21:46:25.182693+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-52E",
       "title": "TurkmenÄlem / MonacoSat (52°E) -  - Frekanslar - KingOfSat",
-      "bytes": 491817,
-      "frequency_rows": 66,
+      "bytes": 489789,
+      "frequency_rows": 67,
       "channel_rows": 372,
-      "advertised_records": 420,
+      "advertised_records": 421,
       "block_markers": [],
       "raw_file": "raw/kingofsat/turkmenalem_52.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-29T10:31:13.774045+00:00",
+  "generated_utc": "2026-12-29T21:46:27.194368+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-29T10:31:14.121768+00:00",
+  "run_utc": "2026-12-29T21:46:27.539402+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "df077f4d21cba6ab363c89b5ae54ee518077fbd089a10b4ad65650257725d174",
-      "current_hash": "970a6c67e5bbb7b873aa28bcc79d2b5b25564c465e69ffaadf4c398c5641f968",
-      "changed": true,
+      "current_hash": "df077f4d21cba6ab363c89b5ae54ee518077fbd089a10b4ad65650257725d174",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 3
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-29T10:30:53.778458+00:00",
+  "generated_utc": "2026-12-29T21:46:10.712690+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=16E",
@@ -16731,8 +16731,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 254,
       "audio": "3541 / srp",
@@ -16740,7 +16740,7 @@
       "tid": 50100,
       "source_channel_id": 96887,
       "source_transponder_id": 11355,
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
