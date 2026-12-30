@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-29T21:46:15.013054+00:00",
+  "generated_utc": "2026-12-30T10:23:34.093139+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=23E",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "satellite": {
     "id": "astra_23_5",
@@ -15441,8 +15441,8 @@
       "beam": "PanEuropean",
       "provider": "Telekom Srbija",
       "package": "",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Conax / Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 1191,
       "audio": "1192 / srp",
@@ -15450,7 +15450,7 @@
       "tid": 3236,
       "source_channel_id": 117936,
       "source_transponder_id": 12839,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "tp_id": "astra_23_5:12402:V:30000"
     },
     {
@@ -17549,8 +17549,8 @@
       "beam": "European",
       "provider": "m:SAT TV",
       "package": "MTS (Telekom Srbija)",
-      "encryption": "",
-      "free_to_air": true,
+      "encryption": "Conax / Nagravision",
+      "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 2501,
       "audio": "2502 / eng",
@@ -17558,7 +17558,7 @@
       "tid": 3237,
       "source_channel_id": 119386,
       "source_transponder_id": 13031,
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "tp_id": "astra_23_5:12422:H:30000"
     },
     {

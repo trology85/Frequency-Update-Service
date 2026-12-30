@@ -1,15 +1,15 @@
 {
   "uydu_id": "astra_28_2",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
-  "olusturma_zamani_utc": "2026-12-29T21:46:18.935673+00:00",
+  "olusturma_zamani_utc": "2026-12-30T10:23:46.880597+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 774,
     "yeni_kanal": 774,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 0,
+    "degisen_kanal": 3,
     "tur_degisen_kanal": 0,
     "onceki_tp": 57,
     "yeni_tp": 57,
@@ -19,7 +19,38 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [],
+  "degisen_kanallar": [
+    {
+      "anahtar": "astra_28_2|astra_28_2:11306:H:27500|sid:2110",
+      "kanal_adi": "Nick Jr. Peppa",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nick Jr. Too",
+          "yeni": "Nick Jr. Peppa"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:11306:H:27500|sid:2112",
+      "kanal_adi": "NickAlvinnn!!!",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Nicktoons",
+          "yeni": "NickAlvinnn!!!"
+        }
+      }
+    },
+    {
+      "anahtar": "astra_28_2|astra_28_2:12285:V:27500|sid:6014",
+      "kanal_adi": "Sky Batman HD",
+      "degisiklikler": {
+        "kanal_adi": {
+          "onceki": "Sky Action HD",
+          "yeni": "Sky Batman HD"
+        }
+      }
+    }
+  ],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

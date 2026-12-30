@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-27T09:52:59.871054+00:00",
+  "generated_utc": "2026-12-30T10:23:46.748685+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-30"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -5717,7 +5717,7 @@
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
-      "name": "Nick Jr. Too",
+      "name": "Nick Jr. Peppa",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -5744,7 +5744,7 @@
       "tid": 2109,
       "source_channel_id": 145049,
       "source_transponder_id": 14019,
-      "updated": "2026-11-30",
+      "updated": "2026-12-30",
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
@@ -5779,7 +5779,7 @@
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
-      "name": "Nicktoons",
+      "name": "NickAlvinnn!!!",
       "type": "TV",
       "quality": "SD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -5806,7 +5806,7 @@
       "tid": 2109,
       "source_channel_id": 175480,
       "source_transponder_id": 14019,
-      "updated": "2026-11-30",
+      "updated": "2026-12-30",
       "tp_id": "astra_28_2:11306:H:27500"
     },
     {
@@ -20473,7 +20473,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Action HD",
+      "name": "Sky Batman HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20500,7 +20500,7 @@
       "tid": 2030,
       "source_channel_id": 134047,
       "source_transponder_id": 11724,
-      "updated": "2026-12-27",
+      "updated": "2026-12-30",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
