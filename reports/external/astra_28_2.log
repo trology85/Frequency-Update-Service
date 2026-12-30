@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-30T10:23:34.302688+00:00",
+  "run_utc": "2026-12-30T21:05:25.091762+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-30T10:23:35.675086+00:00",
+  "run_utc": "2026-12-30T21:05:26.842998+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-28.2E",
       "title": "Astra 2E / Astra 2F / Astra 2G (28.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 896261,
+      "bytes": 895709,
       "frequency_rows": 145,
-      "channel_rows": 577,
-      "advertised_records": 676,
+      "channel_rows": 576,
+      "advertised_records": 675,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_28_2.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-30T10:23:45.974161+00:00",
+  "generated_utc": "2026-12-30T21:05:28.754095+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-27"
+      "source_updated": "2026-12-30"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-30T10:23:46.842562+00:00",
+  "run_utc": "2026-12-30T21:05:29.474253+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "3ae5368106395d6f486e4f840510567d8516c22bd844c89a293027523efeef05",
-      "current_hash": "897c6b8c72672907507aa74f9450e8e0c43f3a5f2df8cf0b778eb69b64ec1b26",
-      "changed": true,
+      "current_hash": "3ae5368106395d6f486e4f840510567d8516c22bd844c89a293027523efeef05",
+      "changed": false,
       "added": 0,
       "removed": 0,
-      "updated": 3
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false
