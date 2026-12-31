@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "30.12.2026 21:04:37",
+  "guncelleme_tarihi": "31.12.2026 10:16:02",
   "uydu_adi": "Türksat 42.0°E",
-  "toplam_kanal": 728,
+  "toplam_kanal": 730,
   "toplam_tp": 49,
   "transponderler": [
     {
@@ -405,9 +405,9 @@
       "fec": "3/4",
       "uydu": "T6A",
       "kapsama": "Batı",
-      "kanal_sayisi": 14,
+      "kanal_sayisi": 16,
       "tv_sayisi": 9,
-      "radyo_sayisi": 5,
+      "radyo_sayisi": 7,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
     },
@@ -6641,6 +6641,38 @@
       "uydu": "T6A",
       "kalite": "SD",
       "tur": "TV",
+      "tp_id": "12149_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
+      "kanal_adi": "BRT RADYO",
+      "frekans": 12149,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "",
+      "ses_pid": "6131",
+      "uydu": "T6A",
+      "kalite": "Bilinmeyen",
+      "tur": "RADYO",
+      "tp_id": "12149_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
+      "kanal_adi": "ERKAM RADYO",
+      "frekans": 12149,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "",
+      "ses_pid": "6135",
+      "uydu": "T6A",
+      "kalite": "Bilinmeyen",
+      "tur": "RADYO",
       "tp_id": "12149_V_27500",
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
