@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-17T09:20:42.835230+00:00",
+  "guncelleme_tarihi": "2026-12-31T10:16:54.031848+00:00",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "toplam_kanal": 666,
+  "toplam_kanal": 665,
   "toplam_tp": 35,
   "transponderler": [
     {
@@ -377,8 +377,8 @@
       "fec": "3/4",
       "uydu": "Astra 3B",
       "kapsama": "European",
-      "kanal_sayisi": 42,
-      "tv_sayisi": 41,
+      "kanal_sayisi": 41,
+      "tv_sayisi": 40,
       "radyo_sayisi": 1,
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E"
@@ -7480,24 +7480,6 @@
       "konum_id": "astra_23_5",
       "konum_adi": "Astra 3B/3C 23.5°E",
       "kapsama": "PanEuropean"
-    },
-    {
-      "kanal_adi": "Ona TV",
-      "frekans": 12441,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "781",
-      "ses_pid": "782 / eng",
-      "uydu": "Astra 3B",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "20078",
-      "paket": "m:SAT TV",
-      "tp_id": "astra_23_5:12441:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "European"
     },
     {
       "kanal_adi": "ONS",

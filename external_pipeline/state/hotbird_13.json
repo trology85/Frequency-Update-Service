@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-30T10:22:44.694839+00:00",
+  "generated_utc": "2026-12-31T10:16:37.268391+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2026-12-30"
+    "last_updated": "2026-12-31"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -13,11 +13,11 @@
   },
   "counts": {
     "transponders": 82,
-    "channels": 1332,
-    "tv": 1095,
+    "channels": 1333,
+    "tv": 1096,
     "radio": 237,
     "sd": 547,
-    "hd": 533,
+    "hd": 534,
     "uhd_4k": 8,
     "unknown_quality": 7
   },
@@ -311,8 +311,8 @@
       "network": "GlobeCast",
       "nid": 318,
       "tid": 12600,
-      "channel_count": 16,
-      "tv_count": 12,
+      "channel_count": 17,
+      "tv_count": 13,
       "radio_count": 4,
       "source_transponder_id": 3399
     },
@@ -884,7 +884,7 @@
       "source_transponder_id": 3480
     },
     {
-      "tp_id": "hotbird_13:11785:H:27500",
+      "tp_id": "hotbird_13:11785:H:29900",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -894,7 +894,7 @@
       "beam": "Wide",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "network": "",
       "nid": 318,
@@ -905,7 +905,7 @@
       "source_transponder_id": 14564
     },
     {
-      "tp_id": "hotbird_13:11804:V:30000",
+      "tp_id": "hotbird_13:11804:V:27500",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -915,7 +915,7 @@
       "beam": "SouthEast",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "network": "Nova",
       "nid": 318,
@@ -9918,8 +9918,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "",
-      "encryption": "Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1840,
       "audio": "1841 / ita / 1842 / ita / 1843 / eng",
@@ -9927,7 +9927,7 @@
       "tid": 12500,
       "source_channel_id": 94848,
       "source_transponder_id": 11218,
-      "updated": "2026-12-28",
+      "updated": "2026-12-31",
       "tp_id": "hotbird_13:11013:H:29900"
     },
     {
@@ -10920,6 +10920,37 @@
       "source_channel_id": 175901,
       "source_transponder_id": 3399,
       "updated": "2026-11-19",
+      "tp_id": "hotbird_13:11034:V:27500"
+    },
+    {
+      "name": "AL24 NEWS HD",
+      "type": "TV",
+      "quality": "HD",
+      "satellite_group": "Hot Bird 13.0°E",
+      "spacecraft": "Eutelsat Hot Bird 13G",
+      "position": "13.0E",
+      "frequency": 11034,
+      "polarization": "V",
+      "symbol_rate": 27500,
+      "fec": "3/4",
+      "system": "DVB-S",
+      "modulation": "QPSK",
+      "sid": 1710,
+      "country": "",
+      "country_code": "",
+      "beam": "Wide",
+      "provider": "GlobeCast",
+      "package": "",
+      "encryption": "",
+      "free_to_air": true,
+      "compression": "MPEG-4 AVC (H.264)",
+      "vpid": 1020,
+      "audio": "1030",
+      "nid": 318,
+      "tid": 12600,
+      "source_channel_id": 180003,
+      "source_transponder_id": 3399,
+      "updated": "2026-12-31",
       "tp_id": "hotbird_13:11034:V:27500"
     },
     {
@@ -18452,7 +18483,7 @@
       "tid": 15800,
       "source_channel_id": 113592,
       "source_transponder_id": 3411,
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "tp_id": "hotbird_13:11662:V:27500"
     },
     {
@@ -20014,7 +20045,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20034,7 +20065,7 @@
       "source_channel_id": 163158,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Cricket Gold",
@@ -20045,7 +20076,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20065,7 +20096,7 @@
       "source_channel_id": 163159,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Asian Le Mans Series",
@@ -20076,7 +20107,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20096,7 +20127,7 @@
       "source_channel_id": 163160,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Sports First",
@@ -20107,7 +20138,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20127,7 +20158,7 @@
       "source_channel_id": 163163,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "World Fishing Network",
@@ -20138,7 +20169,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20158,7 +20189,7 @@
       "source_channel_id": 163168,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Wedo Film al Femminile",
@@ -20169,7 +20200,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20189,7 +20220,7 @@
       "source_channel_id": 163169,
       "source_transponder_id": 14564,
       "updated": "2026-12-02",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "TV5Monde Info",
@@ -20200,7 +20231,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20220,7 +20251,7 @@
       "source_channel_id": 173791,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "MAD VIBES HD",
@@ -20231,7 +20262,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20251,7 +20282,7 @@
       "source_channel_id": 175941,
       "source_transponder_id": 3472,
       "updated": "2026-12-02",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "MAD REWIND HD",
@@ -20262,7 +20293,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20282,7 +20313,7 @@
       "source_channel_id": 175942,
       "source_transponder_id": 3472,
       "updated": "2026-12-02",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Cosmote Sport Highlights",
@@ -20293,7 +20324,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20313,7 +20344,7 @@
       "source_channel_id": 155973,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Travel Channel Europe",
@@ -20324,7 +20355,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20344,7 +20375,7 @@
       "source_channel_id": 136719,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Nat Geo Wild Europe",
@@ -20355,7 +20386,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20375,7 +20406,7 @@
       "source_channel_id": 136720,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "MTV Greece",
@@ -20386,7 +20417,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20406,7 +20437,7 @@
       "source_channel_id": 136716,
       "source_transponder_id": 3472,
       "updated": "2021-07-28",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports1HD",
@@ -20417,7 +20448,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20437,7 +20468,7 @@
       "source_channel_id": 175943,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports Extra 2",
@@ -20448,7 +20479,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20468,7 +20499,7 @@
       "source_channel_id": 158927,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports 6",
@@ -20479,7 +20510,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20499,7 +20530,7 @@
       "source_channel_id": 137060,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports Start",
@@ -20510,7 +20541,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20530,7 +20561,7 @@
       "source_channel_id": 137062,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "IDJ Kids",
@@ -20541,7 +20572,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20561,7 +20592,7 @@
       "source_channel_id": 138844,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Disney Junior Greece",
@@ -20572,7 +20603,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20592,7 +20623,7 @@
       "source_channel_id": 138845,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports Extra 1",
@@ -20603,7 +20634,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20623,7 +20654,7 @@
       "source_channel_id": 141617,
       "source_transponder_id": 3472,
       "updated": "2022-05-12",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novastars",
@@ -20634,7 +20665,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20654,7 +20685,7 @@
       "source_channel_id": 140294,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports 5",
@@ -20665,7 +20696,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20685,7 +20716,7 @@
       "source_channel_id": 158928,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Disney Channel Greece",
@@ -20696,7 +20727,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20716,7 +20747,7 @@
       "source_channel_id": 141618,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Animal Planet Africa",
@@ -20727,7 +20758,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20747,7 +20778,7 @@
       "source_channel_id": 138848,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Novasports Prime",
@@ -20758,7 +20789,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20778,7 +20809,7 @@
       "source_channel_id": 155975,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "Smile TV Greece",
@@ -20789,7 +20820,7 @@
       "position": "13.0E",
       "frequency": 11804,
       "polarization": "V",
-      "symbol_rate": 30000,
+      "symbol_rate": 27500,
       "fec": "5/6",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20809,7 +20840,7 @@
       "source_channel_id": 158929,
       "source_transponder_id": 3472,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11804:V:30000"
+      "tp_id": "hotbird_13:11804:V:27500"
     },
     {
       "name": "MagentaSport3League",

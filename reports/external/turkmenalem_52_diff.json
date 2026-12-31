@@ -1,13 +1,13 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-30T21:05:38.825983+00:00",
+  "olusturma_zamani_utc": "2026-12-31T10:17:07.882375+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": false,
+  "degisiklik_var": true,
   "ozet": {
     "onceki_kanal": 473,
-    "yeni_kanal": 473,
-    "eklenen_kanal": 0,
+    "yeni_kanal": 474,
+    "eklenen_kanal": 1,
     "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
@@ -15,12 +15,45 @@
     "yeni_tp": 24,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 0
+    "degisen_tp": 1
   },
-  "eklenen_kanallar": [],
+  "eklenen_kanallar": [
+    {
+      "kanal_adi": "КИНОКНИГА HD",
+      "frekans": 12341,
+      "polarizasyon": "V",
+      "sembol_orani": 28000,
+      "fec": "9/10",
+      "video_pid": "1280",
+      "ses_pid": "1281 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "601",
+      "paket": "Alem TV",
+      "tp_id": "turkmenalem_52:12341:V:28000",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    }
+  ],
   "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": []
+  "degisen_transponderler": [
+    {
+      "anahtar": "turkmenalem_52:12341:V:28000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 36,
+          "yeni": 37
+        },
+        "tv_sayisi": {
+          "onceki": 36,
+          "yeni": 37
+        }
+      }
+    }
+  ]
 }

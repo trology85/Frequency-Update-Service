@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-29T10:31:14.064478+00:00",
+  "generated_utc": "2026-12-31T10:17:07.794135+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=52E",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-31"
   },
   "satellite": {
     "id": "turkmenalem_52",
@@ -13,10 +13,10 @@
   },
   "counts": {
     "transponders": 24,
-    "channels": 477,
-    "tv": 471,
+    "channels": 478,
+    "tv": 472,
     "radio": 6,
-    "sd": 218,
+    "sd": 219,
     "hd": 251,
     "uhd_4k": 2,
     "unknown_quality": 0
@@ -416,8 +416,8 @@
       "network": "Alem TV",
       "nid": 115,
       "tid": 522,
-      "channel_count": 36,
-      "tv_count": 36,
+      "channel_count": 37,
+      "tv_count": 37,
       "radio_count": 0,
       "source_transponder_id": 13536
     },
@@ -11531,6 +11531,37 @@
       "source_channel_id": 162032,
       "source_transponder_id": 13536,
       "updated": "2026-11-19",
+      "tp_id": "turkmenalem_52:12341:V:28000"
+    },
+    {
+      "name": "КИНОКНИГА HD",
+      "type": "TV",
+      "quality": "SD",
+      "satellite_group": "TurkmenÄlem / MonacoSat 52.0°E",
+      "spacecraft": "TurkmenAlem",
+      "position": "52.0E",
+      "frequency": 12341,
+      "polarization": "V",
+      "symbol_rate": 28000,
+      "fec": "9/10",
+      "system": "DVB-S2",
+      "modulation": "8PSK",
+      "sid": 601,
+      "country": "",
+      "country_code": "",
+      "beam": "West",
+      "provider": "Alem TV",
+      "package": "Alem TV",
+      "encryption": "Panaccess",
+      "free_to_air": false,
+      "compression": "HEVC (H.265)",
+      "vpid": 1280,
+      "audio": "1281 / rus",
+      "nid": 115,
+      "tid": 522,
+      "source_channel_id": 180002,
+      "source_transponder_id": 13536,
+      "updated": "2026-12-31",
       "tp_id": "turkmenalem_52:12341:V:28000"
     },
     {

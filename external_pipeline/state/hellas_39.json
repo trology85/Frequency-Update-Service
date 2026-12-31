@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-29T10:30:45.095785+00:00",
+  "generated_utc": "2026-12-31T10:16:41.661782+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=39E",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-31"
   },
   "satellite": {
     "id": "hellas_39",
@@ -2125,12 +2125,12 @@
       "free_to_air": false,
       "compression": "MPEG-4",
       "vpid": 2751,
-      "audio": "2752 / alb",
+      "audio": "2752 / alb / 2754 / eng",
       "nid": 926,
       "tid": 1010,
       "source_channel_id": 129838,
       "source_transponder_id": 13651,
-      "updated": "2026-12-26",
+      "updated": "2026-12-31",
       "tp_id": "hellas_39:10890:H:30000"
     },
     {

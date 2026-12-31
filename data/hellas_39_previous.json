@@ -1,9 +1,9 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-26T09:29:49.099514+00:00",
+  "guncelleme_tarihi": "2026-12-29T00:05:43.202558+00:00",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "toplam_kanal": 610,
-  "toplam_tp": 35,
+  "toplam_kanal": 609,
+  "toplam_tp": 34,
   "transponderler": [
     {
       "tp_id": "hellas_39:10730:H:30000",
@@ -80,20 +80,6 @@
       "frekans": 11456,
       "polarizasyon": "H",
       "sembol_orani": 5000,
-      "fec": "3/4",
-      "uydu": "HellasSat 3",
-      "kapsama": "EuropeBSS",
-      "kanal_sayisi": 1,
-      "tv_sayisi": 1,
-      "radyo_sayisi": 0,
-      "konum_id": "hellas_39",
-      "konum_adi": "Hellas Sat 39.0°E"
-    },
-    {
-      "tp_id": "hellas_39:11468:H:4999",
-      "frekans": 11468,
-      "polarizasyon": "H",
-      "sembol_orani": 4999,
       "fec": "3/4",
       "uydu": "HellasSat 3",
       "kapsama": "EuropeBSS",
@@ -6019,24 +6005,6 @@
       "sid": "1",
       "paket": "",
       "tp_id": "hellas_39:11456:H:5000",
-      "konum_id": "hellas_39",
-      "konum_adi": "Hellas Sat 39.0°E",
-      "kapsama": "EuropeBSS"
-    },
-    {
-      "kanal_adi": "KUW-003M",
-      "frekans": 11468,
-      "polarizasyon": "H",
-      "sembol_orani": 4999,
-      "fec": "3/4",
-      "video_pid": "512",
-      "ses_pid": "4112 / eng / 4128 / eng",
-      "uydu": "HellasSat 3",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "1",
-      "paket": "",
-      "tp_id": "hellas_39:11468:H:4999",
       "konum_id": "hellas_39",
       "konum_adi": "Hellas Sat 39.0°E",
       "kapsama": "EuropeBSS"

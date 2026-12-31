@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-30T21:05:20.750896+00:00",
+  "run_utc": "2026-12-31T10:16:49.630244+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 46,
-      "channels": 679,
-      "raw_channel_rows": 679,
+      "channels": 678,
+      "raw_channel_rows": 678,
       "raw_file": "raw/satbeams/astra_23_5.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-30T21:05:22.432933+00:00",
+  "run_utc": "2026-12-31T10:16:51.213119+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-23.5E",
       "title": "Astra 3B / Astra 3C (23.5°E) -  - Frekanslar - KingOfSat",
-      "bytes": 869523,
+      "bytes": 869343,
       "frequency_rows": 92,
       "channel_rows": 664,
       "advertised_records": 731,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-30T21:05:24.209056+00:00",
+  "generated_utc": "2026-12-31T10:16:53.279791+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,10 +68,10 @@
       "id": "astra_23_5",
       "ok": true,
       "transponders": 35,
-      "channels": 666,
-      "tv": 549,
+      "channels": 665,
+      "tv": 548,
       "radio": 117,
-      "sd": 363,
+      "sd": 362,
       "hd": 186,
       "uhd_4k": 0,
       "unknown_quality": 0,
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-30T21:05:24.998279+00:00",
+  "run_utc": "2026-12-31T10:16:54.124054+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -114,23 +114,23 @@
       "errors": [],
       "warnings": [],
       "transponders": 35,
-      "channels": 666,
-      "tv": 549,
+      "channels": 665,
+      "tv": 548,
       "radio": 117,
-      "sd": 363,
+      "sd": 362,
       "hd": 186,
       "uhd_4k": 0,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "7d2ca99e3b84fe37e5bf413b1609f5a64fd8d32283effd33086ae3467639f7e2",
+      "candidate_hash": "676ef80b701f6fb87f8f6cefa7593755439bb606453e60a4bc00df7e65d5fb32",
       "current_hash": "7d2ca99e3b84fe37e5bf413b1609f5a64fd8d32283effd33086ae3467639f7e2",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true
