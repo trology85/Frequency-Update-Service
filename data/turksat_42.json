@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "31.12.2026 10:16:02",
+  "guncelleme_tarihi": "31.12.2026 21:13:45",
   "uydu_adi": "Türksat 42.0°E",
-  "toplam_kanal": 730,
+  "toplam_kanal": 731,
   "toplam_tp": 49,
   "transponderler": [
     {
@@ -349,8 +349,8 @@
       "fec": "3/4",
       "uydu": "T4A",
       "kapsama": "Batı",
-      "kanal_sayisi": 13,
-      "tv_sayisi": 6,
+      "kanal_sayisi": 14,
+      "tv_sayisi": 7,
       "radyo_sayisi": 7,
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
@@ -5617,6 +5617,22 @@
       "uydu": "T4A",
       "kalite": "Bilinmeyen",
       "tur": "RADYO",
+      "tp_id": "12034_V_27500",
+      "konum_id": "turksat_42",
+      "konum_adi": "Türksat 42.0°E"
+    },
+    {
+      "kanal_adi": "ANADOLUM",
+      "frekans": 12034,
+      "polarizasyon": "V",
+      "kapsama": "Batı",
+      "sembol_orani": 27500,
+      "fec": "3/4",
+      "video_pid": "123",
+      "ses_pid": "223",
+      "uydu": "T4A",
+      "kalite": "SD",
+      "tur": "TV",
       "tp_id": "12034_V_27500",
       "konum_id": "turksat_42",
       "konum_adi": "Türksat 42.0°E"
