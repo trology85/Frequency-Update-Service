@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-31T10:16:49.434214+00:00",
+  "generated_utc": "2026-12-31T21:14:38.385710+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=16E",
@@ -10345,8 +10345,8 @@
       "beam": "EUROPEB",
       "provider": "",
       "package": "",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 258,
       "audio": "3581 / eng",
@@ -10354,7 +10354,7 @@
       "tid": 40200,
       "source_channel_id": 174520,
       "source_transponder_id": 15164,
-      "updated": "2026-12-26",
+      "updated": "2026-12-31",
       "tp_id": "eutelsat_16:11231:V:42000"
     },
     {
@@ -10438,8 +10438,8 @@
       "beam": "EUROPEB",
       "provider": "",
       "package": "",
-      "encryption": "Videoguard / Conax / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 261,
       "audio": "3611 / eng",
@@ -10447,7 +10447,7 @@
       "tid": 40200,
       "source_channel_id": 174523,
       "source_transponder_id": 15164,
-      "updated": "2026-12-26",
+      "updated": "2026-12-31",
       "tp_id": "eutelsat_16:11231:V:42000"
     },
     {
@@ -10469,8 +10469,8 @@
       "beam": "EUROPEB",
       "provider": "",
       "package": "",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 262,
       "audio": "3621 / eng",
@@ -10478,7 +10478,7 @@
       "tid": 40200,
       "source_channel_id": 174524,
       "source_transponder_id": 15164,
-      "updated": "2026-12-26",
+      "updated": "2026-12-31",
       "tp_id": "eutelsat_16:11231:V:42000"
     },
     {
@@ -14747,8 +14747,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 266,
       "audio": "3661 / srp",
@@ -14756,7 +14756,7 @@
       "tid": 40900,
       "source_channel_id": 124104,
       "source_transponder_id": 11849,
-      "updated": "2020-01-15",
+      "updated": "2026-12-31",
       "tp_id": "eutelsat_16:11387:H:32000"
     },
     {

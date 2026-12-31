@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2026-12-31T10:16:37.268391+00:00",
+  "generated_utc": "2026-12-31T21:14:20.633901+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
@@ -11539,7 +11539,7 @@
       "tid": 13100,
       "source_channel_id": 153113,
       "source_transponder_id": 3404,
-      "updated": "2026-11-06",
+      "updated": "2026-12-31",
       "tp_id": "hotbird_13:11137:H:27500"
     },
     {

@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-31T10:16:23.572187+00:00",
+  "run_utc": "2026-12-31T21:13:59.981452+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-31T10:16:25.263778+00:00",
+  "run_utc": "2026-12-31T21:14:02.145490+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1347066,
+      "bytes": 1345981,
       "frequency_rows": 142,
-      "channel_rows": 1040,
-      "advertised_records": 1093,
+      "channel_rows": 1039,
+      "advertised_records": 1092,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_19_2.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-31T10:16:28.301628+00:00",
+  "generated_utc": "2026-12-31T21:14:06.492074+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-28"
+      "source_updated": "2026-12-31"
     }
   ]
 }
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-31T10:16:29.693207+00:00",
+  "run_utc": "2026-12-31T21:14:08.882006+00:00",
   "ok": true,
-  "should_publish": true,
+  "should_publish": false,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -125,12 +125,12 @@
       "missing_core_fields": 0,
       "duplicate_identities": 0,
       "candidate_hash": "53e46e57c04fb36a3f611335616522a8124992297b47378e773a4e4805a08ff3",
-      "current_hash": "a6e9b155214ccc33ebdb9e331de774f32c613ab0706f93e94422902e6c4bdf7e",
-      "changed": true,
+      "current_hash": "53e46e57c04fb36a3f611335616522a8124992297b47378e773a4e4805a08ff3",
+      "changed": false,
       "added": 0,
-      "removed": 1,
-      "updated": 51
+      "removed": 0,
+      "updated": 0
     }
   ]
 }
-SHOULD_PUBLISH=true
+SHOULD_PUBLISH=false

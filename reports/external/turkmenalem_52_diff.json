@@ -1,25 +1,45 @@
 {
   "uydu_id": "turkmenalem_52",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "olusturma_zamani_utc": "2026-12-31T10:17:07.882375+00:00",
+  "olusturma_zamani_utc": "2026-12-31T21:15:03.878791+00:00",
   "ilk_yayin": false,
   "degisiklik_var": true,
   "ozet": {
-    "onceki_kanal": 473,
+    "onceki_kanal": 474,
     "yeni_kanal": 474,
     "eklenen_kanal": 1,
-    "silinen_kanal": 0,
+    "silinen_kanal": 1,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 24,
     "yeni_tp": 24,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 2
   },
   "eklenen_kanallar": [
     {
-      "kanal_adi": "КИНОКНИГА HD",
+      "kanal_adi": "PREMIUM HD",
+      "frekans": 12380,
+      "polarizasyon": "V",
+      "sembol_orani": 28000,
+      "fec": "9/10",
+      "video_pid": "1239",
+      "ses_pid": "1240 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "4K",
+      "tur": "TV",
+      "sid": "718",
+      "paket": "Alem TV",
+      "tp_id": "turkmenalem_52:12380:V:28000",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    }
+  ],
+  "silinen_kanallar": [
+    {
+      "kanal_adi": "PREMIUM HD",
       "frekans": 12341,
       "polarizasyon": "V",
       "sembol_orani": 28000,
@@ -27,9 +47,9 @@
       "video_pid": "1280",
       "ses_pid": "1281 / rus",
       "uydu": "TurkmenAlem",
-      "kalite": "SD",
+      "kalite": "4K",
       "tur": "TV",
-      "sid": "601",
+      "sid": "638",
       "paket": "Alem TV",
       "tp_id": "turkmenalem_52:12341:V:28000",
       "konum_id": "turkmenalem_52",
@@ -37,7 +57,6 @@
       "kapsama": "West"
     }
   ],
-  "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
@@ -46,12 +65,25 @@
       "anahtar": "turkmenalem_52:12341:V:28000",
       "degisiklikler": {
         "kanal_sayisi": {
-          "onceki": 36,
-          "yeni": 37
+          "onceki": 37,
+          "yeni": 36
         },
         "tv_sayisi": {
-          "onceki": 36,
-          "yeni": 37
+          "onceki": 37,
+          "yeni": 36
+        }
+      }
+    },
+    {
+      "anahtar": "turkmenalem_52:12380:V:28000",
+      "degisiklikler": {
+        "kanal_sayisi": {
+          "onceki": 29,
+          "yeni": 30
+        },
+        "tv_sayisi": {
+          "onceki": 29,
+          "yeni": 30
         }
       }
     }

@@ -1,59 +1,26 @@
 {
   "uydu_id": "astra_23_5",
   "uydu_adi": "Astra 3B/3C 23.5°E",
-  "olusturma_zamani_utc": "2026-12-31T10:16:54.341420+00:00",
+  "olusturma_zamani_utc": "2026-12-31T21:14:44.943786+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
-    "onceki_kanal": 660,
+    "onceki_kanal": 659,
     "yeni_kanal": 659,
     "eklenen_kanal": 0,
-    "silinen_kanal": 1,
+    "silinen_kanal": 0,
     "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 34,
     "yeni_tp": 34,
     "eklenen_tp": 0,
     "silinen_tp": 0,
-    "degisen_tp": 1
+    "degisen_tp": 0
   },
   "eklenen_kanallar": [],
-  "silinen_kanallar": [
-    {
-      "kanal_adi": "Ona TV",
-      "frekans": 12441,
-      "polarizasyon": "V",
-      "sembol_orani": 30000,
-      "fec": "3/4",
-      "video_pid": "781",
-      "ses_pid": "782 / eng",
-      "uydu": "Astra 3B",
-      "kalite": "SD",
-      "tur": "TV",
-      "sid": "20078",
-      "paket": "m:SAT TV",
-      "tp_id": "astra_23_5:12441:V:30000",
-      "konum_id": "astra_23_5",
-      "konum_adi": "Astra 3B/3C 23.5°E",
-      "kapsama": "European"
-    }
-  ],
+  "silinen_kanallar": [],
   "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
-  "degisen_transponderler": [
-    {
-      "anahtar": "astra_23_5:12441:V:30000",
-      "degisiklikler": {
-        "kanal_sayisi": {
-          "onceki": 42,
-          "yeni": 41
-        },
-        "tv_sayisi": {
-          "onceki": 41,
-          "yeni": 40
-        }
-      }
-    }
-  ]
+  "degisen_transponderler": []
 }

@@ -1,8 +1,8 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2026-12-29T10:31:14.064478+00:00",
+  "guncelleme_tarihi": "2026-12-31T10:17:07.794135+00:00",
   "uydu_adi": "TurkmenÄlem / MonacoSat 52.0°E",
-  "toplam_kanal": 477,
+  "toplam_kanal": 478,
   "toplam_tp": 24,
   "transponderler": [
     {
@@ -265,8 +265,8 @@
       "fec": "9/10",
       "uydu": "TurkmenAlem",
       "kapsama": "West",
-      "kanal_sayisi": 36,
-      "tv_sayisi": 36,
+      "kanal_sayisi": 37,
+      "tv_sayisi": 37,
       "radyo_sayisi": 0,
       "konum_id": "turkmenalem_52",
       "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E"
@@ -8887,6 +8887,24 @@
       "kalite": "SD",
       "tur": "TV",
       "sid": "633",
+      "paket": "Alem TV",
+      "tp_id": "turkmenalem_52:12341:V:28000",
+      "konum_id": "turkmenalem_52",
+      "konum_adi": "TurkmenÄlem / MonacoSat 52.0°E",
+      "kapsama": "West"
+    },
+    {
+      "kanal_adi": "КИНОКНИГА HD",
+      "frekans": 12341,
+      "polarizasyon": "V",
+      "sembol_orani": 28000,
+      "fec": "9/10",
+      "video_pid": "1280",
+      "ses_pid": "1281 / rus",
+      "uydu": "TurkmenAlem",
+      "kalite": "SD",
+      "tur": "TV",
+      "sid": "601",
       "paket": "Alem TV",
       "tp_id": "turkmenalem_52:12341:V:28000",
       "konum_id": "turkmenalem_52",

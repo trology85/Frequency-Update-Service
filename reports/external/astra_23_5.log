@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-31T10:16:49.630244+00:00",
+  "run_utc": "2026-12-31T21:14:38.673155+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-31T10:16:51.213119+00:00",
+  "run_utc": "2026-12-31T21:14:40.704861+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,10 +32,10 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-23.5E",
       "title": "Astra 3B / Astra 3C (23.5°E) -  - Frekanslar - KingOfSat",
-      "bytes": 869343,
+      "bytes": 868291,
       "frequency_rows": 92,
-      "channel_rows": 664,
-      "advertised_records": 731,
+      "channel_rows": 663,
+      "advertised_records": 730,
       "block_markers": [],
       "raw_file": "raw/kingofsat/astra_23_5.html",
       "errors": []
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-31T10:16:53.279791+00:00",
+  "generated_utc": "2026-12-31T21:14:43.626040+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -54,7 +54,7 @@
       "channels": 0,
       "tv": 0,
       "radio": 0,
-      "source_updated": "2026-12-28"
+      "source_updated": "2026-12-31"
     }
   ]
 }
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-31T10:16:54.124054+00:00",
+  "run_utc": "2026-12-31T21:14:44.903936+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,12 +124,12 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "676ef80b701f6fb87f8f6cefa7593755439bb606453e60a4bc00df7e65d5fb32",
-      "current_hash": "7d2ca99e3b84fe37e5bf413b1609f5a64fd8d32283effd33086ae3467639f7e2",
+      "candidate_hash": "3b9c3d2e5cbbbdc15ef8ebec8ce123638ca1e3a6836e33b95da291300321c0df",
+      "current_hash": "676ef80b701f6fb87f8f6cefa7593755439bb606453e60a4bc00df7e65d5fb32",
       "changed": true,
       "added": 0,
-      "removed": 1,
-      "updated": 0
+      "removed": 0,
+      "updated": 1
     }
   ]
 }
