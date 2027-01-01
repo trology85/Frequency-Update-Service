@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-31T21:14:31.522516+00:00",
+  "run_utc": "2027-01-01T10:45:39.940170+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-31T21:14:33.585219+00:00",
+  "run_utc": "2027-01-01T10:45:41.808716+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-16E",
       "title": "Eutelsat 16D (16°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1149912,
+      "bytes": 1148999,
       "frequency_rows": 214,
       "channel_rows": 835,
       "advertised_records": 999,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-31T21:14:36.846344+00:00",
+  "generated_utc": "2027-01-01T10:45:44.279308+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-31T21:14:38.512084+00:00",
+  "run_utc": "2027-01-01T10:45:45.382309+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -124,12 +124,12 @@
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "648238ede3e394734504f152f43ff33cbcfe5560d7a5e48e6c34673409a820db",
-      "current_hash": "44aeff80f6f3db2bff6314fa64995f0b29f505ec1bccb315e7cc8e30bb1d44bf",
+      "candidate_hash": "06635f601010406d473bb8406b06286d781dc289780985bd4718e615ab686410",
+      "current_hash": "648238ede3e394734504f152f43ff33cbcfe5560d7a5e48e6c34673409a820db",
       "changed": true,
       "added": 0,
       "removed": 0,
-      "updated": 4
+      "updated": 36
     }
   ]
 }

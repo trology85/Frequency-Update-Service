@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-31T21:13:59.981452+00:00",
+  "run_utc": "2027-01-01T10:45:14.638201+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 2,
       "transponders": 98,
-      "channels": 973,
-      "raw_channel_rows": 973,
+      "channels": 967,
+      "raw_channel_rows": 967,
       "raw_file": "raw/satbeams/astra_19_2.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-31T21:14:02.145490+00:00",
+  "run_utc": "2027-01-01T10:45:16.547895+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-19.2E",
       "title": "Astra 1M / Astra 1N / Astra 1P (19.2°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1345981,
+      "bytes": 1345938,
       "frequency_rows": 142,
       "channel_rows": 1039,
       "advertised_records": 1092,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-31T21:14:06.492074+00:00",
+  "generated_utc": "2027-01-01T10:45:20.007157+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,10 +68,10 @@
       "id": "astra_19_2",
       "ok": true,
       "transponders": 88,
-      "channels": 940,
-      "tv": 807,
-      "radio": 133,
-      "sd": 350,
+      "channels": 934,
+      "tv": 806,
+      "radio": 128,
+      "sd": 349,
       "hd": 445,
       "uhd_4k": 12,
       "unknown_quality": 0,
@@ -103,9 +103,9 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-31T21:14:08.882006+00:00",
+  "run_utc": "2027-01-01T10:45:21.520880+00:00",
   "ok": true,
-  "should_publish": false,
+  "should_publish": true,
   "source": "Satbeams API",
   "satellites": [
     {
@@ -114,23 +114,23 @@
       "errors": [],
       "warnings": [],
       "transponders": 88,
-      "channels": 940,
-      "tv": 807,
-      "radio": 133,
-      "sd": 350,
+      "channels": 934,
+      "tv": 806,
+      "radio": 128,
+      "sd": 349,
       "hd": 445,
       "uhd_4k": 12,
       "unknown_quality": 0,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "53e46e57c04fb36a3f611335616522a8124992297b47378e773a4e4805a08ff3",
+      "candidate_hash": "50a43350de6f134791120e1818393a83380745e6edbfed53127fddacaa9a5c85",
       "current_hash": "53e46e57c04fb36a3f611335616522a8124992297b47378e773a4e4805a08ff3",
-      "changed": false,
+      "changed": true,
       "added": 0,
-      "removed": 0,
-      "updated": 0
+      "removed": 6,
+      "updated": 57
     }
   ]
 }
-SHOULD_PUBLISH=false
+SHOULD_PUBLISH=true

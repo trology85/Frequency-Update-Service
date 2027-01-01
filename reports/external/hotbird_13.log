@@ -1,7 +1,7 @@
 
 ===== fetch_satbeams.py =====
 {
-  "run_utc": "2026-12-31T21:14:09.040891+00:00",
+  "run_utc": "2027-01-01T10:45:21.675022+00:00",
   "source": "Satbeams API",
   "ok": true,
   "satellites": [
@@ -12,8 +12,8 @@
       "errors": [],
       "pages": 3,
       "transponders": 112,
-      "channels": 1378,
-      "raw_channel_rows": 1378,
+      "channels": 1375,
+      "raw_channel_rows": 1375,
       "raw_file": "raw/satbeams/hotbird_13.json"
     }
   ]
@@ -21,7 +21,7 @@
 
 ===== fetch_kingofsat.py =====
 {
-  "run_utc": "2026-12-31T21:14:11.882567+00:00",
+  "run_utc": "2027-01-01T10:45:24.257470+00:00",
   "source": "KingOfSat",
   "ok": true,
   "satellites": [
@@ -32,7 +32,7 @@
       "status": 200,
       "final_url": "https://tr.kingofsat.net/pos-13E",
       "title": "Hot Bird 13F / Hot Bird 13G (13°E) -  - Frekanslar - KingOfSat",
-      "bytes": 1820082,
+      "bytes": 1825231,
       "frequency_rows": 178,
       "channel_rows": 1473,
       "advertised_records": 1573,
@@ -45,7 +45,7 @@
 
 ===== parse_kingofsat.py =====
 {
-  "generated_utc": "2026-12-31T21:14:17.078914+00:00",
+  "generated_utc": "2027-01-01T10:45:28.118737+00:00",
   "source": "KingOfSat",
   "satellites": [
     {
@@ -68,11 +68,11 @@
       "id": "hotbird_13",
       "ok": true,
       "transponders": 82,
-      "channels": 1333,
-      "tv": 1096,
+      "channels": 1330,
+      "tv": 1093,
       "radio": 237,
-      "sd": 547,
-      "hd": 534,
+      "sd": 546,
+      "hd": 532,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "candidate": "candidate/satbeams/hotbird_13.json"
@@ -103,7 +103,7 @@
 
 ===== validate_satbeams.py =====
 {
-  "run_utc": "2026-12-31T21:14:20.775080+00:00",
+  "run_utc": "2027-01-01T10:45:30.428829+00:00",
   "ok": true,
   "should_publish": true,
   "source": "Satbeams API",
@@ -114,22 +114,22 @@
       "errors": [],
       "warnings": [],
       "transponders": 82,
-      "channels": 1333,
-      "tv": 1096,
+      "channels": 1330,
+      "tv": 1093,
       "radio": 237,
-      "sd": 547,
-      "hd": 534,
+      "sd": 546,
+      "hd": 532,
       "uhd_4k": 8,
       "unknown_quality": 7,
       "forbidden_records": 0,
       "missing_core_fields": 0,
       "duplicate_identities": 0,
-      "candidate_hash": "d988594130d70855ca90ea8216630d1d969c58c65a4593fbc0ee0b98f2bf7af6",
-      "current_hash": "03922e8f122b6785f547f414585731d9c5cd6d8748c68e6f6fae5d7fc0c977a8",
+      "candidate_hash": "de487903e2a9f1f2cd00eb82129691be48fddeb61ce9a8ed88052d9c99e5d48a",
+      "current_hash": "d988594130d70855ca90ea8216630d1d969c58c65a4593fbc0ee0b98f2bf7af6",
       "changed": true,
-      "added": 0,
-      "removed": 0,
-      "updated": 1
+      "added": 1,
+      "removed": 4,
+      "updated": 39
     }
   ]
 }
