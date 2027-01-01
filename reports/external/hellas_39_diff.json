@@ -1,15 +1,15 @@
 {
   "uydu_id": "hellas_39",
   "uydu_adi": "Hellas Sat 39.0°E",
-  "olusturma_zamani_utc": "2027-01-01T10:45:35.634697+00:00",
+  "olusturma_zamani_utc": "2027-01-01T21:36:55.200749+00:00",
   "ilk_yayin": false,
-  "degisiklik_var": true,
+  "degisiklik_var": false,
   "ozet": {
     "onceki_kanal": 595,
     "yeni_kanal": 595,
     "eklenen_kanal": 0,
     "silinen_kanal": 0,
-    "degisen_kanal": 18,
+    "degisen_kanal": 0,
     "tur_degisen_kanal": 0,
     "onceki_tp": 34,
     "yeni_tp": 34,
@@ -19,188 +19,7 @@
   },
   "eklenen_kanallar": [],
   "silinen_kanallar": [],
-  "degisen_kanallar": [
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:1510",
-      "kanal_adi": "Report TV",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:2060",
-      "kanal_adi": "3 Plus",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:2160",
-      "kanal_adi": "Smile",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:2210",
-      "kanal_adi": "Tring Shqip",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:2360",
-      "kanal_adi": "Tring Life",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:2460",
-      "kanal_adi": "Tring Fantasy",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10890:H:30000|sid:3410",
-      "kanal_adi": "RTSH 1",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:1710",
-      "kanal_adi": "Tring International",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:2660",
-      "kanal_adi": "Tring History",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:3510",
-      "kanal_adi": "Bubble TV",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:4950",
-      "kanal_adi": "Klan TV HD",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:4990",
-      "kanal_adi": "Top News",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:5050",
-      "kanal_adi": "Klan Kosova",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:5800",
-      "kanal_adi": "Klan Music Albania",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:5850",
-      "kanal_adi": "Klan News",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:6400",
-      "kanal_adi": "Panorama TV Albania",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:6600",
-      "kanal_adi": "BB VIP Kosova 1",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    },
-    {
-      "anahtar": "hellas_39|hellas_39:10930:H:30000|sid:6700",
-      "kanal_adi": "BB VIP Kosova 2",
-      "degisiklikler": {
-        "kalite": {
-          "onceki": "SD",
-          "yeni": "HD"
-        }
-      }
-    }
-  ],
+  "degisen_kanallar": [],
   "eklenen_transponderler": [],
   "silinen_transponderler": [],
   "degisen_transponderler": []

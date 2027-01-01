@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_utc": "2027-01-01T10:45:45.275517+00:00",
+  "generated_utc": "2027-01-01T21:37:03.183526+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=16E",
@@ -10531,8 +10531,8 @@
       "beam": "EUROPEB",
       "provider": "",
       "package": "",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 265,
       "audio": "3651",
@@ -10540,7 +10540,7 @@
       "tid": 40200,
       "source_channel_id": 174526,
       "source_transponder_id": 15164,
-      "updated": "2026-12-26",
+      "updated": "2027-01-01",
       "tp_id": "eutelsat_16:11231:V:42000"
     },
     {
@@ -10872,8 +10872,8 @@
       "beam": "EUROPEB",
       "provider": "",
       "package": "",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4 AVC (H.264)",
       "vpid": 282,
       "audio": "3821 / srp",
@@ -10881,7 +10881,7 @@
       "tid": 40200,
       "source_channel_id": 174537,
       "source_transponder_id": 15164,
-      "updated": "2026-12-26",
+      "updated": "2027-01-01",
       "tp_id": "eutelsat_16:11231:V:42000"
     },
     {
@@ -16545,8 +16545,8 @@
       "beam": "EUROPEB",
       "provider": "EON Sat",
       "package": "EON Sat",
-      "encryption": "Videoguard / Irdeto",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 254,
       "audio": "3541 / srp",
@@ -16554,7 +16554,7 @@
       "tid": 50100,
       "source_channel_id": 96887,
       "source_transponder_id": 11355,
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "tp_id": "eutelsat_16:11471:H:30000"
     },
     {
