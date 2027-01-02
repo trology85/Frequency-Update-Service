@@ -1,6 +1,6 @@
 {
   "veri_surumu": 2,
-  "guncelleme_tarihi": "2027-01-01T10:45:55.675818+00:00",
+  "guncelleme_tarihi": "2027-01-02T09:57:40.930235+00:00",
   "uydu_adi": "Astra 2E/2F/2G 28.2°E",
   "toplam_kanal": 786,
   "toplam_tp": 57,
@@ -11246,24 +11246,6 @@
       "kapsama": "Europe"
     },
     {
-      "kanal_adi": "Sky Family HD",
-      "frekans": 12285,
-      "polarizasyon": "V",
-      "sembol_orani": 27500,
-      "fec": "2/3",
-      "video_pid": "517",
-      "ses_pid": "645 / eng / 654 / eng",
-      "uydu": "Astra 2F",
-      "kalite": "HD",
-      "tur": "TV",
-      "sid": "6018",
-      "paket": "Sky UK",
-      "tp_id": "astra_28_2:12285:V:27500",
-      "konum_id": "astra_28_2",
-      "konum_adi": "Astra 2E/2F/2G 28.2°E",
-      "kapsama": "Europe"
-    },
-    {
       "kanal_adi": "Sky History",
       "frekans": 11082,
       "polarizasyon": "H",
@@ -13077,6 +13059,24 @@
       "sid": "6034",
       "paket": "Sky UK",
       "tp_id": "astra_28_2:12362:V:27500",
+      "konum_id": "astra_28_2",
+      "konum_adi": "Astra 2E/2F/2G 28.2°E",
+      "kapsama": "Europe"
+    },
+    {
+      "kanal_adi": "The Hobbit HD",
+      "frekans": 12285,
+      "polarizasyon": "V",
+      "sembol_orani": 27500,
+      "fec": "2/3",
+      "video_pid": "517",
+      "ses_pid": "645 / eng / 654 / eng",
+      "uydu": "Astra 2F",
+      "kalite": "HD",
+      "tur": "TV",
+      "sid": "6018",
+      "paket": "Sky UK",
+      "tp_id": "astra_28_2:12285:V:27500",
       "konum_id": "astra_28_2",
       "konum_adi": "Astra 2E/2F/2G 28.2°E",
       "kapsama": "Europe"

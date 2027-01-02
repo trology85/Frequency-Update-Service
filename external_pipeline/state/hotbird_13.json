@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2027-01-01T10:45:30.307073+00:00",
+  "generated_utc": "2027-01-02T09:57:18.038640+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=13E",
-    "last_updated": "2027-01-01"
+    "last_updated": "2027-01-02"
   },
   "satellite": {
     "id": "hotbird_13",
@@ -13,11 +13,11 @@
   },
   "counts": {
     "transponders": 82,
-    "channels": 1330,
-    "tv": 1093,
+    "channels": 1328,
+    "tv": 1091,
     "radio": 237,
-    "sd": 546,
-    "hd": 532,
+    "sd": 545,
+    "hd": 531,
     "uhd_4k": 8,
     "unknown_quality": 7
   },
@@ -437,8 +437,8 @@
       "network": "Telespazio",
       "nid": 318,
       "tid": 13300,
-      "channel_count": 16,
-      "tv_count": 12,
+      "channel_count": 15,
+      "tv_count": 11,
       "radio_count": 4,
       "source_transponder_id": 3406
     },
@@ -884,7 +884,7 @@
       "source_transponder_id": 3480
     },
     {
-      "tp_id": "hotbird_13:11785:H:27500",
+      "tp_id": "hotbird_13:11785:H:29900",
       "satellite_group": "Hot Bird 13.0°E",
       "spacecraft": "Eutelsat Hot Bird 13F",
       "position": "13.0E",
@@ -894,7 +894,7 @@
       "beam": "Wide",
       "system": "DVB-S2",
       "modulation": "8PSK",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "network": "",
       "nid": 318,
@@ -1235,8 +1235,8 @@
       "network": "Telespazio",
       "nid": 318,
       "tid": 7000,
-      "channel_count": 17,
-      "tv_count": 5,
+      "channel_count": 16,
+      "tv_count": 4,
       "radio_count": 12,
       "source_transponder_id": 3483
     },
@@ -9825,8 +9825,8 @@
       "beam": "Wide",
       "provider": "RAI",
       "package": "",
-      "encryption": "Nagravision",
-      "free_to_air": false,
+      "encryption": "",
+      "free_to_air": true,
       "compression": "MPEG-4",
       "vpid": 1840,
       "audio": "1841 / ita / 1842 / ita / 1843 / eng",
@@ -9834,7 +9834,7 @@
       "tid": 12500,
       "source_channel_id": 94848,
       "source_transponder_id": 11218,
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "tp_id": "hotbird_13:11013:H:29900"
     },
     {
@@ -12098,37 +12098,6 @@
       "source_channel_id": 152559,
       "source_transponder_id": 3406,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11179:H:27500"
-    },
-    {
-      "name": "CNBC HD",
-      "type": "TV",
-      "quality": "HD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 11179,
-      "polarization": "H",
-      "symbol_rate": 27500,
-      "fec": "2/3",
-      "system": "DVB-S2",
-      "modulation": "8PSK",
-      "sid": 4902,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "Telespazio",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-4 AVC (H.264)",
-      "vpid": 1061,
-      "audio": "1062 / eng",
-      "nid": 318,
-      "tid": 13300,
-      "source_channel_id": 175765,
-      "source_transponder_id": 3406,
-      "updated": "2026-12-23",
       "tp_id": "hotbird_13:11179:H:27500"
     },
     {
@@ -19952,7 +19921,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -19972,7 +19941,7 @@
       "source_channel_id": 163158,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Cricket Gold",
@@ -19983,7 +19952,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20003,7 +19972,7 @@
       "source_channel_id": 163159,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Asian Le Mans Series",
@@ -20014,7 +19983,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20034,7 +20003,7 @@
       "source_channel_id": 163160,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Sports First",
@@ -20045,7 +20014,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20065,7 +20034,7 @@
       "source_channel_id": 163163,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "World Fishing Network",
@@ -20076,7 +20045,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20096,7 +20065,7 @@
       "source_channel_id": 163168,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "Wedo Film al Femminile",
@@ -20107,7 +20076,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20127,7 +20096,7 @@
       "source_channel_id": 163169,
       "source_transponder_id": 14564,
       "updated": "2026-12-02",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "TV5Monde Info",
@@ -20138,7 +20107,7 @@
       "position": "13.0E",
       "frequency": 11785,
       "polarization": "H",
-      "symbol_rate": 27500,
+      "symbol_rate": 29900,
       "fec": "3/4",
       "system": "DVB-S2",
       "modulation": "8PSK",
@@ -20158,7 +20127,7 @@
       "source_channel_id": 173791,
       "source_transponder_id": 14564,
       "updated": "2026-11-19",
-      "tp_id": "hotbird_13:11785:H:27500"
+      "tp_id": "hotbird_13:11785:H:29900"
     },
     {
       "name": "MAD VIBES HD",
@@ -26325,37 +26294,6 @@
       "nid": 318,
       "tid": 7000,
       "source_channel_id": 26163,
-      "source_transponder_id": 3483,
-      "updated": "2026-11-19",
-      "tp_id": "hotbird_13:12111:V:27500"
-    },
-    {
-      "name": "Al Jazeera Mobasher",
-      "type": "TV",
-      "quality": "SD",
-      "satellite_group": "Hot Bird 13.0°E",
-      "spacecraft": "Eutelsat Hot Bird 13G",
-      "position": "13.0E",
-      "frequency": 12111,
-      "polarization": "V",
-      "symbol_rate": 27500,
-      "fec": "3/4",
-      "system": "DVB-S",
-      "modulation": "QPSK",
-      "sid": 706,
-      "country": "",
-      "country_code": "",
-      "beam": "Wide",
-      "provider": "Telespazio",
-      "package": "",
-      "encryption": "",
-      "free_to_air": true,
-      "compression": "MPEG-2",
-      "vpid": 250,
-      "audio": "251 / ara",
-      "nid": 318,
-      "tid": 7000,
-      "source_channel_id": 26164,
       "source_transponder_id": 3483,
       "updated": "2026-11-19",
       "tp_id": "hotbird_13:12111:V:27500"

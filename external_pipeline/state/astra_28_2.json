@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_utc": "2027-01-01T10:45:55.675818+00:00",
+  "generated_utc": "2027-01-02T09:57:40.930235+00:00",
   "source": {
     "name": "Satbeams API",
     "url": "https://www.satbeams.com/channels?position=28E",
-    "last_updated": "2027-01-01"
+    "last_updated": "2027-01-02"
   },
   "satellite": {
     "id": "astra_28_2",
@@ -20504,7 +20504,7 @@
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
-      "name": "Sky Family HD",
+      "name": "The Hobbit HD",
       "type": "TV",
       "quality": "HD",
       "satellite_group": "Astra 2E/2F/2G 28.2°E",
@@ -20531,7 +20531,7 @@
       "tid": 2030,
       "source_channel_id": 134645,
       "source_transponder_id": 11724,
-      "updated": "2026-12-27",
+      "updated": "2027-01-02",
       "tp_id": "astra_28_2:12285:V:27500"
     },
     {
